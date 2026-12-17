@@ -29,7 +29,7 @@ export default function SettingsScreen() {
 
       <SectionTitle>About</SectionTitle>
       <Card>
-        <InfoRow label="App" value="IPO Tracker" />
+        <InfoRow label="App" value="IPO Wala" />
         <InfoRow label="Version" value="1.0.0" />
         <InfoRow label="Data updated" value={updatedAt ? formatDateTime(updatedAt) : '—'} last />
       </Card>

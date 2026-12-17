@@ -11,6 +11,13 @@
 export const DATA_URL: string =
   'https://raw.githubusercontent.com/JigarRughani/ipo-app/main/data/ipos.json';
 
+/**
+ * Public URL of data/app-config.json: the update rules (normal and forced updates).
+ * Edit that file on GitHub to ask users to update; no new app build is needed.
+ */
+export const APP_CONFIG_URL: string =
+  'https://raw.githubusercontent.com/JigarRughani/ipo-app/main/data/app-config.json';
+
 /** Public URL of the news.json feed produced by `scripts/update-news.js`. */
 export const NEWS_URL: string =
   'https://raw.githubusercontent.com/JigarRughani/ipo-app/main/data/news.json';
