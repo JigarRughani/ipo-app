@@ -23,13 +23,15 @@
     }
   },
   "ANJALILAB": {
-    "website": "https://anjalilabtech.com"
+    "website": "https://anjalilabtech.com",
+    "logoUrl": "https://anjalilabtech.com/wp-content/themes/anjalilabtech/assets/images/Anjali-labtech-logo.png"
   },
   "CARLINDIA": {
     "website": "https://carlsbergindia.com"
   },
   "ATOMBERG": {
-    "website": "https://atomberg.com"
+    "website": "https://atomberg.com",
+    "logoUrl": "https://atomberg.com/cdn/shop/files/Atomberg-logo.svg?v=1783567939&width=500"
   },
   "ig2417": {
     "website": "https://maharajapolyfab.in"
@@ -56,13 +58,15 @@
     "website": "https://www.applcontainers.com"
   },
   "HOTELPOLO": {
-    "website": "https://www.polohotelsandresorts.com"
+    "website": "https://www.polohotelsandresorts.com",
+    "logoUrl": "https://assets.simplotel.com/simplotel/image/upload/x_0,y_0,w_500,h_500,r_0,c_crop,q_80,dpr_1,f_auto,fl_progressive/w_355,h_200,f_auto,c_fit/polo-hotels-and-resorts/WhatsApp_Image_2026-05-14_at_12.12.43_PM-removebg-preview"
   },
   "UJINPHARMA": {
     "website": "https://www.ujinpharma.com"
   },
   "HARITIND": {
-    "website": "https://www.haritindustries.com"
+    "website": "https://www.haritindustries.com",
+    "logoUrl": "https://www.haritindustries.com/_next/static/media/haritlogo.561a5e58.svg"
   },
   "SILLVERTON": {
     "website": "https://sillvertonindustries.com"
@@ -71,19 +75,22 @@
     "website": "https://www.svatantramicrofin.com"
   },
   "ADD": {
-    "website": "https://alpsd.com"
+    "website": "https://alpsd.com",
+    "logoUrl": "https://alpsd.com/wp-content/uploads/2026/12/cropped-Alps-Digital-Devices-Logo.png"
   },
   "DASRA": {
     "website": "https://dasrahealthcare.com"
   },
   "ig2363": {
-    "website": "https://metatechventures.com"
+    "website": "https://metatechventures.com",
+    "logoUrl": "https://metatechventures.com/Logo.webp"
   },
   "ig2404": {
     "website": "https://paptechcorp.in"
   },
   "PRISMOYO": {
-    "website": "https://prismlife.com"
+    "website": "https://prismlife.com",
+    "logoUrl": "https://prismlife.com/img/PrismMainLogo.webp"
   },
   "ig2002": {
     "website": "https://www.govindahnutrition.com"
@@ -92,16 +99,19 @@
     "website": "https://adityaco.in"
   },
   "ig1976": {
-    "website": "https://sobofilms.com"
+    "website": "https://sobofilms.com",
+    "logoUrl": "https://sobofilms.com/wp-content/uploads/2025/09/sobo_films_logo.png"
   },
   "ig2068": {
     "website": "https://motheragrifood.com"
   },
   "YOGIRAJ": {
-    "website": "https://www.yogirajpowertech.com"
+    "website": "https://www.yogirajpowertech.com",
+    "logoUrl": "https://www.yogirajpowertech.com/YPL_logo.png"
   },
   "SFABTECH": {
-    "website": "https://www.shreyas.biz"
+    "website": "https://www.shreyas.biz",
+    "logoUrl": "https://www.shreyas.biz/wp-content/uploads/2023/10/logo.png"
   },
   "ig2300": {
     "website": "https://cloudinteriors.in"
@@ -110,15 +120,32 @@
     "website": "https://www.shreebalajeegroup.com"
   },
   "AJPACK": {
-    "website": "https://ajpack.net"
+    "website": "https://ajpack.net",
+    "logoUrl": "https://ajpack.net/wp-content/uploads/2026/05/AJ-Logo.png"
   },
   "AIRPRO": {
     "website": "https://airpronetworks.com"
   },
   "SHREESIDHI": {
-    "website": "https://shreesiddhivinayakgreentech.com"
+    "website": "https://shreesiddhivinayakgreentech.com",
+    "logoUrl": "https://shreesiddhivinayakgreentech.com/wp-content/uploads/2026/02/logo_shree-siddhivinayak-greentech.webp"
   },
   "WATRANA": {
     "website": "https://www.watranarentals.com"
+  },
+  "MILEGEARS": {
+    "logoUrl": "https://milestonegroup.co.in/wp-content/uploads/2025/10/Logo-4.png"
+  },
+  "INTEGRIS": {
+    "logoUrl": "https://integrismedtech.com/wp-content/uploads/2026/11/integris-medtech-logo.png"
+  },
+  "TRAVELPLUS": {
+    "logoUrl": "https://static.travelplusapp.com/images/travelplus/travelplus-dark.png"
+  },
+  "SWARA": {
+    "logoUrl": "https://www.swarababy.com/wp-content/uploads/2026/08/site-footer-swara-baby-group-logo-1.png"
+  },
+  "CRYSTALCP": {
+    "logoUrl": "https://www.crystalcropprotection.com/images/logos/logo.png"
   }
 }

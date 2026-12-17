@@ -9,16 +9,25 @@ function hostOf(website?: string): string | undefined {
   return m ? m[1].toLowerCase() : undefined;
 }
 
-/** Where to load the logo from, or undefined when we know nothing about the company's website. */
-export function logoUri(ipo: Pick<Ipo, 'logoUrl' | 'website'>): string | undefined {
-  if (ipo.logoUrl) return ipo.logoUrl;
+/**
+ * Image sources to try, best first: the company's real logo (converted to a PNG by the free
+ * images.weserv.nl proxy, because React Native cannot draw SVG logos), then the site icon.
+ */
+export function logoSources(ipo: Pick<Ipo, 'logoUrl' | 'website'>): string[] {
+  const sources: string[] = [];
+  if (ipo.logoUrl) {
+    sources.push(
+      `https://images.weserv.nl/?url=${encodeURIComponent(ipo.logoUrl)}&output=png&w=256&h=256&fit=contain`,
+    );
+  }
   const host = hostOf(ipo.website);
-  return host ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=128` : undefined;
+  if (host) sources.push(`https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=128`);
+  return sources;
 }
 
 /**
- * Company logo in a rounded square. Falls back to the coloured initials when there is no logo
- * or it fails to load, so an IPO never shows a blank avatar.
+ * Company logo in a rounded square. Falls back to the site icon and then to the coloured initials
+ * when there is no logo or it fails to load, so an IPO never shows a blank avatar.
  */
 export function CompanyLogo({
   ipo,
@@ -37,19 +46,24 @@ export function CompanyLogo({
   fg: string;
   fontSize: number;
 }) {
-  const uri = logoUri(ipo);
-  const [failedUri, setFailedUri] = useState<string | undefined>();
-  const showLogo = !!uri && failedUri !== uri;
+  const sources = logoSources(ipo);
+  const key = sources.join('|');
+  const [failed, setFailed] = useState<{ key: string; count: number }>({ key: '', count: 0 });
+  const tried = failed.key === key ? failed.count : 0;
+  const uri = sources[tried];
 
-  if (showLogo) {
+  if (uri) {
     return (
-      <View style={[styles.box, { width: size, height: size, borderRadius: radius, backgroundColor: '#FFFFFF' }, styles.logoBorder]}>
+      <View
+        style={[styles.box, styles.logoBox, { width: size, height: size, borderRadius: radius }]}
+      >
         <Image
+          key={uri}
           source={{ uri }}
-          onError={() => setFailedUri(uri)}
+          onError={() => setFailed({ key, count: tried + 1 })}
           resizeMode="contain"
           accessibilityLabel={`${ipo.name} logo`}
-          style={{ width: size * 0.64, height: size * 0.64 }}
+          style={{ width: size * 0.86, height: size * 0.86 }}
         />
       </View>
     );
@@ -64,5 +78,5 @@ export function CompanyLogo({
 
 const styles = StyleSheet.create({
   box: { alignItems: 'center', justifyContent: 'center' },
-  logoBorder: { borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(0,0,0,0.08)' },
+  logoBox: { backgroundColor: '#FFFFFF', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(0,0,0,0.08)' },
 });
