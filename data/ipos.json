@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:44:51.500Z",
+  "updatedAt": "2026-12-17T11:53:47.553Z",
   "ipos": [
     {
       "id": "ig2417",
@@ -31,8 +31,7 @@
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
-      "website": "https://www.krishna.build",
-      "logoUrl": "https://krishna.build/assets/images/logo.png"
+      "website": "https://www.krishna.build"
     },
     {
       "id": "ig2387",
@@ -50,7 +49,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 28,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -77,7 +76,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 15,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -102,8 +101,7 @@
       "allotmentDate": "2026-12-24",
       "refundDate": "2026-12-25",
       "listingDate": "2026-12-29",
-      "website": "https://www.ecofuel.in",
-      "logoUrl": "https://ecofuel.in/wp-content/uploads/2026/07/Frame-3-1.png"
+      "website": "https://www.ecofuel.in"
     },
     {
       "id": "ig1629",
@@ -139,12 +137,12 @@
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
       "gmp": {
-        "value": 305,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "value": 307,
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 305
+            "value": 307
           }
         ],
         "source": "investorgain.com"
@@ -166,8 +164,7 @@
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
-      "website": "https://www.aparadvertisers.com",
-      "logoUrl": "https://www.aparadvertisers.com/assets/img/logo.png"
+      "website": "https://www.aparadvertisers.com"
     },
     {
       "id": "applcontnr",
@@ -184,17 +181,17 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 10.705481975967958,
-        "nii": 0.2078931909212283,
-        "retail": 0.29287507152393666,
-        "total": 3.249695212664505,
-        "updatedAt": "2026-12-17T11:10:21.774Z"
+        "nii": 0.21106542056074767,
+        "retail": 0.30491855807743656,
+        "total": 3.2563967194354375,
+        "updatedAt": "2026-12-17T11:53:23.280Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 20,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -220,18 +217,18 @@
       "issueSizeCr": 3672.8,
       "issueType": "Offer for Sale",
       "subscription": {
-        "qib": 0.221988804877545,
-        "nii": 1.4001232292259547,
-        "retail": 0.8343523180167193,
-        "total": 0.7806279520042758,
-        "updatedAt": "2026-12-17T11:10:22.436Z"
+        "qib": 0.2224586095967334,
+        "nii": 1.4580523055375083,
+        "retail": 0.8534893380286472,
+        "total": 0.8027440661038026,
+        "updatedAt": "2026-12-17T11:53:23.602Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 98,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -258,10 +255,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 0,
-        "nii": 0.15020204190492623,
-        "retail": 0.039734056292164775,
-        "total": 0.052500562979877596,
-        "updatedAt": "2026-12-17T11:10:23.111Z"
+        "nii": 0.1505442397525225,
+        "retail": 0.04057488523929227,
+        "total": 0.052998549161410995,
+        "updatedAt": "2026-12-17T11:53:24.270Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -284,17 +281,17 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 0.17408910053573107,
-        "nii": 1.2670509727748362,
-        "retail": 0.19303773390680876,
-        "total": 0.4177695327010782,
-        "updatedAt": "2026-12-17T11:10:23.441Z"
+        "nii": 1.3127290955230426,
+        "retail": 0.19615276167799744,
+        "total": 0.42911521574700245,
+        "updatedAt": "2026-12-17T11:53:24.588Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 5.2,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -323,7 +320,7 @@
         "nii": 0,
         "retail": 0,
         "total": 1.19,
-        "updatedAt": "2026-12-17T11:10:28.825Z"
+        "updatedAt": "2026-12-17T11:53:25.174Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -345,18 +342,18 @@
       "issueSizeCr": 425,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 0.9321125399203629,
-        "nii": 3.711540408183211,
-        "retail": 1.8226565092701537,
-        "total": 1.9831645126961024,
-        "updatedAt": "2026-12-17T11:10:20.556Z"
+        "qib": 1.6378153860041766,
+        "nii": 3.781602434997504,
+        "retail": 1.8568448103627024,
+        "total": 2.2122815975057195,
+        "updatedAt": "2026-12-17T11:53:17.532Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 3,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -365,8 +362,7 @@
         ],
         "source": "investorgain.com"
       },
-      "website": "https://sillvertonindustries.com",
-      "logoUrl": "https://sillvertonindustries.com/assets/images/logo.webp"
+      "website": "https://sillvertonindustries.com"
     },
     {
       "id": "svatantra",
@@ -383,10 +379,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 1.0785397092174,
-        "nii": 0.15148632944072274,
-        "retail": 0.2501861222965355,
-        "total": 0.4675350054944886,
-        "updatedAt": "2026-12-17T11:10:21.172Z"
+        "nii": 0.15318126883595698,
+        "retail": 0.2534972113872255,
+        "total": 0.4696193502675634,
+        "updatedAt": "2026-12-17T11:53:22.871Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
@@ -410,8 +406,8 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 20.13,
-        "updatedAt": "2026-12-17T11:10:19.370Z"
+        "total": 20.44,
+        "updatedAt": "2026-12-17T11:53:16.310Z"
       },
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
@@ -436,15 +432,15 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 2.05,
-        "updatedAt": "2026-12-17T11:10:19.951Z"
+        "total": 2.07,
+        "updatedAt": "2026-12-17T11:53:16.884Z"
       },
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
       "listingDate": "2026-12-22",
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -471,7 +467,7 @@
       "listingDate": "2026-12-22",
       "gmp": {
         "value": 8,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -520,7 +516,7 @@
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-17T11:10:34.228Z"
+        "updatedAt": "2026-12-17T11:53:30.597Z"
       },
       "website": "https://prismlife.com",
       "logoUrl": "https://prismlife.com/img/PrismMainLogo.webp"
@@ -546,15 +542,15 @@
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-17T11:10:40.179Z"
+        "updatedAt": "2026-12-17T11:53:36.141Z"
       },
       "gmp": {
-        "value": 41,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "value": 44,
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 41
+            "value": 44
           }
         ],
         "source": "investorgain.com"
@@ -578,7 +574,7 @@
       "listingDate": "2026-12-18",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-17T16:37:00+05:30",
+        "updatedAt": "2026-12-17T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -611,7 +607,7 @@
         "nii": 2.092833018137036,
         "retail": 0.5837306182039629,
         "total": 2.793782484142089,
-        "updatedAt": "2026-12-17T11:10:45.559Z"
+        "updatedAt": "2026-12-17T11:53:41.463Z"
       },
       "sector": "Other Financial Services",
       "gmp": {
@@ -650,7 +646,7 @@
         "nii": 67.07743123061013,
         "retail": 16.0421468459152,
         "total": 62.71250137834228,
-        "updatedAt": "2026-12-17T11:10:50.981Z"
+        "updatedAt": "2026-12-17T11:53:46.846Z"
       },
       "sector": "Other Industrial Products",
       "gmp": {
@@ -720,8 +716,7 @@
         "updatedAt": "2026-12-16T14:58:13.452Z"
       },
       "listingPrice": 316,
-      "website": "https://www.veritasfin.in",
-      "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
+      "website": "https://www.veritasfin.in"
     },
     {
       "id": "acol",
@@ -920,8 +915,7 @@
         "source": "investorgain.com"
       },
       "listingPrice": 147.48,
-      "website": "https://www.gvfpl.com",
-      "logoUrl": "https://www.gvfpl.com/wp-content/uploads/2026/03/logo-GVFLimited.webp"
+      "website": "https://www.gvfpl.com"
     },
     {
       "id": "sfabtech",
@@ -1148,8 +1142,7 @@
         "updatedAt": "2026-12-16T14:37:12.964Z"
       },
       "listingPrice": 145.35,
-      "website": "https://www.shreebalajeegroup.com",
-      "logoUrl": "https://shreebalajeegroup.com/wp-content/uploads/2025/01/WhatsApp_Image_2025-01-17_at_11.35.35_AM-removebg-preview.png"
+      "website": "https://www.shreebalajeegroup.com"
     },
     {
       "id": "encube",
@@ -1314,8 +1307,7 @@
         "updatedAt": "2026-12-16T14:37:44.730Z"
       },
       "listingPrice": 81.05,
-      "website": "https://airpronetworks.com",
-      "logoUrl": "https://airpronetworks.com/wp-content/uploads/2023/07/logo.png"
+      "website": "https://airpronetworks.com"
     },
     {
       "id": "foodlink",
