@@ -8,7 +8,8 @@
  *
  * Leave it empty to use the bundled sample data.
  */
-export const DATA_URL: string = '';
+export const DATA_URL: string =
+  'https://raw.githubusercontent.com/JigarRughani/ipo-app/main/data/ipos.json';
 
 /**
  * What to show when DATA_URL is empty / unreachable and nothing is cached:
