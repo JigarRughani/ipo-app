@@ -194,6 +194,58 @@ const GMP_HISTORY_DAYS = 15;
  * Adds GMP, lot size, issue size and exact timeline dates from the GMP source, and adds IPOs
  * that NSE does not list (for example BSE SME issues). Never throws: on failure the NSE data stays.
  */
+/**
+ * Listing price = the first trading day's opening price (the price discovered in the special
+ * pre-open session). Read from Yahoo Finance's free chart endpoint (unofficial, no key).
+ * NSE mainboard: SYMBOL.NS, NSE SME: SYMBOL-SM.NS. BSE-only SME IPOs have no NSE symbol and are skipped.
+ * Returns { date, open } of the first candle on/after the issue close date, or null.
+ */
+async function fetchFirstDay(ipo) {
+  const suffixes = ipo.category === 'SME' ? ['-SM.NS', '.NS'] : ['.NS'];
+  for (const suffix of suffixes) {
+    const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ipo.symbol + suffix)}?range=1y&interval=1d`;
+    try {
+      const res = await fetch(url, { headers: { 'user-agent': HEADERS['user-agent'] } });
+      if (!res.ok) continue;
+      const result = ((await res.json()).chart || {}).result;
+      const r = result && result[0];
+      const open = r && r.indicators && r.indicators.quote && r.indicators.quote[0] && r.indicators.quote[0].open;
+      if (!r || !r.timestamp || !open) continue;
+      for (let i = 0; i < r.timestamp.length; i++) {
+        const d = new Date(r.timestamp[i] * 1000).toISOString().slice(0, 10);
+        if (open[i] == null) continue;
+        // The first candle must come after the issue closed, otherwise this is an older stock with the same symbol.
+        if (d <= ipo.closeDate) return null;
+        return { date: d, open: round2(open[i]) };
+      }
+    } catch (e) {
+      console.warn(`listing price ${ipo.symbol}: ${e.message}`);
+    }
+  }
+  return null;
+}
+
+/** Fills listingPrice (and the actual listing date) for IPOs that have already started trading. */
+async function mergeListingPrices(map, previous, todayIso) {
+  let found = 0;
+  for (const ipo of map.values()) {
+    if (!ipo.symbol || !ipo.listingDate || ipo.listingDate > todayIso) continue;
+    const prev = previous.get(ipo.id);
+    if (prev && prev.listingPrice) {
+      ipo.listingPrice = prev.listingPrice;
+      if (prev.listingDate) ipo.listingDate = prev.listingDate;
+      continue;
+    }
+    const first = await fetchFirstDay(ipo);
+    await sleep(200);
+    if (!first) continue;
+    ipo.listingPrice = first.open;
+    if (!ipo._listingOfficial) ipo.listingDate = first.date;
+    found++;
+  }
+  console.log(`Listing prices found: ${found}`);
+}
+
 async function mergeGmpSource(map, previous, todayIso) {
   let rows;
   try {
@@ -403,6 +455,7 @@ async function main() {
   }
 
   await mergeGmpSource(map, previous, todayIso);
+  await mergeListingPrices(map, previous, todayIso);
 
   const overrides = readJson(OVERRIDES_FILE, {});
   const ipos = [...map.values()]
