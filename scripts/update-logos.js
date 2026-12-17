@@ -1,12 +1,16 @@
 /**
- * Finds each company's real logo from its website and adds it to data/ipos.json as `logoUrl`.
+ * Finds each company's real logo from its website and adds it to data/ipos.json.
+ *   logoUrl - the company logo (usually a wide wordmark)
+ *   iconUrl - when no logo is found, the site's large square home-screen icon (much sharper than a favicon)
  *
  * Runs after scripts/update-ipos.js (see .github/workflows/update-ipos.yml). It needs the `sharp`
- * image library to check that a logo really is visible on a white card (white-on-transparent logos
+ * image library to check that an image really is visible on a white card (white-on-transparent logos
  * made for dark headers are skipped), so install it first: `npm install --no-save sharp`.
  *
  * Results are cached per website in data/logos.json, which update-ipos.js merges on later runs.
  * Logos set by hand in data/overrides.json always win. Never fails the workflow.
+ *
+ * Usage: node scripts/update-logos.js [--verbose]   (verbose prints why each company got its result)
  */
 const fs = require('fs');
 const path = require('path');
@@ -16,10 +20,12 @@ const IPOS_FILE = path.join(ROOT, 'data', 'ipos.json');
 const LOGOS_FILE = path.join(ROOT, 'data', 'logos.json');
 const OVERRIDES_FILE = path.join(ROOT, 'data', 'overrides.json');
 
+const CACHE_VERSION = 2; // bump to look every site up again after improving the search
+const VERBOSE = process.argv.includes('--verbose');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 const RETRY_MISSING_AFTER_DAYS = 3;
-const MAX_CANDIDATES = 5;
-const NOT_THE_LOGO = /client|partner|footer|sponsor|payment|bank|award|certif|app-?store|play-?store|facebook|twitter|linkedin|instagram|youtube|whatsapp|banner|slider|hero/i;
+const MAX_CANDIDATES = 6;
+const NOT_THE_LOGO = /client|partner|footer|sponsor|payment|bank|award|certif|app-?store|play-?store|facebook|twitter|linkedin|instagram|youtube|whatsapp|banner|slider|hero|carousel|product|bottle/i;
 const GENERIC_WORDS = new Set([
   'limited', 'india', 'indian', 'private', 'industries', 'technologies', 'technology', 'holdings',
   'company', 'group', 'corp', 'corporation', 'enterprises', 'systems', 'services', 'global', 'international',
@@ -33,9 +39,13 @@ function readJson(file, fallback) {
   }
 }
 
+function log(...args) {
+  if (VERBOSE) console.log(...args);
+}
+
 function absUrl(u, base) {
   try {
-    return new URL(String(u).replace(/&amp;/g, '&'), base).href;
+    return new URL(String(u).trim().replace(/&amp;/g, '&'), base).href;
   } catch {
     return null;
   }
@@ -56,21 +66,63 @@ function nameTokens(name, website) {
 }
 
 function attr(tag, name) {
-  const m = tag.match(new RegExp(`\\s${name}=["']([^"']*)["']`, 'i'));
-  return m ? m[1] : '';
+  const m = tag.match(new RegExp(`[\\s"']${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, 'i'));
+  return m ? m[1] ?? m[2] ?? '' : '';
 }
 
-/** Candidate logo URLs from a home page, best first. */
-function findCandidates(html, base, tokens) {
-  const candidates = [];
+/** The biggest image listed in a srcset / data-srcset value. */
+function bestOfSrcset(value) {
+  let best = null;
+  let bestSize = -1;
+  for (const part of String(value).split(/,\s+/)) {
+    const m = part.trim().match(/^(\S+)(?:\s+(\d+(?:\.\d+)?)[wx])?$/);
+    if (!m) continue;
+    const size = m[2] ? parseFloat(m[2]) : 0;
+    if (size > bestSize) {
+      best = m[1];
+      bestSize = size;
+    }
+  }
+  return best;
+}
 
+function imageSource(tag) {
+  const candidates = [
+    attr(tag, 'srcset') && bestOfSrcset(attr(tag, 'srcset')),
+    attr(tag, 'data-srcset') && bestOfSrcset(attr(tag, 'data-srcset')),
+    attr(tag, 'data-lazy-srcset') && bestOfSrcset(attr(tag, 'data-lazy-srcset')),
+    attr(tag, 'src'),
+    attr(tag, 'data-src'),
+    attr(tag, 'data-lazy-src'),
+    attr(tag, 'data-original'),
+  ];
+  return candidates.find((c) => c && !c.startsWith('data:')) || '';
+}
+
+function fileNameOf(url) {
+  try {
+    return decodeURIComponent(String(url).split(/[?#]/)[0].split('/').pop() || '');
+  } catch {
+    return '';
+  }
+}
+
+/** Logo candidates from a home page, best first, each with the rule that found it. */
+function findLogoCandidates(html, base, tokens) {
+  const found = [];
+  const add = (url, score, why) => {
+    const abs = url && absUrl(url, base);
+    if (abs) found.push({ url: abs, score, why });
+  };
+
+  // 1. The logo the page declares in its structured data.
   for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
     try {
       const walk = (o) => {
         if (!o || typeof o !== 'object') return;
         if (o.logo) {
           const l = typeof o.logo === 'string' ? o.logo : o.logo.url || o.logo.contentUrl;
-          if (typeof l === 'string' && l) candidates.push({ url: absUrl(l, base), score: 10 });
+          if (typeof l === 'string' && l) add(l, 10, 'structured data');
         }
         for (const v of Object.values(o)) walk(v);
       };
@@ -80,47 +132,83 @@ function findCandidates(html, base, tokens) {
     }
   }
 
+  // 2. Images that look like the logo: named after the company, or in the page header / menu.
   const header = html.match(/<(header|nav)\b[\s\S]*?<\/\1>/i);
   const headerStart = header ? header.index : -1;
   const headerEnd = header ? header.index + header[0].length : -1;
 
   for (const m of html.matchAll(/<img\b[^>]*>/gi)) {
     const tag = m[0];
-    const src = attr(tag, 'src') || attr(tag, 'data-src') || attr(tag, 'data-lazy-src');
-    if (!src || src.startsWith('data:')) continue;
-    const file = decodeURIComponent(src.split('?')[0].split('/').pop() || '');
-    if (/\.(ico|gif)$/i.test(file) || NOT_THE_LOGO.test(file) || NOT_THE_LOGO.test(attr(tag, 'class'))) continue;
-    const text = `${file} ${attr(tag, 'alt')} ${attr(tag, 'class')} ${attr(tag, 'id')} ${attr(tag, 'title')}`.toLowerCase();
-    if (!/logo|brand/.test(text)) continue;
-    const named = tokens.some((t) => text.includes(t));
+    const src = imageSource(tag);
+    if (!src) continue;
+    const file = fileNameOf(src);
+    if (/\.(ico|gif)$/i.test(file)) continue;
+    const alt = attr(tag, 'alt').toLowerCase();
+    const own = `${file} ${alt} ${attr(tag, 'class')} ${attr(tag, 'id')} ${attr(tag, 'title')} ${attr(tag, 'aria-label')}`.toLowerCase();
+    if (NOT_THE_LOGO.test(file) || NOT_THE_LOGO.test(attr(tag, 'class'))) continue;
+    // The wrapping <a> / <div> often carries the "logo" class instead of the image.
+    const before = html.slice(Math.max(0, m.index - 300), m.index);
+    const openTags = before.match(/<(?:a|div|span|figure|picture)\b[^>]*>/gi) || [];
+    const parent = (openTags[openTags.length - 1] || '').toLowerCase();
+    const logoish = /logo|brand|site-title|site-name/.test(own) || /(?:class|id)\s*=\s*["'][^"']*(?:logo|brand|site-title)[^"']*["']/.test(parent);
+    const named = tokens.some((t) => own.includes(t));
+    const altNamed = tokens.some((t) => alt.includes(t));
     const inHeader = m.index >= headerStart && m.index < headerEnd;
-    // A logo must either carry the company's name or sit in the page header/menu.
-    if (!named && !inHeader) continue;
-    candidates.push({ url: absUrl(src, base), score: (named ? 3 : 0) + (inHeader ? 2 : 0) + 1 });
+    const ok = (logoish && (named || inHeader)) || (inHeader && altNamed);
+    if (!ok) continue;
+    add(src, (named ? 3 : 0) + (inHeader ? 2 : 0) + (logoish ? 1 : 0), `image${inHeader ? ' in header' : ''}${named ? ' named after company' : ''}`);
+  }
+
+  // 3. The share image, only when it looks like a logo and not a photo.
+  for (const m of html.matchAll(/<meta\b[^>]*>/gi)) {
+    const tag = m[0];
+    if (!/og:image|twitter:image/i.test(tag)) continue;
+    const content = attr(tag, 'content');
+    const file = fileNameOf(content);
+    if (!/\.(png|svg|webp)$/i.test(file) || NOT_THE_LOGO.test(file)) continue;
+    if (/logo|brand/i.test(file) || tokens.some((t) => file.toLowerCase().includes(t))) add(content, 2, 'share image');
   }
 
   const seen = new Set();
-  return candidates
-    .filter((c) => c.url && !seen.has(c.url) && seen.add(c.url))
+  return found
+    .filter((c) => !seen.has(c.url) && seen.add(c.url))
     .map((c, i) => ({ ...c, order: i }))
     .sort((a, b) => b.score - a.score || a.order - b.order)
-    .slice(0, MAX_CANDIDATES)
-    .map((c) => c.url);
+    .slice(0, MAX_CANDIDATES);
+}
+
+/** Large square icons (apple-touch-icon etc.), biggest first. Used only when no logo is found. */
+function findIconCandidates(html, base) {
+  const icons = [];
+  for (const m of html.matchAll(/<link\b[^>]*>/gi)) {
+    const tag = m[0];
+    const rel = attr(tag, 'rel').toLowerCase();
+    if (!/icon/.test(rel)) continue;
+    const href = attr(tag, 'href');
+    if (!href || /\.ico(\?|$)/i.test(href)) continue;
+    const sizes = attr(tag, 'sizes').match(/(\d+)x\d+/);
+    const size = sizes ? parseInt(sizes[1], 10) : /apple-touch/.test(rel) ? 180 : 0;
+    if (size >= 96) icons.push({ url: absUrl(href, base), size });
+  }
+  return icons
+    .filter((i) => i.url)
+    .sort((a, b) => b.size - a.size)
+    .slice(0, 3)
+    .map((i) => ({ url: i.url, why: `${i.size}px icon` }));
 }
 
 /** True if the image downloads, has a sensible shape and is clearly visible on a white background. */
-async function isGoodLogo(sharp, url) {
+async function isGoodImage(sharp, url, { minRatio, maxRatio, minWidth }) {
   try {
     const res = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(12000) });
     if (!res.ok || !/^image\//i.test(res.headers.get('content-type') || '')) return false;
     const buf = Buffer.from(await res.arrayBuffer());
     if (buf.length > 3_000_000) return false;
-    const img = sharp(buf, { density: 144 });
-    const meta = await img.metadata();
+    const meta = await sharp(buf, { density: 144 }).metadata();
     if (!meta.width || !meta.height) return false;
     const ratio = meta.width / meta.height;
-    if (ratio < 0.5 || ratio > 8) return false;
-    if (meta.format !== 'svg' && meta.width < 80) return false;
+    if (ratio < minRatio || ratio > maxRatio) return false;
+    if (meta.format !== 'svg' && meta.width < minWidth) return false;
     const { data, info } = await sharp(buf, { density: 144 })
       .resize(128, 128, { fit: 'inside' })
       .flatten({ background: '#ffffff' })
@@ -140,18 +228,32 @@ async function isGoodLogo(sharp, url) {
   }
 }
 
-async function findLogo(sharp, ipo) {
+async function lookUp(sharp, ipo) {
   const res = await fetch(ipo.website, {
     headers: { 'user-agent': UA, accept: 'text/html' },
-    signal: AbortSignal.timeout(12000),
+    signal: AbortSignal.timeout(15000),
   });
-  if (!res.ok) return null;
-  const html = (await res.text()).slice(0, 800000);
-  const candidates = findCandidates(html, res.url, nameTokens(ipo.name, ipo.website));
-  for (const url of candidates) {
-    if (await isGoodLogo(sharp, url)) return url;
+  if (!res.ok) {
+    log(`  ${ipo.name}: website answered HTTP ${res.status}`);
+    return {};
   }
-  return null;
+  const html = (await res.text()).slice(0, 1_500_000);
+  const tokens = nameTokens(ipo.name, ipo.website);
+
+  for (const c of findLogoCandidates(html, res.url, tokens)) {
+    if (await isGoodImage(sharp, c.url, { minRatio: 0.5, maxRatio: 8, minWidth: 80 })) {
+      log(`  ${ipo.name}: logo (${c.why}) ${c.url}`);
+      return { logoUrl: c.url };
+    }
+  }
+  for (const c of findIconCandidates(html, res.url)) {
+    if (await isGoodImage(sharp, c.url, { minRatio: 0.8, maxRatio: 1.25, minWidth: 96 })) {
+      log(`  ${ipo.name}: no logo, using ${c.why} ${c.url}`);
+      return { iconUrl: c.url };
+    }
+  }
+  log(`  ${ipo.name}: nothing usable on ${ipo.website}`);
+  return {};
 }
 
 async function main() {
@@ -169,36 +271,40 @@ async function main() {
   const overrides = readJson(OVERRIDES_FILE, {});
   const now = Date.now();
   let looked = 0;
-  let found = 0;
 
   for (const ipo of feed.ipos) {
     if (!ipo.website) continue;
     const o = overrides[ipo.symbol] || overrides[ipo.id];
     if (o && o.logoUrl) continue;
     const entry = cache[ipo.website];
-    const stale = entry && !entry.logoUrl && now - Date.parse(entry.checkedAt) > RETRY_MISSING_AFTER_DAYS * 864e5;
-    if (!entry || stale) {
+    const outdated = entry && entry.v !== CACHE_VERSION;
+    const emptyAndOld =
+      entry && !entry.logoUrl && !entry.iconUrl && now - Date.parse(entry.checkedAt) > RETRY_MISSING_AFTER_DAYS * 864e5;
+    if (!entry || outdated || emptyAndOld) {
       looked++;
-      let logoUrl = null;
+      let result = {};
       try {
-        logoUrl = await findLogo(sharp, ipo);
+        result = await lookUp(sharp, ipo);
       } catch (e) {
         console.warn(`Logo ${ipo.name}: ${e.message}`);
       }
-      cache[ipo.website] = { logoUrl, checkedAt: new Date().toISOString() };
-      if (logoUrl) found++;
+      cache[ipo.website] = { v: CACHE_VERSION, ...result, checkedAt: new Date().toISOString() };
     }
   }
 
   for (const ipo of feed.ipos) {
     const entry = ipo.website && cache[ipo.website];
     const o = overrides[ipo.symbol] || overrides[ipo.id];
-    if (entry && entry.logoUrl && !(o && o.logoUrl)) ipo.logoUrl = entry.logoUrl;
+    if (!entry || (o && o.logoUrl)) continue;
+    if (entry.logoUrl) ipo.logoUrl = entry.logoUrl;
+    else if (entry.iconUrl) ipo.iconUrl = entry.iconUrl;
   }
 
   fs.writeFileSync(LOGOS_FILE, JSON.stringify(cache, null, 2) + '\n');
   fs.writeFileSync(IPOS_FILE, JSON.stringify(feed, null, 2) + '\n');
-  console.log(`Logos: looked up ${looked}, found ${found}, total with logo ${feed.ipos.filter((i) => i.logoUrl).length}`);
+  const withLogo = feed.ipos.filter((i) => i.logoUrl).length;
+  const withIcon = feed.ipos.filter((i) => !i.logoUrl && i.iconUrl).length;
+  console.log(`Logos: looked up ${looked}; ${withLogo} with logo, ${withIcon} with large icon, ${feed.ipos.length - withLogo - withIcon} without`);
 }
 
 main().catch((e) => {

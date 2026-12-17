@@ -13,15 +13,17 @@ function hostOf(website?: string): string | undefined {
  * Image sources to try, best first: the company's real logo (converted to a PNG by the free
  * images.weserv.nl proxy, because React Native cannot draw SVG logos), then the site icon.
  */
-export function logoSources(ipo: Pick<Ipo, 'logoUrl' | 'website'>): string[] {
-  const sources: string[] = [];
-  if (ipo.logoUrl) {
-    sources.push(
-      `https://images.weserv.nl/?url=${encodeURIComponent(ipo.logoUrl)}&output=png&w=400&h=200&fit=contain`,
-    );
-  }
+export function logoSources(ipo: Pick<Ipo, 'logoUrl' | 'iconUrl' | 'website'>): { uri: string; wide: boolean }[] {
+  const proxy = (url: string, w: number, h: number) =>
+    `https://images.weserv.nl/?url=${encodeURIComponent(url)}&output=png&w=${w}&h=${h}&fit=contain`;
+  const sources: { uri: string; wide: boolean }[] = [];
+  // The real logo is usually a wide wordmark, so it gets a wide box; icons stay square.
+  if (ipo.logoUrl) sources.push({ uri: proxy(ipo.logoUrl, 400, 200), wide: true });
+  if (ipo.iconUrl) sources.push({ uri: proxy(ipo.iconUrl, 256, 256), wide: false });
   const host = hostOf(ipo.website);
-  if (host) sources.push(`https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=128`);
+  if (host) {
+    sources.push({ uri: `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=128`, wide: false });
+  }
   return sources;
 }
 
@@ -37,7 +39,7 @@ export function CompanyLogo({
   fg,
   fontSize,
 }: {
-  ipo: Pick<Ipo, 'name' | 'logoUrl' | 'website'>;
+  ipo: Pick<Ipo, 'name' | 'logoUrl' | 'iconUrl' | 'website'>;
   size: number;
   radius: number;
   /** Background of the initials fallback */
@@ -47,13 +49,12 @@ export function CompanyLogo({
   fontSize: number;
 }) {
   const sources = logoSources(ipo);
-  const key = sources.join('|');
+  const key = sources.map((s) => s.uri).join('|');
   const [failed, setFailed] = useState<{ key: string; count: number }>({ key: '', count: 0 });
   const tried = failed.key === key ? failed.count : 0;
-  const uri = sources[tried];
-  // A real company logo is usually a wide wordmark, so it gets a wider box. The small site icon stays square.
-  const isWordmark = !!ipo.logoUrl && tried === 0;
-  const boxWidth = isWordmark ? Math.round(size * 2.2) : size;
+  const current = sources[tried];
+  const uri = current?.uri;
+  const boxWidth = current?.wide ? Math.round(size * 2.2) : size;
 
   if (uri) {
     return (

@@ -83,6 +83,8 @@ export interface Ipo {
   website?: string;
   /** Direct image URL for the company logo; takes priority over `website` */
   logoUrl?: string;
+  /** Large square site icon, used when there is no `logoUrl` */
+  iconUrl?: string;
 }
 
 export interface IpoFeed {

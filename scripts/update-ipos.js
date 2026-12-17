@@ -542,7 +542,9 @@ async function main() {
   const logoCache = readJson(path.join(ROOT, 'data', 'logos.json'), {});
   for (const ipo of ipos) {
     const cached = ipo.website && logoCache[ipo.website];
-    if (cached && cached.logoUrl && !ipo.logoUrl) ipo.logoUrl = cached.logoUrl;
+    if (!cached || ipo.logoUrl) continue;
+    if (cached.logoUrl) ipo.logoUrl = cached.logoUrl;
+    else if (cached.iconUrl) ipo.iconUrl = cached.iconUrl;
   }
 
   fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
