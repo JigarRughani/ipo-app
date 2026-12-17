@@ -155,6 +155,29 @@ export function Disclaimer() {
   );
 }
 
+const DISCLAIMER_POINTS = [
+  'For information only. This is not investment advice or a recommendation to apply.',
+  'GMP is an unofficial grey-market price, not recognised or verified by SEBI, NSE or BSE. It can change before listing and does not guarantee the listing price.',
+  'Calculator figures are what-if estimates, not forecasts. They ignore brokerage, taxes and allotment.',
+  'Data comes from third-party sources (NSE India, investorgain.com, Yahoo Finance) and may be delayed or incorrect.',
+  'Read the RHP and consult a SEBI-registered advisor before investing.',
+];
+
+/** Bullet list of the standard disclaimer points, for use inside a Card. */
+export function DisclaimerList() {
+  const { colors } = useTheme();
+  return (
+    <View style={{ gap: 8 }}>
+      {DISCLAIMER_POINTS.map((point) => (
+        <View key={point} style={styles.disclaimerRow}>
+          <Text style={[styles.disclaimerBullet, { color: colors.textMuted }]}>•</Text>
+          <Text style={[styles.disclaimerPoint, { color: colors.textMuted }]}>{point}</Text>
+        </View>
+      ))}
+    </View>
+  );
+}
+
 export function PrimaryButton({
   title,
   onPress,
@@ -196,6 +219,9 @@ const styles = StyleSheet.create({
   empty: { alignItems: 'center', padding: 32, gap: 8 },
   emptyTitle: { fontSize: 16, fontWeight: '700', marginTop: 4 },
   emptyMsg: { fontSize: 14, textAlign: 'center' },
+  disclaimerRow: { flexDirection: 'row', gap: 8 },
+  disclaimerBullet: { fontSize: 12, lineHeight: 18 },
+  disclaimerPoint: { flex: 1, fontSize: 12, lineHeight: 18 },
   disclaimer: { fontSize: 11, lineHeight: 16, marginTop: 20, marginBottom: 8 },
   button: {
     flexDirection: 'row',

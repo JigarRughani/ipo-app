@@ -246,6 +246,70 @@ async function mergeListingPrices(map, previous, todayIso) {
   console.log(`Listing prices found: ${found}`);
 }
 
+/** Yahoo needs a cookie + crumb before it serves company profiles. */
+async function yahooSession() {
+  const ua = HEADERS['user-agent'];
+  const first = await fetch('https://fc.yahoo.com', { headers: { 'user-agent': ua }, redirect: 'manual' });
+  const cookies = typeof first.headers.getSetCookie === 'function' ? first.headers.getSetCookie() : [];
+  const cookie = cookies.map((c) => c.split(';')[0]).join('; ');
+  const res = await fetch('https://query1.finance.yahoo.com/v1/test/getcrumb', { headers: { 'user-agent': ua, cookie } });
+  if (!res.ok) throw new Error(`crumb HTTP ${res.status}`);
+  const crumb = (await res.text()).trim();
+  if (!crumb || crumb.includes('<')) throw new Error('no crumb');
+  return { cookie, crumb };
+}
+
+async function fetchWebsite(ipo, session) {
+  const suffixes = ipo.category === 'SME' ? ['-SM.NS', '.NS'] : ['.NS'];
+  for (const suffix of suffixes) {
+    const url =
+      `https://query1.finance.yahoo.com/v10/finance/quoteSummary/${encodeURIComponent(ipo.symbol + suffix)}` +
+      `?modules=assetProfile&crumb=${encodeURIComponent(session.crumb)}`;
+    try {
+      const res = await fetch(url, { headers: { 'user-agent': HEADERS['user-agent'], cookie: session.cookie } });
+      if (!res.ok) continue;
+      const json = await res.json();
+      const site = json?.quoteSummary?.result?.[0]?.assetProfile?.website;
+      if (typeof site === 'string' && /^https?:\/\//i.test(site)) return site;
+    } catch (e) {
+      console.warn(`website ${ipo.symbol}: ${e.message}`);
+    }
+  }
+  return null;
+}
+
+/**
+ * Company websites (used by the app to show the company icon). Looked up once for IPOs that are
+ * already trading, then reused from the previous run. Never fails the run.
+ */
+async function mergeWebsites(map, previous, todayIso) {
+  let session = null;
+  let sessionFailed = false;
+  let found = 0;
+  for (const ipo of map.values()) {
+    const prev = previous.get(ipo.id);
+    if (prev && prev.website) {
+      ipo.website = prev.website;
+      continue;
+    }
+    if (!ipo.symbol || !ipo.listingDate || ipo.listingDate > todayIso || sessionFailed) continue;
+    try {
+      if (!session) session = await yahooSession();
+    } catch (e) {
+      console.warn(`website lookup: FAILED - ${e.message}`);
+      sessionFailed = true;
+      continue;
+    }
+    const site = await fetchWebsite(ipo, session);
+    await sleep(200);
+    if (site) {
+      ipo.website = site;
+      found++;
+    }
+  }
+  console.log(`Websites found: ${found}`);
+}
+
 async function mergeGmpSource(map, previous, todayIso) {
   let rows;
   try {
@@ -464,6 +528,7 @@ async function main() {
 
   await mergeGmpSource(map, previous, todayIso);
   await mergeListingPrices(map, previous, todayIso);
+  await mergeWebsites(map, previous, todayIso);
 
   const overrides = readJson(OVERRIDES_FILE, {});
   const ipos = [...map.values()]

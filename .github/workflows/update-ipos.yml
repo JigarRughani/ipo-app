@@ -28,11 +28,16 @@ jobs:
         # NSE sometimes blocks cloud IPs. A failure keeps the previous data/ipos.json.
         continue-on-error: true
 
+      - name: Fetch IPO news
+        run: node scripts/update-news.js
+        # Publisher feeds can fail. A failure keeps the previous data/news.json.
+        continue-on-error: true
+
       - name: Commit changes
         run: |
           git config user.name "ipo-data-bot"
           git config user.email "ipo-data-bot@users.noreply.github.com"
-          git add data/ipos.json
+          git add data/ipos.json data/news.json
           if git diff --cached --quiet; then
             echo "No changes"
           else

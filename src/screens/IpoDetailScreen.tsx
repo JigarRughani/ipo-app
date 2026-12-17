@@ -1,15 +1,18 @@
 import { Ionicons } from '@expo/vector-icons';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import React from 'react';
+import React, { useEffect } from 'react';
 import { ActivityIndicator, Alert, Linking, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { onDetailScreenClosed, prepareInterstitial } from '../ads/interstitial';
+import { AdBanner } from '../components/AdBanner';
 import { AllotmentPanel } from '../components/AllotmentPanel';
 import { BarChart } from '../components/Charts';
+import { CompanyLogo } from '../components/CompanyLogo';
 import { countdown, statusPill } from '../components/IpoCard';
 import { IpoTimeline } from '../components/IpoTimeline';
 import { ProfitCalculator } from '../components/ProfitCalculator';
-import { Card, Disclaimer, EmptyState, InfoRow, PrimaryButton } from '../components/ui';
+import { Card, DisclaimerList, EmptyState, InfoRow, PrimaryButton } from '../components/ui';
 import { useWatchlist } from '../context/WatchlistContext';
 import { useIpo } from '../hooks/useIpos';
 import type { RootStackParamList } from '../navigation/types';
@@ -24,7 +27,6 @@ import {
   formatTime,
   getStatus,
   gmpPercent,
-  initials,
   listingGainPercent,
   minInvestment,
 } from '../utils/ipo';
@@ -139,6 +141,12 @@ export default function IpoDetailScreen() {
     if (navigation.canGoBack()) navigation.goBack();
   };
 
+  // Load an interstitial while the user reads, and offer it (every few views) after they leave.
+  useEffect(() => {
+    prepareInterstitial();
+    return onDetailScreenClosed;
+  }, []);
+
   if (isLoading || !ipo) {
     return (
       <View style={[styles.flex, { backgroundColor: colors.background, paddingTop: insets.top + 8 }]}>
@@ -216,11 +224,7 @@ export default function IpoDetailScreen() {
           </View>
 
           <View style={styles.identity}>
-            <View style={[styles.avatar, { backgroundColor: '#FFFFFF' }]}>
-              <Text style={[styles.avatarText, { color: colors.header }]}>
-                {initials(ipo.name)}
-              </Text>
-            </View>
+            <CompanyLogo ipo={ipo} size={50} radius={14} bg="#FFFFFF" fg={colors.header} fontSize={18} />
             <View style={styles.identityText}>
               <Text style={[styles.name, { color: colors.headerText }]}>{ipo.name}</Text>
               <Text style={[styles.subtitle, { color: colors.headerMuted }]} numberOfLines={2}>
@@ -450,7 +454,12 @@ export default function IpoDetailScreen() {
 
           {ipo.rhpUrl ? <PrimaryButton title="Open RHP / Prospectus" icon="document-text-outline" onPress={() => openUrl(ipo.rhpUrl)} /> : null}
 
-          <Disclaimer />
+          <AdBanner small />
+
+          <Card style={cardStyle}>
+            <CardTitle title="Disclaimer" />
+            <DisclaimerList />
+          </Card>
         </View>
       </ScrollView>
 
@@ -497,8 +506,6 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255,255,255,0.18)',
   },
   identity: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  avatar: { width: 50, height: 50, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
-  avatarText: { fontSize: 18, fontWeight: '800' },
   identityText: { flex: 1 },
   name: { fontSize: 19, fontWeight: '800', lineHeight: 24 },
   subtitle: { fontSize: 12, marginTop: 3 },

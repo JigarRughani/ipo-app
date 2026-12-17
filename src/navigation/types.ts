@@ -7,6 +7,6 @@ export type TabParamList = {
   Home: undefined;
   Sme: undefined;
   Watchlist: undefined;
-  Tools: undefined;
+  News: undefined;
   Settings: undefined;
 };

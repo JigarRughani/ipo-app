@@ -1,10 +1,11 @@
 import { Ionicons } from '@expo/vector-icons';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   ActivityIndicator,
   Animated,
+  BackHandler,
   Easing,
   FlatList,
   Pressable,
@@ -16,6 +17,7 @@ import {
   View,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { AdBanner } from '../components/AdBanner';
 import { IpoCard } from '../components/IpoCard';
 import { PillTabs } from '../components/PillTabs';
 import { Chip, Disclaimer, EmptyState } from '../components/ui';
@@ -23,7 +25,7 @@ import { useIpos } from '../hooks/useIpos';
 import type { RootStackParamList } from '../navigation/types';
 import { useTheme } from '../theme';
 import type { Ipo, IpoCategory, IpoStatus } from '../types/ipo';
-import { formatDateTime, getStatus, listingGainPercent, parseDate } from '../utils/ipo';
+import { getStatus, listingGainPercent, parseDate } from '../utils/ipo';
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 type Group = 'ACTIVE' | 'LISTED';
@@ -63,11 +65,28 @@ export default function IpoListScreen({ category }: { category: IpoCategory }) {
   const { colors } = useTheme();
   const insets = useSafeAreaInsets();
   const navigation = useNavigation<Nav>();
-  const { ipos, isLoading, isError, refetch, isRefetching, source, updatedAt } = useIpos();
+  const { ipos, isLoading, isError, refetch, isRefetching, source } = useIpos();
 
   const [chip, setChip] = useState<StatusChip>('ALL');
   const [listedSort, setListedSort] = useState<ListedSort>('LATEST');
   const [query, setQuery] = useState('');
+  const [searching, setSearching] = useState(false);
+
+  const closeSearch = () => {
+    setQuery('');
+    setSearching(false);
+  };
+
+  // Android back button closes the search before leaving the screen.
+  useEffect(() => {
+    if (!searching) return;
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      setQuery('');
+      setSearching(false);
+      return true;
+    });
+    return () => sub.remove();
+  }, [searching]);
   const [collapsed, setCollapsed] = useState<Record<string, boolean>>({});
 
   // Pager-style tab change: both panes stay mounted and slide side by side, so nothing is
@@ -76,9 +95,14 @@ export default function IpoListScreen({ category }: { category: IpoCategory }) {
   const [paneWidth, setPaneWidth] = useState(0);
   const [progress] = useState(() => new Animated.Value(0)); // 0 = Active, 1 = Listed
 
+  // The Listed pane's ad is only created once that pane has been opened, so an ad is never
+  // loaded in a pane the user has not seen.
+  const [listedVisited, setListedVisited] = useState(false);
+
   const switchGroup = (next: Group) => {
     if (next === selected) return;
     setSelected(next);
+    if (next === 'LISTED') setListedVisited(true);
     progress.stopAnimation();
     Animated.timing(progress, {
       toValue: next === 'LISTED' ? 1 : 0,
@@ -157,37 +181,59 @@ export default function IpoListScreen({ category }: { category: IpoCategory }) {
     { value: 'CLOSED', label: `Closed ${byStatus.CLOSED.length}` },
   ];
 
-  const sourceNote =
-    source === 'sample'
-      ? 'Showing sample data'
-      : updatedAt
-        ? `Updated ${formatDateTime(updatedAt)}${
-            source === 'cache' ? ' (offline)' : source === 'snapshot' ? ' (bundled)' : ''
-          }`
-        : '';
+  // Live = fresh data from the feed. Anything else (cached, bundled, sample) is labelled as such.
+  const feedStatus =
+    source === 'remote'
+      ? { label: 'Live', live: true }
+      : source === 'sample'
+        ? { label: 'Sample data', live: false }
+        : { label: 'Offline', live: false };
 
   return (
     <View style={[styles.container, { backgroundColor: colors.background }]}>
       <View style={[styles.header, { backgroundColor: colors.header, paddingTop: insets.top + 12 }]}>
-        <View>
-          <Text style={[styles.title, { color: colors.headerText }]}>{SCREEN_TITLE[category]}</Text>
-          <Text style={[styles.subtitle, { color: colors.headerMuted }]}>{sourceNote}</Text>
-        </View>
-
-        <View style={styles.search}>
-          <Ionicons name="search" size={18} color={colors.headerMuted} />
-          <TextInput
-            value={query}
-            onChangeText={setQuery}
-            placeholder="Search IPO, symbol or sector"
-            placeholderTextColor={colors.headerMuted}
-            style={[styles.searchInput, { color: colors.headerText }]}
-            autoCorrect={false}
-          />
-          {query ? (
-            <Ionicons name="close-circle" size={18} color={colors.headerMuted} onPress={() => setQuery('')} />
-          ) : null}
-        </View>
+        {searching ? (
+          <View style={styles.search}>
+            <Ionicons name="search" size={18} color={colors.headerMuted} />
+            <TextInput
+              value={query}
+              onChangeText={setQuery}
+              onBlur={() => {
+                if (!query) setSearching(false);
+              }}
+              placeholder="Search IPO, symbol or sector"
+              placeholderTextColor={colors.headerMuted}
+              style={[styles.searchInput, { color: colors.headerText }]}
+              autoCorrect={false}
+              autoFocus
+              returnKeyType="search"
+            />
+            <Pressable onPress={closeSearch} hitSlop={8} accessibilityRole="button" accessibilityLabel="Close search">
+              <Ionicons name="close" size={20} color={colors.headerText} />
+            </Pressable>
+          </View>
+        ) : (
+          <View style={styles.titleRow}>
+            <View style={styles.titleText}>
+              <Text style={[styles.title, { color: colors.headerText }]}>{SCREEN_TITLE[category]}</Text>
+              <View style={styles.statusRow}>
+                <View
+                  style={[styles.statusDot, { backgroundColor: feedStatus.live ? '#4ADE9E' : colors.headerMuted }]}
+                />
+                <Text style={[styles.subtitle, { color: colors.headerMuted }]}>{feedStatus.label}</Text>
+              </View>
+            </View>
+            <Pressable
+              onPress={() => setSearching(true)}
+              hitSlop={6}
+              accessibilityRole="button"
+              accessibilityLabel="Search IPOs"
+              style={styles.searchBtn}
+            >
+              <Ionicons name="search" size={20} color={colors.headerText} />
+            </Pressable>
+          </View>
+        )}
 
         <PillTabs options={groupTabs} value={selected} onChange={switchGroup} />
       </View>
@@ -211,6 +257,7 @@ export default function IpoListScreen({ category }: { category: IpoCategory }) {
               sections={sections}
               keyExtractor={(i) => i.id}
               stickySectionHeadersEnabled
+              ListHeaderComponent={<AdBanner />}
               renderItem={({ item }) => <IpoCard ipo={item} onPress={() => open(item)} />}
               renderSectionHeader={({ section }) => {
                 const isCollapsed = !!collapsed[section.status];
@@ -255,6 +302,7 @@ export default function IpoListScreen({ category }: { category: IpoCategory }) {
             <FlatList
               data={listed}
               keyExtractor={(i) => i.id}
+              ListHeaderComponent={listedVisited ? <AdBanner /> : undefined}
               renderItem={({ item }) => <IpoCard ipo={item} onPress={() => open(item)} />}
               contentContainerStyle={styles.list}
               refreshControl={refresh}
@@ -280,7 +328,9 @@ const styles = StyleSheet.create({
     borderBottomRightRadius: 24,
   },
   title: { fontSize: 24, fontWeight: '800' },
-  subtitle: { fontSize: 12, marginTop: 2 },
+  subtitle: { fontSize: 12 },
+  statusRow: { flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 4 },
+  statusDot: { width: 8, height: 8, borderRadius: 4 },
   search: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -290,6 +340,16 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255,255,255,0.16)',
   },
   searchInput: { flex: 1, paddingVertical: 10, fontSize: 14 },
+  titleRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
+  titleText: { flex: 1 },
+  searchBtn: {
+    width: 40,
+    height: 40,
+    borderRadius: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: 'rgba(255,255,255,0.16)',
+  },
   panes: { flex: 1, overflow: 'hidden' },
   pane: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, paddingHorizontal: 16 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, paddingVertical: 12 },

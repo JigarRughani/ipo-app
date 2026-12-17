@@ -79,6 +79,10 @@ export interface Ipo {
   /** Rating out of 5 */
   rating?: number;
   recommendation?: 'APPLY' | 'NEUTRAL' | 'AVOID';
+  /** Company website, used to look up its icon (e.g. https://www.example.com) */
+  website?: string;
+  /** Direct image URL for the company logo; takes priority over `website` */
+  logoUrl?: string;
 }
 
 export interface IpoFeed {

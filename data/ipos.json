@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:27:51.042Z",
+  "updatedAt": "2026-12-17T10:16:16.595Z",
   "ipos": [
     {
       "id": "ig2417",
@@ -46,12 +46,12 @@
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
-        "value": 27,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "value": 29,
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 27
+            "value": 29
           }
         ],
         "source": "investorgain.com"
@@ -119,12 +119,12 @@
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
       "gmp": {
-        "value": 303,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "value": 322,
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 303
+            "value": 322
           }
         ],
         "source": "investorgain.com"
@@ -159,18 +159,18 @@
       "issueSizeCr": 306.72,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 3.597789052069426,
-        "nii": 0.039604806408544725,
-        "retail": 0.0979134083539958,
-        "total": 1.0853831775700935,
-        "updatedAt": "2026-12-17T06:27:19.338Z"
+        "qib": 10.705481975967958,
+        "nii": 0.11307877169559412,
+        "retail": 0.25189700553118444,
+        "total": 3.2088888041197787,
+        "updatedAt": "2026-12-17T10:15:38.241Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 26,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -194,22 +194,22 @@
       "issueSizeCr": 3672.8,
       "issueType": "Offer for Sale",
       "subscription": {
-        "qib": 0.0003037530511993993,
-        "nii": 0.39994147884636955,
-        "retail": 0.3546713051587829,
-        "total": 0.2631241893513293,
-        "updatedAt": "2026-12-17T06:27:20.036Z"
+        "qib": 0.2216850518263456,
+        "nii": 1.0622769681382944,
+        "retail": 0.7522209678300819,
+        "total": 0.6670798589633727,
+        "updatedAt": "2026-12-17T10:15:43.401Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
-        "value": 90,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "value": 96,
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 90
+            "value": 96
           }
         ],
         "source": "investorgain.com"
@@ -230,10 +230,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 0,
-        "nii": 0.14835417352790634,
-        "retail": 0.02216464212951219,
-        "total": 0.04324097833710805,
-        "updatedAt": "2026-12-17T06:27:21.009Z"
+        "nii": 0.15020204190492623,
+        "retail": 0.03725067777390447,
+        "total": 0.051248201691664885,
+        "updatedAt": "2026-12-17T10:15:48.642Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -253,22 +253,22 @@
       "issueSizeCr": 293.02,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 0,
-        "nii": 0.3028290359973683,
-        "retail": 0.09538429864881195,
-        "total": 0.11258408560955634,
-        "updatedAt": "2026-12-17T06:27:26.866Z"
+        "qib": 0.17065854193427113,
+        "nii": 1.0559854632037344,
+        "retail": 0.1740924572466914,
+        "total": 0.36208841129108055,
+        "updatedAt": "2026-12-17T10:15:49.131Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
-        "value": 4.7,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "value": 5.2,
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 4.7
+            "value": 5.2
           }
         ],
         "source": "investorgain.com"
@@ -291,8 +291,8 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 0.33,
-        "updatedAt": "2026-12-17T06:27:27.515Z"
+        "total": 0.96,
+        "updatedAt": "2026-12-17T10:15:54.311Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -312,22 +312,22 @@
       "issueSizeCr": 425,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 0.7532428930470039,
-        "nii": 2.836627235251615,
-        "retail": 1.1602435901493406,
-        "total": 1.4095445657025851,
-        "updatedAt": "2026-12-17T06:27:07.007Z"
+        "qib": 0.9295056755444636,
+        "nii": 3.4205833382782584,
+        "retail": 1.6957727945498278,
+        "total": 1.8554168501399937,
+        "updatedAt": "2026-12-17T10:15:27.205Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
       "listingDate": "2026-12-23",
       "gmp": {
-        "value": 6,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "value": 5,
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 6
+            "value": 5
           }
         ],
         "source": "investorgain.com"
@@ -347,26 +347,15 @@
       "issueSizeCr": 2115,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 1.0678555376724415,
-        "nii": 0.08946410268178133,
-        "retail": 0.18059175699221847,
-        "total": 0.41523975685034126,
-        "updatedAt": "2026-12-17T06:27:13.032Z"
+        "qib": 1.0782202265932985,
+        "nii": 0.11863230576643387,
+        "retail": 0.23644020223518578,
+        "total": 0.45334451204856213,
+        "updatedAt": "2026-12-17T10:15:32.966Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
-      "listingDate": "2026-12-23",
-      "gmp": {
-        "value": 1,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-17",
-            "value": 1
-          }
-        ],
-        "source": "investorgain.com"
-      }
+      "listingDate": "2026-12-23"
     },
     {
       "id": "add",
@@ -385,8 +374,8 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 1.81,
-        "updatedAt": "2026-12-17T06:26:55.249Z"
+        "total": 17.96,
+        "updatedAt": "2026-12-17T10:15:21.225Z"
       },
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
@@ -409,19 +398,19 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 1.03,
-        "updatedAt": "2026-12-17T06:27:00.703Z"
+        "total": 1.96,
+        "updatedAt": "2026-12-17T10:15:21.705Z"
       },
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
       "listingDate": "2026-12-22",
       "gmp": {
-        "value": 20,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "value": 2,
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 20
+            "value": 2
           }
         ],
         "source": "investorgain.com"
@@ -442,12 +431,12 @@
       "refundDate": "2026-12-21",
       "listingDate": "2026-12-22",
       "gmp": {
-        "value": 12,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "value": 8,
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 12
+            "value": 8
           }
         ],
         "source": "investorgain.com"
@@ -489,7 +478,7 @@
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-17T06:27:33.278Z"
+        "updatedAt": "2026-12-17T10:15:59.609Z"
       }
     },
     {
@@ -513,15 +502,15 @@
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-17T06:27:38.776Z"
+        "updatedAt": "2026-12-17T10:16:04.727Z"
       },
       "gmp": {
-        "value": 46,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "value": 42,
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
-            "value": 46
+            "value": 42
           }
         ],
         "source": "investorgain.com"
@@ -543,7 +532,7 @@
       "listingDate": "2026-12-18",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-17T11:37:00+05:30",
+        "updatedAt": "2026-12-17T14:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -574,7 +563,7 @@
         "nii": 2.092833018137036,
         "retail": 0.5837306182039629,
         "total": 2.793782484142089,
-        "updatedAt": "2026-12-17T06:27:44.860Z"
+        "updatedAt": "2026-12-17T10:16:05.184Z"
       },
       "gmp": {
         "value": 3,
@@ -587,7 +576,8 @@
         ],
         "source": "investorgain.com"
       },
-      "listingPrice": 177.95
+      "listingPrice": 177.95,
+      "website": "https://www.fibe.in"
     },
     {
       "id": "lalbaba",
@@ -610,7 +600,7 @@
         "nii": 67.07743123061013,
         "retail": 16.0421468459152,
         "total": 62.71250137834228,
-        "updatedAt": "2026-12-17T06:27:50.389Z"
+        "updatedAt": "2026-12-17T10:16:05.623Z"
       },
       "gmp": {
         "value": 114,
@@ -623,7 +613,8 @@
         ],
         "source": "investorgain.com"
       },
-      "listingPrice": 530.05
+      "listingPrice": 530.05,
+      "website": "https://lalbabagroup.com"
     },
     {
       "id": "veritasfin",
@@ -649,7 +640,8 @@
         "total": 1.0612965536201604,
         "updatedAt": "2026-12-16T14:58:13.452Z"
       },
-      "listingPrice": 316
+      "listingPrice": 316,
+      "website": "https://www.veritasfin.in"
     },
     {
       "id": "incrdfin",
@@ -675,7 +667,8 @@
         "total": 4.405024363673657,
         "updatedAt": "2026-12-16T14:58:08.237Z"
       },
-      "listingPrice": 149.51
+      "listingPrice": 149.51,
+      "website": "https://www.incredholdings.com"
     },
     {
       "id": "acol",
@@ -775,7 +768,8 @@
         ],
         "source": "investorgain.com"
       },
-      "listingPrice": 250.5
+      "listingPrice": 250.5,
+      "website": "https://mehtaindia.com"
     },
     {
       "id": "milegears",
@@ -812,7 +806,8 @@
         ],
         "source": "investorgain.com"
       },
-      "listingPrice": 222
+      "listingPrice": 222,
+      "website": "https://milestonegroup.co.in"
     },
     {
       "id": "ig2068",
@@ -864,7 +859,8 @@
         ],
         "source": "investorgain.com"
       },
-      "listingPrice": 147.48
+      "listingPrice": 147.48,
+      "website": "https://www.gvfpl.com"
     },
     {
       "id": "yogiraj",
@@ -990,7 +986,8 @@
         ],
         "source": "investorgain.com"
       },
-      "listingPrice": 494
+      "listingPrice": 494,
+      "website": "https://www.integrismedtech.com"
     },
     {
       "id": "tmcindia",
@@ -1027,7 +1024,8 @@
         ],
         "source": "investorgain.com"
       },
-      "listingPrice": 796
+      "listingPrice": 796,
+      "website": "https://www.tmc-india.com"
     },
     {
       "id": "travelplus",
@@ -1053,7 +1051,8 @@
         "total": 0.9588674723763737,
         "updatedAt": "2026-12-16T14:37:07.727Z"
       },
-      "listingPrice": 144.5
+      "listingPrice": 144.5,
+      "website": "https://www.travelplusapp.com"
     },
     {
       "id": "sbtapes",
@@ -1105,7 +1104,8 @@
         "total": 81.83846769322996,
         "updatedAt": "2026-12-16T14:37:18.415Z"
       },
-      "listingPrice": 924
+      "listingPrice": 924,
+      "website": "https://www.encubeethicals.com"
     },
     {
       "id": "monomark",
@@ -1131,7 +1131,8 @@
         "total": 139.82402075103516,
         "updatedAt": "2026-12-16T14:37:23.602Z"
       },
-      "listingPrice": 80.88
+      "listingPrice": 80.88,
+      "website": "https://www.monomark.co.in"
     },
     {
       "id": "swara",
@@ -1157,7 +1158,8 @@
         "total": 0.6639133073211136,
         "updatedAt": "2026-12-16T14:37:28.907Z"
       },
-      "listingPrice": 91
+      "listingPrice": 91,
+      "website": "https://swarababy.com"
     },
     {
       "id": "matangi",
@@ -1183,7 +1185,8 @@
         "total": 218.25841404929943,
         "updatedAt": "2026-12-16T14:37:34.223Z"
       },
-      "listingPrice": 139.42
+      "listingPrice": 139.42,
+      "website": "https://matangirubber.com"
     },
     {
       "id": "ajpack",
@@ -1261,7 +1264,8 @@
         "total": 3.0796975534196522,
         "updatedAt": "2026-12-16T14:37:50.046Z"
       },
-      "listingPrice": 192
+      "listingPrice": 192,
+      "website": "https://www.foodlink.global"
     },
     {
       "id": "shreesidhi",
@@ -1313,7 +1317,8 @@
         "total": 1.518426102831304,
         "updatedAt": "2026-12-16T14:38:00.567Z"
       },
-      "listingPrice": 131
+      "listingPrice": 131,
+      "website": "https://www.mahanadicoal.in"
     },
     {
       "id": "watrana",
@@ -1365,7 +1370,8 @@
         "total": 17.06646573119182,
         "updatedAt": "2026-12-16T14:38:10.914Z"
       },
-      "listingPrice": 225
+      "listingPrice": 225,
+      "website": "https://www.crystalcropprotection.com"
     }
   ]
 }

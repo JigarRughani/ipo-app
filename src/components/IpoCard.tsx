@@ -2,6 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
 import { Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import { useWatchlist } from '../context/WatchlistContext';
+import { CompanyLogo } from './CompanyLogo';
 import { useTheme, type Colors } from '../theme';
 import type { Ipo, IpoStatus } from '../types/ipo';
 import {
@@ -18,7 +19,6 @@ import {
   getAllotmentState,
   getStatus,
   gmpPercent,
-  initials,
   listingGainPercent,
   minInvestment,
 } from '../utils/ipo';
@@ -151,9 +151,6 @@ export function IpoCard({ ipo, onPress }: { ipo: Ipo; onPress: () => void }) {
   const gain = listingGainPercent(ipo);
   const trend = (n?: number) => (n === undefined ? undefined : n >= 0 ? colors.success : colors.danger);
   const subs = ipo.subscription?.total;
-  const showBar = (status === 'OPEN' || status === 'CLOSED') && !!subs && subs > 0;
-  const barPct = Math.min(100, ((subs ?? 0) / 5) * 100);
-
   const share = () => {
     Share.share({ message: buildShareText(ipo) }).catch(() => {});
   };
@@ -196,9 +193,7 @@ export function IpoCard({ ipo, onPress }: { ipo: Ipo; onPress: () => void }) {
       >
         <View style={styles.body}>
           <View style={styles.topRow}>
-            <View style={[styles.avatar, { backgroundColor: avatar.bg }]}>
-              <Text style={[styles.avatarText, { color: avatar.fg }]}>{initials(ipo.name)}</Text>
-            </View>
+            <CompanyLogo ipo={ipo} size={44} radius={12} bg={avatar.bg} fg={avatar.fg} fontSize={16} />
             <View style={styles.flex} />
             <View style={[styles.pill, { backgroundColor: pillColors.bg }]}>
               <View style={[styles.pillDot, { backgroundColor: pillColors.fg }]} />
@@ -266,12 +261,6 @@ export function IpoCard({ ipo, onPress }: { ipo: Ipo; onPress: () => void }) {
               </>
             )}
           </View>
-
-          {showBar ? (
-            <View style={[styles.barTrack, { backgroundColor: colors.cardAlt }]}>
-              <View style={[styles.barFill, { width: `${barPct}%`, backgroundColor: colors.primary }]} />
-            </View>
-          ) : null}
         </View>
 
         {footer ? (
@@ -305,8 +294,6 @@ const styles = StyleSheet.create({
   },
   body: { padding: 12, gap: 10 },
   topRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  avatar: { width: 44, height: 44, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
-  avatarText: { fontSize: 16, fontWeight: '800' },
   pill: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingHorizontal: 9, paddingVertical: 5, borderRadius: 8 },
   pillDot: { width: 6, height: 6, borderRadius: 3 },
   pillText: { fontSize: 11, fontWeight: '700' },
@@ -329,8 +316,6 @@ const styles = StyleSheet.create({
   cellLabelRow: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   cellLabel: { fontSize: 10.5 },
   cellValue: { fontSize: 13.5, fontWeight: '800' },
-  barTrack: { height: 5, borderRadius: 999, overflow: 'hidden' },
-  barFill: { height: '100%', borderRadius: 999 },
   footer: {
     flexDirection: 'row',
     alignItems: 'center',

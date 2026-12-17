@@ -1,5 +1,5 @@
 {
-  "_readme": "Manual data merged into ipos.json by scripts/update-ipos.js. Key = NSE symbol. Any IPO field can be overridden (lotSize, registrar, gmp, rating, recommendation, about, objectives, strengths, risks, financials, rhpUrl, allotmentUrl, leadManagers, sector...). Keys starting with _ are ignored.",
+  "_readme": "Manual data merged into ipos.json by scripts/update-ipos.js. Key = NSE symbol. Any IPO field can be overridden (lotSize, registrar, gmp, rating, recommendation, about, objectives, strengths, risks, financials, rhpUrl, allotmentUrl, leadManagers, sector...). Keys starting with _ are ignored. Company icon: listed IPOs get their website automatically. For an active IPO add \"website\" (https://www.company.com) and the app shows that site's icon; or add \"logoUrl\" (direct image link) to use a specific logo. Without either, the app shows the initials.",
   "_example": {
     "SYMBOL": {
       "lotSize": 100,

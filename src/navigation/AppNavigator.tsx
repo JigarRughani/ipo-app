@@ -6,9 +6,9 @@ import React from 'react';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import HomeScreen from '../screens/HomeScreen';
 import IpoDetailScreen from '../screens/IpoDetailScreen';
+import NewsScreen from '../screens/NewsScreen';
 import SettingsScreen from '../screens/SettingsScreen';
 import SmeScreen from '../screens/SmeScreen';
-import ToolsScreen from '../screens/ToolsScreen';
 import WatchlistScreen from '../screens/WatchlistScreen';
 import { useTheme } from '../theme';
 import type { RootStackParamList, TabParamList } from './types';
@@ -20,7 +20,7 @@ const ICONS: Record<keyof TabParamList, [keyof typeof Ionicons.glyphMap, keyof t
   Home: ['business', 'business-outline'],
   Sme: ['rocket', 'rocket-outline'],
   Watchlist: ['star', 'star-outline'],
-  Tools: ['calculator', 'calculator-outline'],
+  News: ['newspaper', 'newspaper-outline'],
   Settings: ['settings', 'settings-outline'],
 };
 
@@ -56,7 +56,7 @@ function Tabs() {
       <Tab.Screen name="Home" component={HomeScreen} options={{ title: 'Mainboard' }} />
       <Tab.Screen name="Sme" component={SmeScreen} options={{ title: 'SME' }} />
       <Tab.Screen name="Watchlist" component={WatchlistScreen} />
-      <Tab.Screen name="Tools" component={ToolsScreen} options={{ title: 'Calculator' }} />
+      <Tab.Screen name="News" component={NewsScreen} />
       <Tab.Screen name="Settings" component={SettingsScreen} />
     </Tab.Navigator>
   );
