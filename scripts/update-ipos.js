@@ -329,12 +329,20 @@ async function main() {
     loadSource('past issues', () => getJson('/api/public-past-issues')),
   ]);
 
-  if (!current && !upcoming && !past) {
-    console.error('All sources failed; keeping existing data/ipos.json untouched.');
-    process.exit(1);
-  }
-
+  // NSE sometimes blocks cloud IPs (GitHub Actions) for a while. In that case keep the previous IPO
+  // list and still refresh the other sources (GMP, listing prices) instead of failing the whole run.
+  let nseDown = false;
   const map = new Map();
+  if (!current && !upcoming && !past) {
+    const stored = readJson(OUT_FILE, {}).ipos || [];
+    if (!stored.length) {
+      console.error('All sources failed and there is no previous data/ipos.json.');
+      process.exit(1);
+    }
+    console.warn('NSE unavailable: keeping the previous IPO list, refreshing GMP and listing prices only.');
+    nseDown = true;
+    for (const p of stored) map.set(p.id, p);
+  }
 
   for (const row of current || []) {
     if (isTrustUnit(row.companyName)) continue;
@@ -431,7 +439,7 @@ async function main() {
     }
     detailCandidates.push(ipo);
   }
-  for (const ipo of detailCandidates) {
+  for (const ipo of nseDown ? [] : detailCandidates) {
     try {
       const series = ipo._series || (ipo.category === 'SME' ? 'SME' : 'EQ');
       const detail = await getJson(`/api/ipo-detail?symbol=${encodeURIComponent(ipo.symbol)}&series=${series}`, 2);
