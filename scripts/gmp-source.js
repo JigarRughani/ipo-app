@@ -94,10 +94,33 @@ function normalizeName(name) {
     .trim();
 }
 
+/**
+ * The site no longer prints the GMP column in the HTML table. The page embeds its rows as JSON
+ * (Next.js payload) with the GMP as a percentage of the issue price: `~gmp_percent_calc`.
+ * GMP (Rs) = percent * issue price / 100. A 0% value means "no GMP yet" (the old table showed Rs --).
+ * Returns Map(id -> gmp in Rs).
+ */
+function parseEmbeddedGmp(html) {
+  const out = new Map();
+  const parts = html.replace(/\\"/g, '"').split('"~orderby1":').slice(1);
+  for (const p of parts) {
+    const id = (p.match(/"~id":(\d+)/) || [])[1];
+    const pct = parseFloat((p.match(/"~gmp_percent_calc":"?(-?[\d.]+)/) || [])[1]);
+    const price = parseFloat((p.match(/"Price \(₹\)":"([\d.,]+)"/) || [])[1]);
+    if (!id || !Number.isFinite(pct) || pct === 0 || !Number.isFinite(price) || price <= 0) continue;
+    const raw = (pct * price) / 100;
+    // Percent has 2 decimals, so snap to a whole rupee when very close, otherwise keep 1 decimal.
+    const snapped = Math.abs(raw - Math.round(raw)) < 0.1 ? Math.round(raw) : Math.round(raw * 10) / 10;
+    out.set(id, snapped);
+  }
+  return out;
+}
+
 async function fetchGmpRows() {
   const res = await fetch(URL, { headers: HEADERS });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const html = await res.text();
+  const embeddedGmp = parseEmbeddedGmp(html);
   const rows = html.match(/<tr[\s\S]*?<\/tr>/g) || [];
   const now = new Date();
   const result = [];
@@ -123,7 +146,7 @@ async function fetchGmpRows() {
       key: normalizeName(name),
       isSme: /SME/i.test(exchangeTag),
       exchange: /BSE SME/i.test(exchangeTag) ? 'BSE SME' : /NSE SME/i.test(exchangeTag) ? 'NSE SME' : undefined,
-      gmp: parseGmp(cells.GMP),
+      gmp: parseGmp(cells.GMP) ?? embeddedGmp.get(titleMatch[1]),
       gmpUpdatedAt: parseUpdated(cells['Updated-On'], now),
       price: price && price > 0 ? price : undefined,
       lotSize: numberFrom(cells.Lot),
