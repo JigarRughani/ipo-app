@@ -17,7 +17,7 @@ export function logoSources(ipo: Pick<Ipo, 'logoUrl' | 'website'>): string[] {
   const sources: string[] = [];
   if (ipo.logoUrl) {
     sources.push(
-      `https://images.weserv.nl/?url=${encodeURIComponent(ipo.logoUrl)}&output=png&w=256&h=256&fit=contain`,
+      `https://images.weserv.nl/?url=${encodeURIComponent(ipo.logoUrl)}&output=png&w=400&h=200&fit=contain`,
     );
   }
   const host = hostOf(ipo.website);
@@ -51,11 +51,14 @@ export function CompanyLogo({
   const [failed, setFailed] = useState<{ key: string; count: number }>({ key: '', count: 0 });
   const tried = failed.key === key ? failed.count : 0;
   const uri = sources[tried];
+  // A real company logo is usually a wide wordmark, so it gets a wider box. The small site icon stays square.
+  const isWordmark = !!ipo.logoUrl && tried === 0;
+  const boxWidth = isWordmark ? Math.round(size * 2.2) : size;
 
   if (uri) {
     return (
       <View
-        style={[styles.box, styles.logoBox, { width: size, height: size, borderRadius: radius }]}
+        style={[styles.box, styles.logoBox, { width: boxWidth, height: size, borderRadius: radius }]}
       >
         <Image
           key={uri}
@@ -63,7 +66,7 @@ export function CompanyLogo({
           onError={() => setFailed({ key, count: tried + 1 })}
           resizeMode="contain"
           accessibilityLabel={`${ipo.name} logo`}
-          style={{ width: size * 0.86, height: size * 0.86 }}
+          style={{ width: boxWidth - size * 0.14, height: size * 0.86 }}
         />
       </View>
     );

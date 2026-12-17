@@ -538,6 +538,13 @@ async function main() {
     })
     .sort((a, b) => (a.openDate < b.openDate ? 1 : a.openDate > b.openDate ? -1 : 0));
 
+  // Logos found by scripts/update-logos.js (cached per website); logos set in overrides.json win.
+  const logoCache = readJson(path.join(ROOT, 'data', 'logos.json'), {});
+  for (const ipo of ipos) {
+    const cached = ipo.website && logoCache[ipo.website];
+    if (cached && cached.logoUrl && !ipo.logoUrl) ipo.logoUrl = cached.logoUrl;
+  }
+
   fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
   fs.writeFileSync(OUT_FILE, JSON.stringify({ updatedAt: new Date().toISOString(), ipos }, null, 2) + '\n');
   console.log(`Wrote ${ipos.length} IPOs to ${path.relative(ROOT, OUT_FILE)}`);
