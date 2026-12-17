@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:19:55.015Z",
+  "updatedAt": "2026-12-17T10:30:30.766Z",
   "ipos": [
     {
       "id": "ig2417",
@@ -160,10 +160,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 10.705481975967958,
-        "nii": 0.1144886515353805,
-        "retail": 0.2565248903299638,
-        "total": 3.211504863627694,
-        "updatedAt": "2026-12-17T10:19:13.505Z"
+        "nii": 0.11493724966622162,
+        "retail": 0.2633637230593172,
+        "total": 3.2150204081632654,
+        "updatedAt": "2026-12-17T10:30:07.873Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -194,11 +194,11 @@
       "issueSizeCr": 3672.8,
       "issueType": "Offer for Sale",
       "subscription": {
-        "qib": 0.2216850518263456,
-        "nii": 1.1072459155150796,
-        "retail": 0.7632694783557735,
-        "total": 0.6822403177665094,
-        "updatedAt": "2026-12-17T10:19:18.646Z"
+        "qib": 0.2217134021111242,
+        "nii": 1.1234973771939067,
+        "retail": 0.772419098457014,
+        "total": 0.690305684164087,
+        "updatedAt": "2026-12-17T10:30:08.471Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -231,9 +231,9 @@
       "subscription": {
         "qib": 0,
         "nii": 0.15020204190492623,
-        "retail": 0.037504881874198835,
-        "total": 0.05137639615423784,
-        "updatedAt": "2026-12-17T10:19:23.851Z"
+        "retail": 0.03815994628649584,
+        "total": 0.05170674342317584,
+        "updatedAt": "2026-12-17T10:30:09.155Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -254,10 +254,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 0.17065854193427113,
-        "nii": 1.056455402738181,
-        "retail": 0.1750994705347912,
-        "total": 0.3626926192639404,
-        "updatedAt": "2026-12-17T10:19:24.482Z"
+        "nii": 1.0670133776120805,
+        "retail": 0.1783621935882345,
+        "total": 0.36658640397792625,
+        "updatedAt": "2026-12-17T10:30:09.715Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -292,7 +292,7 @@
         "nii": 0,
         "retail": 0,
         "total": 0.96,
-        "updatedAt": "2026-12-17T10:19:29.714Z"
+        "updatedAt": "2026-12-17T10:30:10.301Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -313,10 +313,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 0.9295056755444636,
-        "nii": 3.4243496259891306,
-        "retail": 1.69841762330329,
-        "total": 1.8575671701199934,
-        "updatedAt": "2026-12-17T10:19:12.429Z"
+        "nii": 3.477168407862082,
+        "retail": 1.7286386812656451,
+        "total": 1.8842547030224572,
+        "updatedAt": "2026-12-17T10:30:06.296Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
@@ -347,11 +347,11 @@
       "issueSizeCr": 2115,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 1.0782202265932985,
-        "nii": 0.11909415433180193,
-        "retail": 0.23672269213439148,
-        "total": 0.4535863684087088,
-        "updatedAt": "2026-12-17T10:19:12.979Z"
+        "qib": 1.078408553192769,
+        "nii": 0.12320595175357385,
+        "retail": 0.2392823965271942,
+        "total": 0.45580878078895387,
+        "updatedAt": "2026-12-17T10:30:06.862Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
@@ -374,8 +374,8 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 18.35,
-        "updatedAt": "2026-12-17T10:19:11.228Z"
+        "total": 19.29,
+        "updatedAt": "2026-12-17T10:30:05.178Z"
       },
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
@@ -398,8 +398,8 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 1.97,
-        "updatedAt": "2026-12-17T10:19:11.823Z"
+        "total": 2.01,
+        "updatedAt": "2026-12-17T10:30:05.757Z"
       },
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
@@ -478,7 +478,7 @@
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-17T10:19:35.244Z"
+        "updatedAt": "2026-12-17T10:30:15.618Z"
       }
     },
     {
@@ -502,7 +502,7 @@
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-17T10:19:40.591Z"
+        "updatedAt": "2026-12-17T10:30:21.461Z"
       },
       "gmp": {
         "value": 42,
@@ -563,7 +563,7 @@
         "nii": 2.092833018137036,
         "retail": 0.5837306182039629,
         "total": 2.793782484142089,
-        "updatedAt": "2026-12-17T10:19:46.558Z"
+        "updatedAt": "2026-12-17T10:30:27.199Z"
       },
       "gmp": {
         "value": 3,
@@ -600,7 +600,7 @@
         "nii": 67.07743123061013,
         "retail": 16.0421468459152,
         "total": 62.71250137834228,
-        "updatedAt": "2026-12-17T10:19:51.794Z"
+        "updatedAt": "2026-12-17T10:30:27.849Z"
       },
       "gmp": {
         "value": 114,
@@ -615,33 +615,6 @@
       },
       "listingPrice": 530.05,
       "website": "https://lalbabagroup.com"
-    },
-    {
-      "id": "incrdfin",
-      "name": "InCred Holdings Limited",
-      "symbol": "INCRDFIN",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "priceBandMin": 123,
-      "priceBandMax": 130,
-      "lotSize": 115,
-      "issueSizeCr": 1494.05,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-16",
-      "allotmentDate": "2026-12-14",
-      "refundDate": "2026-12-15",
-      "sector": "Holding Company",
-      "subscription": {
-        "qib": 13.049872286144453,
-        "nii": 1.7700174478941144,
-        "retail": 0.8751434203522266,
-        "total": 4.405024363673657,
-        "updatedAt": "2026-12-16T14:58:08.237Z"
-      },
-      "listingPrice": 149.51,
-      "website": "https://www.incredholdings.com"
     },
     {
       "id": "veritasfin",
@@ -669,6 +642,33 @@
       },
       "listingPrice": 316,
       "website": "https://www.veritasfin.in"
+    },
+    {
+      "id": "incrdfin",
+      "name": "InCred Holdings Limited",
+      "symbol": "INCRDFIN",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "priceBandMin": 123,
+      "priceBandMax": 130,
+      "lotSize": 115,
+      "issueSizeCr": 1494.05,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-16",
+      "allotmentDate": "2026-12-14",
+      "refundDate": "2026-12-15",
+      "sector": "Holding Company",
+      "subscription": {
+        "qib": 13.049872286144453,
+        "nii": 1.7700174478941144,
+        "retail": 0.8751434203522266,
+        "total": 4.405024363673657,
+        "updatedAt": "2026-12-16T14:58:08.237Z"
+      },
+      "listingPrice": 149.51,
+      "website": "https://www.incredholdings.com"
     },
     {
       "id": "acol",
@@ -863,43 +863,6 @@
       "website": "https://www.gvfpl.com"
     },
     {
-      "id": "sfabtech",
-      "name": "Shreyas Fabtech Limited",
-      "symbol": "SFABTECH",
-      "category": "SME",
-      "exchange": "NSE SME",
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "priceBandMin": 66,
-      "priceBandMax": 70,
-      "lotSize": 2000,
-      "issueSizeCr": 40.4,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-14",
-      "allotmentDate": "2026-12-10",
-      "refundDate": "2026-12-11",
-      "sector": "Iron & Steel Products",
-      "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "retail": 0,
-        "total": 0,
-        "updatedAt": "2026-12-16T14:36:52.018Z"
-      },
-      "gmp": {
-        "value": 3,
-        "updatedAt": "2026-12-14T09:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-14",
-            "value": 3
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "listingPrice": 78.35
-    },
-    {
       "id": "yogiraj",
       "name": "Yogiraj Powertech Limited",
       "symbol": "YOGIRAJ",
@@ -935,6 +898,43 @@
         "source": "investorgain.com"
       },
       "listingPrice": 66.05
+    },
+    {
+      "id": "sfabtech",
+      "name": "Shreyas Fabtech Limited",
+      "symbol": "SFABTECH",
+      "category": "SME",
+      "exchange": "NSE SME",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "priceBandMin": 66,
+      "priceBandMax": 70,
+      "lotSize": 2000,
+      "issueSizeCr": 40.4,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-14",
+      "allotmentDate": "2026-12-10",
+      "refundDate": "2026-12-11",
+      "sector": "Iron & Steel Products",
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0,
+        "updatedAt": "2026-12-16T14:36:52.018Z"
+      },
+      "gmp": {
+        "value": 3,
+        "updatedAt": "2026-12-14T09:37:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-14",
+            "value": 3
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 78.35
     },
     {
       "id": "ig2300",
@@ -1108,33 +1108,6 @@
       "website": "https://www.encubeethicals.com"
     },
     {
-      "id": "swara",
-      "name": "Swara Baby Products Limited",
-      "symbol": "SWARA",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-02",
-      "closeDate": "2026-12-04",
-      "priceBandMin": 105,
-      "priceBandMax": 111,
-      "lotSize": 0,
-      "issueSizeCr": 592.54,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-09",
-      "allotmentDate": "2026-12-07",
-      "refundDate": "2026-12-08",
-      "sector": "Personal Care",
-      "subscription": {
-        "qib": 1.6000314835695533,
-        "nii": 0.3096878679381616,
-        "retail": 0.2753543661971831,
-        "total": 0.6639133073211136,
-        "updatedAt": "2026-12-16T14:37:28.907Z"
-      },
-      "listingPrice": 91,
-      "website": "https://swarababy.com"
-    },
-    {
       "id": "monomark",
       "name": "Monomark Engineering (India) Limited",
       "symbol": "MONOMARK",
@@ -1160,6 +1133,33 @@
       },
       "listingPrice": 80.88,
       "website": "https://www.monomark.co.in"
+    },
+    {
+      "id": "swara",
+      "name": "Swara Baby Products Limited",
+      "symbol": "SWARA",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-02",
+      "closeDate": "2026-12-04",
+      "priceBandMin": 105,
+      "priceBandMax": 111,
+      "lotSize": 0,
+      "issueSizeCr": 592.54,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-09",
+      "allotmentDate": "2026-12-07",
+      "refundDate": "2026-12-08",
+      "sector": "Personal Care",
+      "subscription": {
+        "qib": 1.6000314835695533,
+        "nii": 0.3096878679381616,
+        "retail": 0.2753543661971831,
+        "total": 0.6639133073211136,
+        "updatedAt": "2026-12-16T14:37:28.907Z"
+      },
+      "listingPrice": 91,
+      "website": "https://swarababy.com"
     },
     {
       "id": "matangi",
