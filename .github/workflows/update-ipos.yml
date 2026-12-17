@@ -1,0 +1,41 @@
+name: Update IPO data
+
+on:
+  schedule:
+    # Every 30 minutes (UTC). GitHub may delay scheduled runs by several minutes.
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ipos
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch IPO data
+        run: node scripts/update-ipos.js
+        # NSE sometimes blocks cloud IPs. A failure keeps the previous data/ipos.json.
+        continue-on-error: true
+
+      - name: Commit changes
+        run: |
+          git config user.name "ipo-data-bot"
+          git config user.email "ipo-data-bot@users.noreply.github.com"
+          git add data/ipos.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: update IPO data"
+            git push
+          fi
