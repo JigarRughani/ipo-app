@@ -5,9 +5,120 @@
       "lotSize": 100,
       "registrar": "Link Intime",
       "sector": "Healthcare",
-      "gmp": { "value": 25, "history": [{ "date": "2026-12-15", "value": 20 }, { "date": "2026-12-16", "value": 25 }] },
+      "gmp": {
+        "value": 25,
+        "history": [
+          {
+            "date": "2026-12-15",
+            "value": 20
+          },
+          {
+            "date": "2026-12-16",
+            "value": 25
+          }
+        ]
+      },
       "rating": 4,
       "recommendation": "APPLY"
     }
+  },
+  "ANJALILAB": {
+    "website": "https://anjalilabtech.com"
+  },
+  "CARLINDIA": {
+    "website": "https://carlsbergindia.com"
+  },
+  "ATOMBERG": {
+    "website": "https://atomberg.com"
+  },
+  "ig2417": {
+    "website": "https://maharajapolyfab.in"
+  },
+  "ig2091": {
+    "website": "https://www.krishna.build"
+  },
+  "ig2387": {
+    "website": "https://www.sagardefence.com"
+  },
+  "ig1882": {
+    "website": "https://www.supreetchemicals.com"
+  },
+  "ig1634": {
+    "website": "https://www.ecofuel.in"
+  },
+  "ig1629": {
+    "website": "https://www.neptuneholidays.com"
+  },
+  "ig2350": {
+    "website": "https://www.aparadvertisers.com"
+  },
+  "APPLCONTNR": {
+    "website": "https://www.applcontainers.com"
+  },
+  "HOTELPOLO": {
+    "website": "https://www.polohotelsandresorts.com"
+  },
+  "UJINPHARMA": {
+    "website": "https://www.ujinpharma.com"
+  },
+  "HARITIND": {
+    "website": "https://www.haritindustries.com"
+  },
+  "SILLVERTON": {
+    "website": "https://sillvertonindustries.com"
+  },
+  "SVATANTRA": {
+    "website": "https://www.svatantramicrofin.com"
+  },
+  "ADD": {
+    "website": "https://alpsd.com"
+  },
+  "DASRA": {
+    "website": "https://dasrahealthcare.com"
+  },
+  "ig2363": {
+    "website": "https://metatechventures.com"
+  },
+  "ig2404": {
+    "website": "https://paptechcorp.in"
+  },
+  "PRISMOYO": {
+    "website": "https://prismlife.com"
+  },
+  "ig2002": {
+    "website": "https://www.govindahnutrition.com"
+  },
+  "ACOL": {
+    "website": "https://adityaco.in"
+  },
+  "ig1976": {
+    "website": "https://sobofilms.com"
+  },
+  "ig2068": {
+    "website": "https://motheragrifood.com"
+  },
+  "YOGIRAJ": {
+    "website": "https://www.yogirajpowertech.com"
+  },
+  "SFABTECH": {
+    "website": "https://www.shreyas.biz"
+  },
+  "ig2300": {
+    "website": "https://cloudinteriors.in"
+  },
+  "SBTAPES": {
+    "website": "https://www.shreebalajeegroup.com"
+  },
+  "AJPACK": {
+    "website": "https://ajpack.net"
+  },
+  "AIRPRO": {
+    "website": "https://airpronetworks.com"
+  },
+  "SHREESIDHI": {
+    "website": "https://shreesiddhivinayakgreentech.com"
+  },
+  "WATRANA": {
+    "website": "https://www.watranarentals.com"
   }
 }
