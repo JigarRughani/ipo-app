@@ -27,10 +27,24 @@ export const BUNDLED_SOURCE: 'snapshot' | 'sample' = 'snapshot';
  * Leave empty to show Google's test ads. Never use your real ID while developing: clicking
  * your own live ads can get the AdMob account disabled.
  */
-export const ADMOB_BANNER_UNIT_ID: string = '';
+/**
+ * Ads switch. `true` = Google's test ads (safe to tap). Set it to `false` only for the release you
+ * publish, after pasting your live ad unit IDs below. Debug builds (`__DEV__`) always show test ads,
+ * so tapping ads while developing can never hurt the AdMob account.
+ *
+ * Also needed for live ads: your AdMob App ID in app.json (`androidAppId`), then rebuild the app.
+ */
+export const USE_TEST_ADS = true;
 
-/** AdMob interstitial ad unit ID. Leave empty to show Google's test ads. */
-export const ADMOB_INTERSTITIAL_UNIT_ID: string = '';
+/** Live AdMob ad unit IDs (`ca-app-pub-xxxxxxxxxxxxxxxx/yyyyyyyyyy`, with a "/"). */
+const LIVE_BANNER_UNIT_ID = 'ca-app-pub-8778069815222413/1722852495';
+const LIVE_INTERSTITIAL_UNIT_ID = 'ca-app-pub-8778069815222413/1174031467';
+
+const showLiveAds = !USE_TEST_ADS && !__DEV__;
+
+/** Empty = the ad components fall back to Google's test unit IDs. */
+export const ADMOB_BANNER_UNIT_ID: string = showLiveAds ? LIVE_BANNER_UNIT_ID : '';
+export const ADMOB_INTERSTITIAL_UNIT_ID: string = showLiveAds ? LIVE_INTERSTITIAL_UNIT_ID : '';
 
 /** Network timeout for the feed request (ms). */
 export const FETCH_TIMEOUT_MS = 12000;
