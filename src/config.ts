@@ -30,18 +30,14 @@ export const NEWS_URL: string =
 export const BUNDLED_SOURCE: 'snapshot' | 'sample' = 'snapshot';
 
 /**
- * AdMob banner ad unit ID (looks like `ca-app-pub-xxxxxxxxxxxxxxxx/yyyyyyyyyy`).
- * Leave empty to show Google's test ads. Never use your real ID while developing: clicking
- * your own live ads can get the AdMob account disabled.
+ * Ads are automatic:
+ *  - Debug / dev builds (`npx expo start`, `npx expo run:android`) always show Google's test ads,
+ *    so tapping ads while developing can never hurt the AdMob account.
+ *  - Release builds (`gradlew assembleRelease` / `bundleRelease`, `run:android --variant release`)
+ *    show your live ads automatically.
+ * Set `USE_TEST_ADS` to `true` only if you want test ads even in a release build.
  */
-/**
- * Ads switch. `true` = Google's test ads (safe to tap). Set it to `false` only for the release you
- * publish, after pasting your live ad unit IDs below. Debug builds (`__DEV__`) always show test ads,
- * so tapping ads while developing can never hurt the AdMob account.
- *
- * Also needed for live ads: your AdMob App ID in app.json (`androidAppId`), then rebuild the app.
- */
-export const USE_TEST_ADS = true;
+export const USE_TEST_ADS = false;
 
 /** Live AdMob ad unit IDs (`ca-app-pub-xxxxxxxxxxxxxxxx/yyyyyyyyyy`, with a "/"). */
 const LIVE_BANNER_UNIT_ID = 'ca-app-pub-8778069815222413/1722852495';
