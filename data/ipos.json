@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:53:31.747Z",
+  "updatedAt": "2026-12-17T11:10:51.747Z",
   "ipos": [
     {
       "id": "ig2417",
@@ -31,7 +31,8 @@
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
-      "website": "https://www.krishna.build"
+      "website": "https://www.krishna.build",
+      "logoUrl": "https://krishna.build/assets/images/logo.png"
     },
     {
       "id": "ig2387",
@@ -101,7 +102,8 @@
       "allotmentDate": "2026-12-24",
       "refundDate": "2026-12-25",
       "listingDate": "2026-12-29",
-      "website": "https://www.ecofuel.in"
+      "website": "https://www.ecofuel.in",
+      "logoUrl": "https://ecofuel.in/wp-content/uploads/2026/07/Frame-3-1.png"
     },
     {
       "id": "ig1629",
@@ -117,7 +119,8 @@
       "allotmentDate": "2026-12-24",
       "refundDate": "2026-12-25",
       "listingDate": "2026-12-29",
-      "website": "https://www.neptuneholidays.com"
+      "website": "https://www.neptuneholidays.com",
+      "logoUrl": "https://www.neptuneholidays.com/img/logo.png"
     },
     {
       "id": "anjalilab",
@@ -163,7 +166,8 @@
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
-      "website": "https://www.aparadvertisers.com"
+      "website": "https://www.aparadvertisers.com",
+      "logoUrl": "https://www.aparadvertisers.com/assets/img/logo.png"
     },
     {
       "id": "applcontnr",
@@ -180,10 +184,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 10.705481975967958,
-        "nii": 0.20443257676902538,
-        "retail": 0.28533587640663743,
-        "total": 3.2451840549303834,
-        "updatedAt": "2026-12-17T10:52:55.287Z"
+        "nii": 0.2078931909212283,
+        "retail": 0.29287507152393666,
+        "total": 3.249695212664505,
+        "updatedAt": "2026-12-17T11:10:21.774Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -199,7 +203,8 @@
         ],
         "source": "investorgain.com"
       },
-      "website": "https://www.applcontainers.com"
+      "website": "https://www.applcontainers.com",
+      "logoUrl": "https://www.applcontainers.com/assets/images/logo-bw.webp"
     },
     {
       "id": "carlindia",
@@ -216,10 +221,10 @@
       "issueType": "Offer for Sale",
       "subscription": {
         "qib": 0.221988804877545,
-        "nii": 1.3571820020220886,
-        "retail": 0.8191912806363661,
-        "total": 0.7638457412633766,
-        "updatedAt": "2026-12-17T10:53:00.447Z"
+        "nii": 1.4001232292259547,
+        "retail": 0.8343523180167193,
+        "total": 0.7806279520042758,
+        "updatedAt": "2026-12-17T11:10:22.436Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -253,9 +258,9 @@
       "subscription": {
         "qib": 0,
         "nii": 0.15020204190492623,
-        "retail": 0.03916698560689273,
-        "total": 0.05221459071721485,
-        "updatedAt": "2026-12-17T10:53:05.719Z"
+        "retail": 0.039734056292164775,
+        "total": 0.052500562979877596,
+        "updatedAt": "2026-12-17T11:10:23.111Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -278,10 +283,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 0.17408910053573107,
-        "nii": 1.2523888593001034,
-        "retail": 0.18977501085336543,
-        "total": 0.4129962897154852,
-        "updatedAt": "2026-12-17T10:53:11.081Z"
+        "nii": 1.2670509727748362,
+        "retail": 0.19303773390680876,
+        "total": 0.4177695327010782,
+        "updatedAt": "2026-12-17T11:10:23.441Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -316,8 +321,8 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 0.96,
-        "updatedAt": "2026-12-17T10:53:11.733Z"
+        "total": 1.19,
+        "updatedAt": "2026-12-17T11:10:28.825Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -340,10 +345,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 0.9321125399203629,
-        "nii": 3.5330047575997683,
-        "retail": 1.7728034319944153,
-        "total": 1.91936186781008,
-        "updatedAt": "2026-12-17T10:52:49.195Z"
+        "nii": 3.711540408183211,
+        "retail": 1.8226565092701537,
+        "total": 1.9831645126961024,
+        "updatedAt": "2026-12-17T11:10:20.556Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
@@ -359,7 +364,8 @@
         ],
         "source": "investorgain.com"
       },
-      "website": "https://sillvertonindustries.com"
+      "website": "https://sillvertonindustries.com",
+      "logoUrl": "https://sillvertonindustries.com/assets/images/logo.webp"
     },
     {
       "id": "svatantra",
@@ -376,10 +382,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 1.0785397092174,
-        "nii": 0.12700835547621572,
-        "retail": 0.2443037986130752,
-        "total": 0.4593490246748798,
-        "updatedAt": "2026-12-17T10:52:54.522Z"
+        "nii": 0.15148632944072274,
+        "retail": 0.2501861222965355,
+        "total": 0.4675350054944886,
+        "updatedAt": "2026-12-17T11:10:21.172Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
@@ -403,8 +409,8 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 19.9,
-        "updatedAt": "2026-12-17T10:52:43.166Z"
+        "total": 20.13,
+        "updatedAt": "2026-12-17T11:10:19.370Z"
       },
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
@@ -429,8 +435,8 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 2.04,
-        "updatedAt": "2026-12-17T10:52:43.841Z"
+        "total": 2.05,
+        "updatedAt": "2026-12-17T11:10:19.951Z"
       },
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
@@ -513,7 +519,7 @@
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-17T10:53:12.287Z"
+        "updatedAt": "2026-12-17T11:10:34.228Z"
       },
       "website": "https://prismlife.com",
       "logoUrl": "https://prismlife.com/img/PrismMainLogo.webp"
@@ -539,7 +545,7 @@
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-17T10:53:20.382Z"
+        "updatedAt": "2026-12-17T11:10:40.179Z"
       },
       "gmp": {
         "value": 41,
@@ -580,7 +586,8 @@
         ],
         "source": "investorgain.com"
       },
-      "website": "https://www.govindahnutrition.com"
+      "website": "https://www.govindahnutrition.com",
+      "logoUrl": "https://static.wixstatic.com/media/6f66a5_86cb5863125b43f49c129aba705d78d1~mv2.webp/v1/fill/w_100,h_100,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/govin%20milk%20logo.webp"
     },
     {
       "id": "fibe",
@@ -603,7 +610,7 @@
         "nii": 2.092833018137036,
         "retail": 0.5837306182039629,
         "total": 2.793782484142089,
-        "updatedAt": "2026-12-17T10:53:25.768Z"
+        "updatedAt": "2026-12-17T11:10:45.559Z"
       },
       "sector": "Other Financial Services",
       "gmp": {
@@ -618,7 +625,8 @@
         "source": "investorgain.com"
       },
       "listingPrice": 177.95,
-      "website": "https://www.fibe.in"
+      "website": "https://www.fibe.in",
+      "logoUrl": "https://www.fibe.in/fibe-india.svg"
     },
     {
       "id": "lalbaba",
@@ -641,7 +649,7 @@
         "nii": 67.07743123061013,
         "retail": 16.0421468459152,
         "total": 62.71250137834228,
-        "updatedAt": "2026-12-17T10:53:30.897Z"
+        "updatedAt": "2026-12-17T11:10:50.981Z"
       },
       "sector": "Other Industrial Products",
       "gmp": {
@@ -657,33 +665,6 @@
       },
       "listingPrice": 530.05,
       "website": "https://lalbabagroup.com"
-    },
-    {
-      "id": "veritasfin",
-      "name": "Veritas Finance Limited",
-      "symbol": "VERITASFIN",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "priceBandMin": 333,
-      "priceBandMax": 351,
-      "lotSize": 42,
-      "issueSizeCr": 1183.57,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-16",
-      "allotmentDate": "2026-12-14",
-      "refundDate": "2026-12-15",
-      "sector": "Non Banking Financial Company (NBFC)",
-      "subscription": {
-        "qib": 3.0655201280429503,
-        "nii": 0.530529355006619,
-        "retail": 0.16486757084545106,
-        "total": 1.0612965536201604,
-        "updatedAt": "2026-12-16T14:58:13.452Z"
-      },
-      "listingPrice": 316,
-      "website": "https://www.veritasfin.in"
     },
     {
       "id": "incrdfin",
@@ -711,6 +692,34 @@
       },
       "listingPrice": 149.51,
       "website": "https://www.incredholdings.com"
+    },
+    {
+      "id": "veritasfin",
+      "name": "Veritas Finance Limited",
+      "symbol": "VERITASFIN",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "priceBandMin": 333,
+      "priceBandMax": 351,
+      "lotSize": 42,
+      "issueSizeCr": 1183.57,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-16",
+      "allotmentDate": "2026-12-14",
+      "refundDate": "2026-12-15",
+      "sector": "Non Banking Financial Company (NBFC)",
+      "subscription": {
+        "qib": 3.0655201280429503,
+        "nii": 0.530529355006619,
+        "retail": 0.16486757084545106,
+        "total": 1.0612965536201604,
+        "updatedAt": "2026-12-16T14:58:13.452Z"
+      },
+      "listingPrice": 316,
+      "website": "https://www.veritasfin.in",
+      "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
     },
     {
       "id": "acol",
@@ -869,7 +878,8 @@
       "allotmentDate": "2026-12-11",
       "refundDate": "2026-12-14",
       "listingDate": "2026-12-15",
-      "website": "https://motheragrifood.com"
+      "website": "https://motheragrifood.com",
+      "logoUrl": "https://motheragrifood.com/wp-content/uploads/2024/08/MOTHER-AGTI-FOOD-LIMITTED-LOGO.png"
     },
     {
       "id": "gujvictory",
@@ -907,46 +917,8 @@
         "source": "investorgain.com"
       },
       "listingPrice": 147.48,
-      "website": "https://www.gvfpl.com"
-    },
-    {
-      "id": "yogiraj",
-      "name": "Yogiraj Powertech Limited",
-      "symbol": "YOGIRAJ",
-      "category": "SME",
-      "exchange": "NSE SME",
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "priceBandMin": 81,
-      "priceBandMax": 81,
-      "lotSize": 1600,
-      "issueSizeCr": 52.73,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-14",
-      "allotmentDate": "2026-12-10",
-      "refundDate": "2026-12-11",
-      "sector": "Civil Construction",
-      "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "retail": 0,
-        "total": 0,
-        "updatedAt": "2026-12-16T14:36:46.755Z"
-      },
-      "gmp": {
-        "value": 1,
-        "updatedAt": "2026-12-14T09:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-14",
-            "value": 1
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "listingPrice": 66.05,
-      "website": "https://www.yogirajpowertech.com",
-      "logoUrl": "https://www.yogirajpowertech.com/YPL_logo.png"
+      "website": "https://www.gvfpl.com",
+      "logoUrl": "https://www.gvfpl.com/wp-content/uploads/2026/03/logo-GVFLimited.webp"
     },
     {
       "id": "sfabtech",
@@ -988,6 +960,45 @@
       "logoUrl": "https://www.shreyas.biz/wp-content/uploads/2023/10/logo.png"
     },
     {
+      "id": "yogiraj",
+      "name": "Yogiraj Powertech Limited",
+      "symbol": "YOGIRAJ",
+      "category": "SME",
+      "exchange": "NSE SME",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "priceBandMin": 81,
+      "priceBandMax": 81,
+      "lotSize": 1600,
+      "issueSizeCr": 52.73,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-14",
+      "allotmentDate": "2026-12-10",
+      "refundDate": "2026-12-11",
+      "sector": "Civil Construction",
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0,
+        "updatedAt": "2026-12-16T14:36:46.755Z"
+      },
+      "gmp": {
+        "value": 1,
+        "updatedAt": "2026-12-14T09:37:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-14",
+            "value": 1
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 66.05,
+      "website": "https://www.yogirajpowertech.com",
+      "logoUrl": "https://www.yogirajpowertech.com/YPL_logo.png"
+    },
+    {
       "id": "ig2300",
       "name": "Cloud Interiors",
       "category": "SME",
@@ -1001,7 +1012,8 @@
       "allotmentDate": "2026-12-10",
       "refundDate": "2026-12-11",
       "listingDate": "2026-12-14",
-      "website": "https://cloudinteriors.in"
+      "website": "https://cloudinteriors.in",
+      "logoUrl": "https://cloudinteriors.in/images/CI_Logo.svg"
     },
     {
       "id": "integris",
@@ -1133,7 +1145,8 @@
         "updatedAt": "2026-12-16T14:37:12.964Z"
       },
       "listingPrice": 145.35,
-      "website": "https://www.shreebalajeegroup.com"
+      "website": "https://www.shreebalajeegroup.com",
+      "logoUrl": "https://shreebalajeegroup.com/wp-content/uploads/2025/01/WhatsApp_Image_2025-01-17_at_11.35.35_AM-removebg-preview.png"
     },
     {
       "id": "encube",
@@ -1163,33 +1176,6 @@
       "website": "https://www.encubeethicals.com"
     },
     {
-      "id": "monomark",
-      "name": "Monomark Engineering (India) Limited",
-      "symbol": "MONOMARK",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-02",
-      "closeDate": "2026-12-04",
-      "priceBandMin": 60,
-      "priceBandMax": 65,
-      "lotSize": 0,
-      "issueSizeCr": 122.91,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-09",
-      "allotmentDate": "2026-12-07",
-      "refundDate": "2026-12-08",
-      "sector": "Diversified Commercial Services",
-      "subscription": {
-        "qib": 133.27423256589924,
-        "nii": 270.70683732269504,
-        "retail": 87.34578772013327,
-        "total": 139.82402075103516,
-        "updatedAt": "2026-12-16T14:37:23.602Z"
-      },
-      "listingPrice": 80.88,
-      "website": "https://www.monomark.co.in"
-    },
-    {
       "id": "swara",
       "name": "Swara Baby Products Limited",
       "symbol": "SWARA",
@@ -1216,6 +1202,34 @@
       "listingPrice": 91,
       "website": "https://swarababy.com",
       "logoUrl": "https://www.swarababy.com/wp-content/uploads/2026/08/site-footer-swara-baby-group-logo-1.png"
+    },
+    {
+      "id": "monomark",
+      "name": "Monomark Engineering (India) Limited",
+      "symbol": "MONOMARK",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-02",
+      "closeDate": "2026-12-04",
+      "priceBandMin": 60,
+      "priceBandMax": 65,
+      "lotSize": 0,
+      "issueSizeCr": 122.91,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-09",
+      "allotmentDate": "2026-12-07",
+      "refundDate": "2026-12-08",
+      "sector": "Diversified Commercial Services",
+      "subscription": {
+        "qib": 133.27423256589924,
+        "nii": 270.70683732269504,
+        "retail": 87.34578772013327,
+        "total": 139.82402075103516,
+        "updatedAt": "2026-12-16T14:37:23.602Z"
+      },
+      "listingPrice": 80.88,
+      "website": "https://www.monomark.co.in",
+      "logoUrl": "https://monomark.co.in/wp-content/uploads/2022/11/mono-mark-engineering-blue-e1642414907724.png"
     },
     {
       "id": "matangi",
@@ -1297,7 +1311,8 @@
         "updatedAt": "2026-12-16T14:37:44.730Z"
       },
       "listingPrice": 81.05,
-      "website": "https://airpronetworks.com"
+      "website": "https://airpronetworks.com",
+      "logoUrl": "https://airpronetworks.com/wp-content/uploads/2023/07/logo.png"
     },
     {
       "id": "foodlink",
@@ -1406,7 +1421,8 @@
         "updatedAt": "2026-12-16T14:38:05.863Z"
       },
       "listingPrice": 232.55,
-      "website": "https://www.watranarentals.com"
+      "website": "https://www.watranarentals.com",
+      "logoUrl": "https://www.watranarentals.com/assets/images/fbots-logo.png"
     },
     {
       "id": "crystalcp",
