@@ -150,7 +150,7 @@ export function Disclaimer() {
     <Text style={[styles.disclaimer, { color: colors.textMuted }]}>
       Disclaimer: This app is for information only and is not investment advice. GMP is unofficial
       grey-market data and may be inaccurate. Please read the RHP and consult a SEBI-registered
-      advisor before investing.
+      advisor before investing. Data comes from third-party sources and may be delayed or incorrect.
     </Text>
   );
 }

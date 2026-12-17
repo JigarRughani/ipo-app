@@ -1,39 +1,33 @@
 import { Ionicons } from '@expo/vector-icons';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import React, { useLayoutEffect, useState } from 'react';
-import { ActivityIndicator, Alert, Linking, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { BarChart, HBar } from '../components/Charts';
-import { Badge, Card, Disclaimer, EmptyState, InfoRow, PrimaryButton, SectionTitle, Segmented } from '../components/ui';
+import React from 'react';
+import { ActivityIndicator, Alert, Linking, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AllotmentPanel } from '../components/AllotmentPanel';
+import { BarChart } from '../components/Charts';
+import { countdown, statusPill } from '../components/IpoCard';
+import { IpoTimeline } from '../components/IpoTimeline';
+import { ProfitCalculator } from '../components/ProfitCalculator';
+import { Card, Disclaimer, EmptyState, InfoRow, PrimaryButton } from '../components/ui';
 import { useWatchlist } from '../context/WatchlistContext';
 import { useIpo } from '../hooks/useIpos';
 import type { RootStackParamList } from '../navigation/types';
 import { useTheme } from '../theme';
 import {
-  formatDate,
+  buildShareText,
   formatDateTime,
   formatIssueSize,
-  formatLotSize,
   formatPercent,
   formatPriceBand,
   formatRupee,
-  formatTimes,
+  formatTime,
   getStatus,
   gmpPercent,
+  initials,
   listingGainPercent,
   minInvestment,
 } from '../utils/ipo';
-
-type Tab = 'OVERVIEW' | 'GMP' | 'FINANCIALS' | 'ALLOTMENT';
-const TABS: { value: Tab; label: string }[] = [
-  { value: 'OVERVIEW', label: 'Overview' },
-  { value: 'GMP', label: 'GMP & Subs' },
-  { value: 'FINANCIALS', label: 'Financials' },
-  { value: 'ALLOTMENT', label: 'Allotment' },
-];
-
-const REC_TONE = { APPLY: 'success', NEUTRAL: 'warning', AVOID: 'danger' } as const;
 
 async function openUrl(url?: string) {
   if (!url) return;
@@ -44,278 +38,511 @@ async function openUrl(url?: string) {
   }
 }
 
+/** "+₹1,248" / "-₹87" */
+function signedRupee(value: number, fractionDigits = 0): string {
+  return `${value > 0 ? '+' : ''}${formatRupee(value, fractionDigits)}`;
+}
+
+function CardTitle({ title, right }: { title: string; right?: string }) {
+  const { colors } = useTheme();
+  return (
+    <View style={styles.cardTitleRow}>
+      <Text style={[styles.cardTitle, { color: colors.text }]}>{title}</Text>
+      {right ? <Text style={[styles.cardTitleRight, { color: colors.textMuted }]}>{right}</Text> : null}
+    </View>
+  );
+}
+
+function HeaderButton({
+  icon,
+  label,
+  onPress,
+  color = '#FFFFFF',
+}: {
+  icon: keyof typeof Ionicons.glyphMap;
+  label: string;
+  onPress: () => void;
+  color?: string;
+}) {
+  return (
+    <Pressable
+      onPress={onPress}
+      hitSlop={6}
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      style={({ pressed }) => [styles.headerBtn, { opacity: pressed ? 0.7 : 1 }]}
+    >
+      <Ionicons name={icon} size={18} color={color} />
+    </Pressable>
+  );
+}
+
+function Metric({ label, value, sub, color }: { label: string; value: string; sub?: string; color?: string }) {
+  const { colors } = useTheme();
+  return (
+    <View style={styles.metric}>
+      <Text style={[styles.metricLabel, { color: colors.textMuted }]} numberOfLines={1}>
+        {label}
+      </Text>
+      <Text style={[styles.metricValue, { color: color ?? colors.text }]} numberOfLines={1} adjustsFontSizeToFit>
+        {value}
+      </Text>
+      {sub ? <Text style={[styles.metricSub, { color: color ?? colors.textMuted }]}>{sub}</Text> : null}
+    </View>
+  );
+}
+
+function BarRow({
+  label,
+  value,
+  max,
+  color,
+  valueText,
+  valueColor,
+  labelWidth = 66,
+}: {
+  label: string;
+  value: number;
+  max: number;
+  color: string;
+  valueText: string;
+  valueColor?: string;
+  labelWidth?: number;
+}) {
+  const { colors } = useTheme();
+  const pct = Math.max(2, Math.min(100, (value / Math.max(max, 0.0001)) * 100));
+  return (
+    <View style={styles.barRow}>
+      <Text style={[styles.barLabel, { color: colors.textMuted, width: labelWidth }]} numberOfLines={1}>
+        {label}
+      </Text>
+      <View style={[styles.barTrack, { backgroundColor: colors.cardAlt }]}>
+        <View style={{ width: `${pct}%`, height: '100%', borderRadius: 999, backgroundColor: color }} />
+      </View>
+      <Text style={[styles.barValue, { color: valueColor ?? colors.text }]} numberOfLines={1}>
+        {valueText}
+      </Text>
+    </View>
+  );
+}
+
 export default function IpoDetailScreen() {
   const { colors } = useTheme();
+  const insets = useSafeAreaInsets();
   const route = useRoute<RouteProp<RootStackParamList, 'IpoDetail'>>();
   const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>();
   const { ipo, isLoading } = useIpo(route.params.id);
   const { isWatched, toggle } = useWatchlist();
-  const [tab, setTab] = useState<Tab>('OVERVIEW');
-
   const watched = isWatched(route.params.id);
 
-  useLayoutEffect(() => {
-    navigation.setOptions({
-      headerRight: () => (
-        <Ionicons
-          name={watched ? 'star' : 'star-outline'}
-          size={24}
-          color={watched ? '#F5B301' : colors.textMuted}
-          onPress={() => toggle(route.params.id)}
-          accessibilityLabel={watched ? 'Remove from watchlist' : 'Add to watchlist'}
-        />
-      ),
-    });
-  }, [navigation, watched, colors.textMuted, toggle, route.params.id]);
+  const goBack = () => {
+    if (navigation.canGoBack()) navigation.goBack();
+  };
 
-  if (isLoading) return <ActivityIndicator style={{ marginTop: 40 }} color={colors.primary} />;
-  if (!ipo) return <EmptyState icon="alert-circle-outline" title="IPO not found" />;
+  if (isLoading || !ipo) {
+    return (
+      <View style={[styles.flex, { backgroundColor: colors.background, paddingTop: insets.top + 8 }]}>
+        <View style={styles.plainTop}>
+          <Pressable onPress={goBack} hitSlop={8} accessibilityRole="button" accessibilityLabel="Back">
+            <Ionicons name="arrow-back" size={24} color={colors.text} />
+          </Pressable>
+        </View>
+        {isLoading ? (
+          <ActivityIndicator style={{ marginTop: 40 }} color={colors.primary} />
+        ) : (
+          <>
+            <EmptyState icon="alert-circle-outline" title="IPO not found" />
+            <View style={{ paddingHorizontal: 16 }}>
+              <PrimaryButton title="Go back" onPress={goBack} />
+            </View>
+          </>
+        )}
+      </View>
+    );
+  }
 
   const status = getStatus(ipo);
+  const listed = status === 'LISTED';
   const gmpPct = gmpPercent(ipo);
   const gain = listingGainPercent(ipo);
-  const green = (n?: number) => (n === undefined ? colors.text : n >= 0 ? colors.success : colors.danger);
-  const expectedListing = ipo.gmp ? ipo.priceBandMax + ipo.gmp.value : undefined;
+  const pill = statusPill(ipo, status);
+  const chip = countdown(ipo, status);
+  const tone = (n?: number) => (n === undefined ? colors.text : n >= 0 ? colors.success : colors.danger);
+
+  const subtitle = [ipo.category === 'SME' ? 'SME' : 'Mainboard', ipo.exchange, ipo.issueType].filter(Boolean).join(' · ');
+
+  const lot = ipo.lotSize;
+  const gmpValue = ipo.gmp?.value;
+  const sub = ipo.subscription;
+  const hasCategories = !!sub && (sub.qib > 0 || sub.nii > 0 || sub.retail > 0);
+  const subMax = sub ? Math.max(sub.qib, sub.nii, sub.retail, sub.total, 1) : 1;
+
+  const history = ipo.gmp?.history.slice(-7) ?? [];
+
+  const details: [string, string][] = (
+    [
+      ['Issue size', ipo.issueSizeCr ? formatIssueSize(ipo.issueSizeCr) : ''],
+      ['Lot size', lot > 0 ? `${lot} shares` : ''],
+      ['Issue type', ipo.issueType ?? ''],
+      ['Exchange', ipo.exchange],
+      ['Sector', ipo.sector ?? ''],
+      ['Face value', ipo.faceValue ? formatRupee(ipo.faceValue) : ''],
+      ['Registrar', ipo.registrar ?? ''],
+      ['Lead managers', ipo.leadManagers?.join(', ') ?? ''],
+    ] as [string, string][]
+  ).filter(([, v]) => !!v);
+
+  const share = () => {
+    Share.share({ message: buildShareText(ipo) }).catch(() => {});
+  };
+
+  const cardStyle = [styles.card, { shadowColor: colors.shadow }];
+
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={styles.content}>
-      <Text style={[styles.name, { color: colors.text }]}>{ipo.name}</Text>
-      <View style={styles.badges}>
-        <Badge label={status} tone={status === 'OPEN' ? 'success' : status === 'UPCOMING' ? 'info' : status === 'CLOSED' ? 'warning' : 'neutral'} />
-        <Badge label={ipo.category === 'SME' ? 'SME' : 'Mainboard'} />
-        <Badge label={ipo.exchange} />
-        {ipo.recommendation ? <Badge label={ipo.recommendation} tone={REC_TONE[ipo.recommendation]} /> : null}
-      </View>
-
-      <Card style={styles.hero}>
-        <View style={styles.heroRow}>
-          <View style={styles.heroCell}>
-            <Text style={[styles.heroLabel, { color: colors.textMuted }]}>Price band</Text>
-            <Text style={[styles.heroValue, { color: colors.text }]}>{formatPriceBand(ipo)}</Text>
+    <View style={[styles.flex, { backgroundColor: colors.background }]}>
+      <ScrollView contentContainerStyle={{ paddingBottom: 24 }} showsVerticalScrollIndicator={false}>
+        <View style={[styles.header, { backgroundColor: colors.header, paddingTop: insets.top + 8 }]}>
+          <View style={styles.topRow}>
+            <HeaderButton icon="arrow-back" label="Back" onPress={goBack} />
+            <View style={styles.topActions}>
+              <HeaderButton icon="share-social-outline" label="Share" onPress={share} />
+              <HeaderButton
+                icon={watched ? 'star' : 'star-outline'}
+                label={watched ? 'Remove from watchlist' : 'Add to watchlist'}
+                onPress={() => toggle(ipo.id)}
+                color={watched ? '#F5B301' : '#FFFFFF'}
+              />
+            </View>
           </View>
-          <View style={styles.heroCell}>
-            <Text style={[styles.heroLabel, { color: colors.textMuted }]}>Min. investment</Text>
-            <Text style={[styles.heroValue, { color: colors.text }]}>
-              {ipo.lotSize > 0 ? formatRupee(minInvestment(ipo)) : '—'}
-            </Text>
+
+          <View style={styles.identity}>
+            <View style={[styles.avatar, { backgroundColor: '#FFFFFF' }]}>
+              <Text style={[styles.avatarText, { color: colors.header }]}>
+                {initials(ipo.name)}
+              </Text>
+            </View>
+            <View style={styles.identityText}>
+              <Text style={[styles.name, { color: colors.headerText }]}>{ipo.name}</Text>
+              <Text style={[styles.subtitle, { color: colors.headerMuted }]} numberOfLines={2}>
+                {subtitle}
+              </Text>
+            </View>
+          </View>
+
+          <View style={styles.chips}>
+            <View style={[styles.headerChip, { backgroundColor: '#FFFFFF' }]}>
+              <Text style={[styles.headerChipText, { color: colors.header }]}>{pill.label}</Text>
+            </View>
+            {chip ? (
+              <View style={[styles.headerChip, { backgroundColor: 'rgba(255,255,255,0.18)' }]}>
+                <Text style={[styles.headerChipText, { color: '#FFFFFF' }]}>{chip.label}</Text>
+              </View>
+            ) : null}
           </View>
         </View>
-        <View style={styles.heroRow}>
-          <View style={styles.heroCell}>
-            <Text style={[styles.heroLabel, { color: colors.textMuted }]}>
-              {status === 'LISTED' ? 'Listing gain' : 'GMP'}
-            </Text>
-            <Text style={[styles.heroValue, { color: status === 'LISTED' ? green(gain) : green(ipo.gmp?.value) }]}>
-              {status === 'LISTED'
-                ? formatPercent(gain)
-                : ipo.gmp
-                  ? `${formatRupee(ipo.gmp.value)} (${formatPercent(gmpPct)})`
-                  : '—'}
-            </Text>
-          </View>
-          <View style={styles.heroCell}>
-            <Text style={[styles.heroLabel, { color: colors.textMuted }]}>Subscription</Text>
-            <Text style={[styles.heroValue, { color: colors.text }]}>{formatTimes(ipo.subscription?.total)}</Text>
-          </View>
-        </View>
-      </Card>
 
-      <View style={{ marginTop: 14 }}>
-        <Segmented options={TABS} value={tab} onChange={setTab} />
-      </View>
-
-      {tab === 'OVERVIEW' && (
-        <>
-          <SectionTitle>IPO details</SectionTitle>
-          <Card>
-            <InfoRow label="Open date" value={formatDate(ipo.openDate)} />
-            <InfoRow label="Close date" value={formatDate(ipo.closeDate)} />
-            <InfoRow label="Allotment date" value={formatDate(ipo.allotmentDate)} />
-            <InfoRow label="Refund date" value={formatDate(ipo.refundDate)} />
-            <InfoRow label="Listing date" value={formatDate(ipo.listingDate)} />
-            <InfoRow label="Lot size" value={formatLotSize(ipo.lotSize)} />
-            <InfoRow label="Issue size" value={formatIssueSize(ipo.issueSizeCr)} />
-            <InfoRow label="Issue type" value={ipo.issueType ?? '—'} />
-            <InfoRow label="Face value" value={ipo.faceValue ? formatRupee(ipo.faceValue) : '—'} />
-            <InfoRow label="Registrar" value={ipo.registrar ?? '—'} />
-            <InfoRow label="Lead managers" value={ipo.leadManagers?.join(', ') ?? '—'} last />
+        <View style={styles.body}>
+          <Card style={cardStyle}>
+            <View style={styles.metrics}>
+              {listed ? (
+                <>
+                  <Metric label="Issue price" value={formatRupee(ipo.priceBandMax)} />
+                  <Metric
+                    label="Listed at"
+                    value={ipo.listingPrice ? formatRupee(ipo.listingPrice, Number.isInteger(ipo.listingPrice) ? 0 : 2) : '—'}
+                  />
+                  <Metric label="Listing gain" value={formatPercent(gain)} color={gain === undefined ? undefined : tone(gain)} />
+                </>
+              ) : (
+                <>
+                  <Metric label="Price band" value={formatPriceBand(ipo)} />
+                  <Metric label="Min. investment" value={lot > 0 ? formatRupee(minInvestment(ipo)) : '—'} />
+                  <Metric
+                    label="GMP"
+                    value={gmpValue !== undefined ? formatRupee(gmpValue, Number.isInteger(gmpValue) ? 0 : 1) : '—'}
+                    sub={gmpValue !== undefined ? formatPercent(gmpPct) : undefined}
+                    color={gmpValue !== undefined ? tone(gmpValue) : undefined}
+                  />
+                </>
+              )}
+            </View>
           </Card>
 
+          <Card style={cardStyle}>
+            <CardTitle title="Timeline" />
+            <IpoTimeline ipo={ipo} />
+          </Card>
+
+          {!listed && lot > 0 ? (
+            <Card style={cardStyle}>
+              <CardTitle title="Profit calculator" right="Estimate" />
+              <ProfitCalculator ipo={ipo} />
+            </Card>
+          ) : null}
+
+          {listed && ipo.listingPrice ? (
+            <Card style={cardStyle}>
+              <CardTitle title="Listing result" right="Per share" />
+              <View style={{ gap: 10 }}>
+                <BarRow
+                  label="Issue price"
+                  value={ipo.priceBandMax}
+                  max={Math.max(ipo.priceBandMax, ipo.listingPrice)}
+                  color={colors.textMuted}
+                  valueText={formatRupee(ipo.priceBandMax)}
+                  labelWidth={78}
+                />
+                <BarRow
+                  label="Listed at"
+                  value={ipo.listingPrice}
+                  max={Math.max(ipo.priceBandMax, ipo.listingPrice)}
+                  color={tone(gain)}
+                  valueText={formatRupee(ipo.listingPrice, Number.isInteger(ipo.listingPrice) ? 0 : 2)}
+                  valueColor={tone(gain)}
+                  labelWidth={78}
+                />
+              </View>
+              <Text style={[styles.note, { color: colors.textMuted, borderTopColor: colors.border }]}>
+                {lot > 0
+                  ? `If you applied for 1 lot of ${lot} shares: about ${signedRupee(
+                      Math.round((ipo.listingPrice - ipo.priceBandMax) * lot),
+                    )} at the listing price, before charges. `
+                  : ''}
+                Past listing performance does not indicate future results.
+              </Text>
+            </Card>
+          ) : null}
+
+          {status !== 'UPCOMING' ? (
+            <Card style={cardStyle}>
+              <CardTitle title="Subscription" right={sub ? `${listed ? 'Final · ' : 'Updated '}${formatTime(sub.updatedAt)}` : undefined} />
+              {sub && (hasCategories || sub.total > 0) ? (
+                <View style={{ gap: 10 }}>
+                  {hasCategories ? (
+                    <>
+                      <BarRow label="QIB" value={sub.qib} max={subMax} color={colors.primary} valueText={`${sub.qib.toFixed(2)}x`} />
+                      <BarRow label="NII / HNI" value={sub.nii} max={subMax} color={colors.primary} valueText={`${sub.nii.toFixed(2)}x`} />
+                      <BarRow label="Retail" value={sub.retail} max={subMax} color={colors.primary} valueText={`${sub.retail.toFixed(2)}x`} />
+                    </>
+                  ) : null}
+                  <BarRow label="Total" value={sub.total} max={subMax} color={colors.header} valueText={`${sub.total.toFixed(2)}x`} />
+                </View>
+              ) : (
+                <Text style={[styles.muted, { color: colors.textMuted }]}>Subscription numbers are not reported for this IPO yet.</Text>
+              )}
+            </Card>
+          ) : null}
+
+          {!listed && ipo.gmp ? (
+            <Card style={cardStyle}>
+              <CardTitle title="GMP trend" right="₹ per share" />
+              {history.length > 1 ? (
+                <BarChart
+                  data={history.map((h) => ({ label: h.date.slice(5), value: h.value }))}
+                  height={70}
+                  format={(v) => `${v}`}
+                  colorFor={(v) => (v >= 0 ? colors.success : colors.danger)}
+                />
+              ) : (
+                <Text style={[styles.muted, { color: colors.textMuted }]}>
+                  The trend chart appears once there are two or more days of GMP data.
+                </Text>
+              )}
+              <Text style={[styles.note, { color: colors.textMuted, borderTopColor: colors.border }]}>
+                Last updated {formatDateTime(ipo.gmp.updatedAt)}. GMP is a grey-market price. It is not recognised or
+                verified by SEBI, NSE or BSE.
+              </Text>
+            </Card>
+          ) : null}
+
+          {details.length > 0 ? (
+            <Card style={cardStyle}>
+              <CardTitle title="Details" />
+              {details.map(([label, value], i) => (
+                <InfoRow key={label} label={label} value={value} last={i === details.length - 1} />
+              ))}
+            </Card>
+          ) : null}
+
           {ipo.about ? (
-            <>
-              <SectionTitle>About the company</SectionTitle>
-              <Card>
-                <Text style={[styles.body, { color: colors.text }]}>{ipo.about}</Text>
-              </Card>
-            </>
+            <Card style={cardStyle}>
+              <CardTitle title="About the company" />
+              <Text style={[styles.body14, { color: colors.text }]}>{ipo.about}</Text>
+            </Card>
           ) : null}
 
           {ipo.objectives?.length ? (
-            <>
-              <SectionTitle>Objectives of the issue</SectionTitle>
-              <Card>
-                {ipo.objectives.map((o) => (
-                  <Text key={o} style={[styles.bullet, { color: colors.text }]}>• {o}</Text>
-                ))}
-              </Card>
-            </>
+            <Card style={cardStyle}>
+              <CardTitle title="Objectives of the issue" />
+              {ipo.objectives.map((o) => (
+                <Text key={o} style={[styles.body14, { color: colors.text }]}>
+                  • {o}
+                </Text>
+              ))}
+            </Card>
           ) : null}
 
-          {ipo.strengths?.length ? (
-            <>
-              <SectionTitle>Strengths</SectionTitle>
-              <Card>
-                {ipo.strengths.map((o) => (
-                  <Text key={o} style={[styles.bullet, { color: colors.success }]}>
-                    + <Text style={{ color: colors.text }}>{o}</Text>
-                  </Text>
-                ))}
-              </Card>
-            </>
-          ) : null}
-
-          {ipo.risks?.length ? (
-            <>
-              <SectionTitle>Risks</SectionTitle>
-              <Card>
-                {ipo.risks.map((o) => (
-                  <Text key={o} style={[styles.bullet, { color: colors.danger }]}>
-                    − <Text style={{ color: colors.text }}>{o}</Text>
-                  </Text>
-                ))}
-              </Card>
-            </>
-          ) : null}
-
-          {ipo.rhpUrl ? (
-            <View style={{ marginTop: 16 }}>
-              <PrimaryButton title="Open RHP / Prospectus" icon="document-text-outline" onPress={() => openUrl(ipo.rhpUrl)} />
-            </View>
-          ) : null}
-        </>
-      )}
-
-      {tab === 'GMP' && (
-        <>
-          <SectionTitle>Grey Market Premium</SectionTitle>
-          {ipo.gmp ? (
-            <Card>
-              <InfoRow label="Current GMP" value={`${formatRupee(ipo.gmp.value)} (${formatPercent(gmpPct)})`} valueColor={green(ipo.gmp.value)} />
-              <InfoRow label="Expected listing price" value={expectedListing !== undefined ? formatRupee(expectedListing) : '—'} />
-              <InfoRow label="Last updated" value={formatDateTime(ipo.gmp.updatedAt)} />
-              <InfoRow label="Source (unofficial)" value={ipo.gmp.source ?? '—'} last />
-              {ipo.gmp.history.length > 1 ? (
-                <View style={{ marginTop: 14 }}>
-                  <Text style={[styles.chartTitle, { color: colors.textMuted }]}>GMP trend (₹)</Text>
-                  <BarChart
-                    data={ipo.gmp.history.map((h) => ({ label: h.date.slice(5), value: h.value }))}
-                    format={(v) => `${v}`}
-                    colorFor={(v) => (v >= 0 ? colors.success : colors.danger)}
-                  />
-                </View>
+          {ipo.strengths?.length || ipo.risks?.length ? (
+            <Card style={cardStyle}>
+              {ipo.strengths?.length ? (
+                <>
+                  <CardTitle title="Strengths" />
+                  {ipo.strengths.map((o) => (
+                    <Text key={o} style={[styles.body14, { color: colors.success }]}>
+                      + <Text style={{ color: colors.text }}>{o}</Text>
+                    </Text>
+                  ))}
+                </>
+              ) : null}
+              {ipo.risks?.length ? (
+                <>
+                  <CardTitle title="Risks" />
+                  {ipo.risks.map((o) => (
+                    <Text key={o} style={[styles.body14, { color: colors.danger }]}>
+                      − <Text style={{ color: colors.text }}>{o}</Text>
+                    </Text>
+                  ))}
+                </>
               ) : null}
             </Card>
-          ) : (
-            <EmptyState icon="trending-up-outline" title="GMP not available yet" />
-          )}
-
-          <SectionTitle>Subscription status</SectionTitle>
-          {ipo.subscription ? (
-            <Card>
-              {(() => {
-                const s = ipo.subscription!;
-                const max = Math.max(s.qib, s.nii, s.retail, s.total, 1);
-                return (
-                  <>
-                    <HBar label="QIB" value={s.qib} max={max} />
-                    <HBar label="NII / HNI" value={s.nii} max={max} />
-                    <HBar label="Retail" value={s.retail} max={max} />
-                    <HBar label="Total" value={s.total} max={max} />
-                    <Text style={[styles.updated, { color: colors.textMuted }]}>Updated {formatDateTime(s.updatedAt)}</Text>
-                  </>
-                );
-              })()}
-            </Card>
-          ) : (
-            <EmptyState icon="people-outline" title="Subscription data not available yet" />
-          )}
-
-          {status === 'LISTED' && ipo.listingPrice ? (
-            <>
-              <SectionTitle>Listing performance</SectionTitle>
-              <Card>
-                <InfoRow label="Issue price" value={formatRupee(ipo.priceBandMax)} />
-                <InfoRow label="Listing price" value={formatRupee(ipo.listingPrice)} />
-                <InfoRow label="Listing gain" value={formatPercent(gain)} valueColor={green(gain)} last />
-              </Card>
-            </>
           ) : null}
-        </>
-      )}
 
-      {tab === 'FINANCIALS' && (
-        <>
-          <SectionTitle>Financials (₹ Cr)</SectionTitle>
           {ipo.financials?.length ? (
-            <>
-              <Card>
-                <View style={styles.tableRow}>
-                  <Text style={[styles.th, styles.c1, { color: colors.textMuted }]}>Year</Text>
-                  <Text style={[styles.th, { color: colors.textMuted }]}>Revenue</Text>
-                  <Text style={[styles.th, { color: colors.textMuted }]}>Profit</Text>
-                  <Text style={[styles.th, { color: colors.textMuted }]}>Assets</Text>
+            <Card style={cardStyle}>
+              <CardTitle title="Financials" right="₹ Cr" />
+              <View style={styles.tableRow}>
+                <Text style={[styles.th, styles.c1, { color: colors.textMuted }]}>Year</Text>
+                <Text style={[styles.th, { color: colors.textMuted }]}>Revenue</Text>
+                <Text style={[styles.th, { color: colors.textMuted }]}>Profit</Text>
+                <Text style={[styles.th, { color: colors.textMuted }]}>Assets</Text>
+              </View>
+              {ipo.financials.map((f) => (
+                <View key={f.year} style={[styles.tableRow, { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.border }]}>
+                  <Text style={[styles.td, styles.c1, { color: colors.text }]}>{f.year}</Text>
+                  <Text style={[styles.td, { color: colors.text }]}>{f.revenue.toLocaleString('en-IN')}</Text>
+                  <Text style={[styles.td, { color: colors.text }]}>{f.profit.toLocaleString('en-IN')}</Text>
+                  <Text style={[styles.td, { color: colors.text }]}>{f.assets.toLocaleString('en-IN')}</Text>
                 </View>
-                {ipo.financials.map((f) => (
-                  <View key={f.year} style={[styles.tableRow, { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.border }]}>
-                    <Text style={[styles.td, styles.c1, { color: colors.text }]}>{f.year}</Text>
-                    <Text style={[styles.td, { color: colors.text }]}>{f.revenue.toLocaleString('en-IN')}</Text>
-                    <Text style={[styles.td, { color: colors.text }]}>{f.profit.toLocaleString('en-IN')}</Text>
-                    <Text style={[styles.td, { color: colors.text }]}>{f.assets.toLocaleString('en-IN')}</Text>
-                  </View>
-                ))}
-              </Card>
-              <SectionTitle>Revenue</SectionTitle>
-              <Card>
-                <BarChart data={ipo.financials.map((f) => ({ label: f.year, value: f.revenue }))} format={(v) => v.toLocaleString('en-IN')} />
-              </Card>
-              <SectionTitle>Profit</SectionTitle>
-              <Card>
-                <BarChart
-                  data={ipo.financials.map((f) => ({ label: f.year, value: f.profit }))}
-                  format={(v) => v.toLocaleString('en-IN')}
-                  colorFor={(v) => (v >= 0 ? colors.success : colors.danger)}
-                />
-              </Card>
-            </>
-          ) : (
-            <EmptyState icon="bar-chart-outline" title="Financials not available" />
-          )}
-        </>
-      )}
+              ))}
+              {ipo.financials.length > 1 ? (
+                <>
+                  <Text style={[styles.chartTitle, { color: colors.textMuted }]}>Revenue</Text>
+                  <BarChart
+                    data={ipo.financials.map((f) => ({ label: f.year, value: f.revenue }))}
+                    format={(v) => v.toLocaleString('en-IN')}
+                  />
+                  <Text style={[styles.chartTitle, { color: colors.textMuted }]}>Profit</Text>
+                  <BarChart
+                    data={ipo.financials.map((f) => ({ label: f.year, value: f.profit }))}
+                    format={(v) => v.toLocaleString('en-IN')}
+                    colorFor={(v) => (v >= 0 ? colors.success : colors.danger)}
+                  />
+                </>
+              ) : null}
+            </Card>
+          ) : null}
 
-      {tab === 'ALLOTMENT' && (
-        <AllotmentPanel ipo={ipo} />
-      )}
+          {status === 'CLOSED' || status === 'LISTED' ? (
+            <View>
+              <AllotmentPanel ipo={ipo} showTimeline={false} />
+            </View>
+          ) : null}
 
-      <Disclaimer />
-    </ScrollView>
+          {ipo.rhpUrl ? <PrimaryButton title="Open RHP / Prospectus" icon="document-text-outline" onPress={() => openUrl(ipo.rhpUrl)} /> : null}
+
+          <Disclaimer />
+        </View>
+      </ScrollView>
+
+      <View
+        style={[
+          styles.cta,
+          { backgroundColor: colors.card, borderTopColor: colors.border, paddingBottom: Math.max(insets.bottom, 10) },
+        ]}
+      >
+        <Pressable
+          onPress={share}
+          accessibilityRole="button"
+          style={({ pressed }) => [styles.ctaBtn, { backgroundColor: colors.cardAlt, opacity: pressed ? 0.8 : 1 }]}
+        >
+          <Ionicons name="share-social-outline" size={18} color={colors.primary} />
+          <Text style={[styles.ctaText, { color: colors.primary }]}>Share</Text>
+        </Pressable>
+        <Pressable
+          onPress={() => toggle(ipo.id)}
+          accessibilityRole="button"
+          accessibilityState={{ selected: watched }}
+          style={({ pressed }) => [styles.ctaBtn, { backgroundColor: colors.primary, opacity: pressed ? 0.85 : 1 }]}
+        >
+          <Ionicons name={watched ? 'star' : 'star-outline'} size={18} color={colors.primaryText} />
+          <Text style={[styles.ctaText, { color: colors.primaryText }]}>{watched ? 'In watchlist' : 'Add to watchlist'}</Text>
+        </Pressable>
+      </View>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  content: { padding: 16, paddingBottom: 40 },
-  name: { fontSize: 22, fontWeight: '800' },
-  badges: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: 8, marginBottom: 14 },
-  hero: { gap: 14 },
-  heroRow: { flexDirection: 'row', gap: 12 },
-  heroCell: { flex: 1 },
-  heroLabel: { fontSize: 12, marginBottom: 2 },
-  heroValue: { fontSize: 16, fontWeight: '800' },
-  body: { fontSize: 14, lineHeight: 21 },
-  bullet: { fontSize: 14, lineHeight: 21, marginBottom: 4 },
-  chartTitle: { fontSize: 12, marginBottom: 6 },
-  updated: { fontSize: 11, marginTop: 2 },
+  flex: { flex: 1 },
+  plainTop: { paddingHorizontal: 16, paddingVertical: 8 },
+  header: { paddingHorizontal: 14, paddingBottom: 52, gap: 14 },
+  topRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  topActions: { flexDirection: 'row', gap: 8 },
+  headerBtn: {
+    width: 34,
+    height: 34,
+    borderRadius: 11,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: 'rgba(255,255,255,0.18)',
+  },
+  identity: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  avatar: { width: 50, height: 50, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
+  avatarText: { fontSize: 18, fontWeight: '800' },
+  identityText: { flex: 1 },
+  name: { fontSize: 19, fontWeight: '800', lineHeight: 24 },
+  subtitle: { fontSize: 12, marginTop: 3 },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
+  headerChip: { paddingHorizontal: 10, paddingVertical: 5, borderRadius: 999 },
+  headerChipText: { fontSize: 11, fontWeight: '700' },
+  body: { paddingHorizontal: 12, marginTop: -36, gap: 12 },
+  card: {
+    borderRadius: 18,
+    gap: 12,
+    shadowOpacity: 0.08,
+    shadowRadius: 10,
+    shadowOffset: { width: 0, height: 3 },
+    elevation: 2,
+  },
+  cardTitleRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
+  cardTitle: { fontSize: 14, fontWeight: '800' },
+  cardTitleRight: { fontSize: 11, fontWeight: '600' },
+  metrics: { flexDirection: 'row', gap: 6 },
+  metric: { flex: 1, alignItems: 'center' },
+  metricLabel: { fontSize: 10.5 },
+  metricValue: { fontSize: 16, fontWeight: '800', marginTop: 3 },
+  metricSub: { fontSize: 11, fontWeight: '700', marginTop: 2 },
+  note: { fontSize: 11, lineHeight: 16, paddingTop: 10, borderTopWidth: StyleSheet.hairlineWidth },
+  muted: { fontSize: 13, lineHeight: 19 },
+  barRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  barLabel: { fontSize: 12 },
+  barTrack: { flex: 1, height: 8, borderRadius: 999, overflow: 'hidden' },
+  barValue: { width: 62, textAlign: 'right', fontSize: 12, fontWeight: '800' },
+  body14: { fontSize: 14, lineHeight: 21 },
+  chartTitle: { fontSize: 12, marginTop: 6 },
   tableRow: { flexDirection: 'row', paddingVertical: 10 },
   th: { flex: 1, fontSize: 12, fontWeight: '700', textAlign: 'right' },
   td: { flex: 1, fontSize: 13, fontWeight: '600', textAlign: 'right' },
   c1: { textAlign: 'left' },
+  cta: { flexDirection: 'row', gap: 8, paddingHorizontal: 12, paddingTop: 10, borderTopWidth: StyleSheet.hairlineWidth },
+  ctaBtn: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 6,
+    paddingVertical: 12,
+    borderRadius: 12,
+  },
+  ctaText: { fontSize: 14, fontWeight: '800' },
 });

@@ -33,7 +33,7 @@ function buildHeadline(ipo: Ipo): { text: string; tone: 'success' | 'warning' | 
   return { text: 'Allotment should be out. Check your status below.', tone: 'success' };
 }
 
-export function AllotmentPanel({ ipo }: { ipo: Ipo }) {
+export function AllotmentPanel({ ipo, showTimeline = true }: { ipo: Ipo; showTimeline?: boolean }) {
   const { colors } = useTheme();
   const status = getStatus(ipo);
   const headline = buildHeadline(ipo);
@@ -60,6 +60,8 @@ export function AllotmentPanel({ ipo }: { ipo: Ipo }) {
         </View>
       </Card>
 
+      {showTimeline ? (
+      <>
       <SectionTitle>Timeline</SectionTitle>
       <Card>
         {steps.map((s, i) => {
@@ -88,6 +90,8 @@ export function AllotmentPanel({ ipo }: { ipo: Ipo }) {
       <Text style={[styles.note, { color: colors.textMuted }]}>
         Allotment, refund and listing dates follow the standard T+3 schedule and may change. The registrar confirms the final dates.
       </Text>
+      </>
+      ) : null}
 
       <SectionTitle>Check your allotment</SectionTitle>
       <Card>

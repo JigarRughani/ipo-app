@@ -53,6 +53,10 @@ export default function SettingsScreen() {
         <InfoRow label="App" value="IPO Tracker" />
         <InfoRow label="Version" value="1.0.0" last />
       </Card>
+      <Text style={[styles.note, { color: colors.textMuted }]}>
+        Data sources: NSE India (IPO dates, prices and subscription), investorgain.com (GMP) and Yahoo Finance (listing
+        prices). This app is not affiliated with NSE, BSE, SEBI or any IPO registrar.
+      </Text>
 
       <Disclaimer />
     </ScrollView>

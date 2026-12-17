@@ -23,7 +23,7 @@ import {
   minInvestment,
 } from '../utils/ipo';
 
-type Tone = 'success' | 'warning' | 'info' | 'neutral';
+export type Tone = 'success' | 'warning' | 'info' | 'neutral';
 
 /** Avatar colour pairs [light bg, light fg, dark bg, dark fg] picked from the company name. */
 const AVATARS: [string, string, string, string][] = [
@@ -35,14 +35,14 @@ const AVATARS: [string, string, string, string][] = [
   ['#F3E8FF', '#7E22CE', '#2D1745', '#D8B4FE'],
 ];
 
-function avatarFor(name: string, isDark: boolean) {
+export function avatarFor(name: string, isDark: boolean) {
   let h = 0;
   for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) >>> 0;
   const p = AVATARS[h % AVATARS.length];
   return isDark ? { bg: p[2], fg: p[3] } : { bg: p[0], fg: p[1] };
 }
 
-function toneColors(colors: Colors, tone: Tone) {
+export function toneColors(colors: Colors, tone: Tone) {
   switch (tone) {
     case 'success':
       return { bg: colors.successBg, fg: colors.success };
@@ -55,7 +55,7 @@ function toneColors(colors: Colors, tone: Tone) {
   }
 }
 
-function statusPill(ipo: Ipo, status: IpoStatus): { label: string; tone: Tone } {
+export function statusPill(ipo: Ipo, status: IpoStatus): { label: string; tone: Tone } {
   if (status === 'OPEN') return { label: 'Live', tone: 'success' };
   if (status === 'UPCOMING') return { label: 'Upcoming', tone: 'info' };
   if (status === 'CLOSED') {
@@ -66,7 +66,7 @@ function statusPill(ipo: Ipo, status: IpoStatus): { label: string; tone: Tone } 
   return { label: ipo.listingDate ? `Listed ${formatShortDate(ipo.listingDate)}` : 'Listed', tone: 'neutral' };
 }
 
-function countdown(ipo: Ipo, status: IpoStatus): { label: string; tone: Tone } | undefined {
+export function countdown(ipo: Ipo, status: IpoStatus): { label: string; tone: Tone } | undefined {
   if (status === 'UPCOMING') {
     const d = daysUntil(ipo.openDate);
     return { label: d <= 0 ? 'Opens today' : d === 1 ? 'Opens tomorrow' : `Opens in ${d} days`, tone: 'info' };

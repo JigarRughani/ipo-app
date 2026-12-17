@@ -84,7 +84,7 @@ export default function AppNavigator() {
         <Stack.Screen
           name="IpoDetail"
           component={IpoDetailScreen}
-          options={({ route }) => ({ title: route.params.name ?? 'IPO details', headerBackButtonDisplayMode: 'minimal' })}
+          options={{ headerShown: false }}
         />
       </Stack.Navigator>
     </NavigationContainer>
