@@ -1,5 +1,5 @@
 {
-  "_readme": "Manual data merged into ipos.json by scripts/update-ipos.js. Key = NSE symbol. Any IPO field can be overridden (lotSize, registrar, gmp, rating, recommendation, about, objectives, strengths, risks, financials, rhpUrl, allotmentUrl, leadManagers, sector...). Keys starting with _ are ignored. Company logo: websites for listed IPOs and logos (scripts/update-logos.js) are found automatically; use the entries below only to fix a wrong or missing one. For an active IPO add \"website\" (https://www.company.com) and the app shows that site's icon; or add \"logoUrl\" (direct image link) to use a specific logo. Without either, the app shows the initials.",
+  "_readme": "Manual data merged into ipos.json by scripts/update-ipos.js. Key = NSE symbol. Any IPO field can be overridden (lotSize, registrar, gmp, rating, recommendation, about, objectives, strengths, risks, financials, rhpUrl, allotmentUrl, leadManagers, sector...). Keys starting with _ are ignored. Company logo: websites (listed IPOs from Yahoo, active IPOs guessed from the company name) and logos (scripts/update-logos.js) are found automatically; use the entries below only to fix a wrong or missing one. To fix a website add \"website\" (https://www.company.com); or add \"logoUrl\" (direct image link) to use a specific logo. Without either, the app shows the initials.",
   "_example": {
     "SYMBOL": {
       "lotSize": 100,
@@ -40,7 +40,8 @@
     "website": "https://www.krishna.build"
   },
   "ig2387": {
-    "website": "https://www.sagardefence.com"
+    "website": "https://www.sagardefence.com",
+    "logoUrl": "https://www.sagardefence.com/apple-icon.png"
   },
   "ig1882": {
     "website": "https://www.supreetchemicals.com"
@@ -72,14 +73,19 @@
     "website": "https://sillvertonindustries.com"
   },
   "SVATANTRA": {
-    "website": "https://www.svatantramicrofin.com"
+    "website": "https://www.svatantramicrofin.com",
+    "logoUrl": "https://www.svatantramicrofin.com/_next/static/media/header_logo.0_bzy0h6uik-f.svg"
   },
   "ADD": {
     "website": "https://alpsd.com",
     "logoUrl": "https://alpsd.com/wp-content/uploads/2026/12/cropped-Alps-Digital-Devices-Logo.png"
   },
+  "MEHTAHITEC": {
+    "logoUrl": "https://mehtaindia.com/wp-content/uploads/2025/07/Mehta_india.png"
+  },
   "DASRA": {
-    "website": "https://dasrahealthcare.com"
+    "website": "https://dasrahealthcare.com",
+    "logoUrl": "https://dasrahealthcare.com/wp-content/uploads/2024/10/log-3.gif"
   },
   "ig2363": {
     "website": "https://metatechventures.com",

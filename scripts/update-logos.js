@@ -256,6 +256,81 @@ async function lookUp(sharp, ipo) {
   return {};
 }
 
+const NAME_SUFFIXES = new Set(['limited', 'ltd', 'pvt', 'private', 'public', 'co', 'company', 'and', 'the']);
+const GUESS_TLDS = ['com', 'in', 'co.in'];
+const WEBSITES_KEY = '_websites'; // in data/logos.json: { [ipo id]: { website?, checkedAt } }
+
+/** Candidate domains for a company name, most likely first ("Sagar Defence Engineering Limited" -> sagardefence.com ...). */
+function guessDomains(name) {
+  const words = String(name)
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .split(/[^a-z0-9]+/)
+    .filter((w) => w && !NAME_SUFFIXES.has(w));
+  const core = words.filter((w) => !GENERIC_WORDS.has(w));
+  const variants = [];
+  const add = (list) => {
+    if (list.length) variants.push(list.join(''));
+  };
+  add(words);
+  add(core);
+  add(core.slice(0, 2));
+  add(words.slice(0, 2));
+  add(core.slice(0, 1).concat(words.includes('india') ? ['india'] : []));
+  const slugs = [...new Set(variants)].filter((s) => s.length >= 5);
+  const domains = [];
+  for (const tld of GUESS_TLDS) for (const s of slugs) domains.push(`${s}.${tld}`);
+  return domains;
+}
+
+/**
+ * Finds a company's website for IPOs that have none yet: tries likely domains and accepts one only if
+ * its home page mentions every distinctive word of the company name (so a parked or look-alike domain
+ * is rejected). Returns null when unsure; add the site to data/overrides.json by hand in that case.
+ */
+async function guessWebsite(ipo) {
+  const tokens = [
+    ...new Set(
+      String(ipo.name)
+        .toLowerCase()
+        .split(/[^a-z0-9]+/)
+        .filter((w) => w.length >= 3 && !GENERIC_WORDS.has(w) && !NAME_SUFFIXES.has(w)),
+    ),
+  ];
+  // A short one-word name ("Airpro") matches too many unrelated sites: leave those to overrides.json.
+  if (!tokens.length || (tokens.length === 1 && tokens[0].length < 8)) {
+    log(`  ${ipo.name}: name too generic to guess a website`);
+    return null;
+  }
+  for (const domain of guessDomains(ipo.name)) {
+    try {
+      const res = await fetch(`https://${domain}`, {
+        headers: { 'user-agent': UA, accept: 'text/html' },
+        signal: AbortSignal.timeout(8000),
+        redirect: 'follow',
+      });
+      if (!res.ok) continue;
+      const html = (await res.text()).slice(0, 600_000);
+      // Only the places a site names itself: title, meta tags, image names / alt texts.
+      const self = [
+        (html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '',
+        ...(html.match(/<meta\b[^>]*>/gi) || []),
+        ...(html.match(/<img\b[^>]*>/gi) || []),
+      ]
+        .join(' ')
+        .toLowerCase();
+      if (tokens.every((t) => self.includes(t))) {
+        log(`  ${ipo.name}: website guessed ${new URL(res.url).origin}`);
+        return new URL(res.url).origin;
+      }
+    } catch {
+      // domain does not exist or is unreachable: try the next one
+    }
+  }
+  log(`  ${ipo.name}: no website guessed`);
+  return null;
+}
+
 async function main() {
   let sharp;
   try {
@@ -271,6 +346,32 @@ async function main() {
   const overrides = readJson(OVERRIDES_FILE, {});
   const now = Date.now();
   let looked = 0;
+
+  // IPOs with no website yet (not trading, so Yahoo has nothing): guess it from the company name.
+  const guesses = cache[WEBSITES_KEY] || {};
+  let guessed = 0;
+  for (const ipo of feed.ipos) {
+    if (ipo.website) continue;
+    const prev = guesses[ipo.id];
+    if (prev && prev.website) {
+      ipo.website = prev.website;
+      continue;
+    }
+    if (prev && now - Date.parse(prev.checkedAt) < RETRY_MISSING_AFTER_DAYS * 864e5) continue;
+    let website = null;
+    try {
+      website = await guessWebsite(ipo);
+    } catch (e) {
+      console.warn(`Website ${ipo.name}: ${e.message}`);
+    }
+    guesses[ipo.id] = { ...(website ? { website } : {}), checkedAt: new Date().toISOString() };
+    if (website) {
+      ipo.website = website;
+      guessed++;
+    }
+  }
+  cache[WEBSITES_KEY] = guesses;
+  if (guessed) console.log(`Websites guessed: ${guessed}`);
 
   for (const ipo of feed.ipos) {
     if (!ipo.website) continue;
@@ -307,6 +408,10 @@ async function main() {
   console.log(`Logos: looked up ${looked}; ${withLogo} with logo, ${withIcon} with large icon, ${feed.ipos.length - withLogo - withIcon} without`);
 }
 
-main().catch((e) => {
-  console.warn(`Logos: FAILED - ${e.message}`);
-});
+if (require.main === module) {
+  main().catch((e) => {
+    console.warn(`Logos: FAILED - ${e.message}`);
+  });
+}
+
+module.exports = { guessWebsite, guessDomains };

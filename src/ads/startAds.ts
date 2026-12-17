@@ -12,11 +12,19 @@ export function startAds(): Promise<boolean> {
       const ads = getAdsModule();
       if (!ads) return false;
       try {
-        const { canRequestAds } = await ads.AdsConsent.gatherConsent();
-        if (!canRequestAds) return false;
+        try {
+          const { canRequestAds } = await ads.AdsConsent.gatherConsent();
+          if (!canRequestAds) return false;
+        } catch (e) {
+          // Typically "no consent form configured for this app ID": create a GDPR message in
+          // AdMob > Privacy & messaging. While developing we still show Google's test ads.
+          console.warn('Ads: consent step failed:', e);
+          if (!__DEV__) return false;
+        }
         await ads.default().initialize();
         return true;
-      } catch {
+      } catch (e) {
+        console.warn('Ads: could not start:', e);
         return false;
       }
     })();
