@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:54:58.012Z",
+  "updatedAt": "2026-12-18T01:18:30.257Z",
   "ipos": [
     {
       "id": "ig2417",
@@ -50,10 +50,14 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 26.5,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 26.5
+          },
+          {
+            "date": "2026-12-18",
             "value": 26.5
           }
         ],
@@ -78,10 +82,14 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 6.5,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 6.5
+          },
+          {
+            "date": "2026-12-18",
             "value": 6.5
           }
         ],
@@ -142,17 +150,21 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-17T21:54:30.825Z"
+        "updatedAt": "2026-12-18T01:18:06.252Z"
       },
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
       "gmp": {
         "value": 307,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 307
+          },
+          {
+            "date": "2026-12-18",
             "value": 307
           }
         ],
@@ -196,17 +208,21 @@
         "nii": 0.21106542056074767,
         "retail": 0.30491855807743656,
         "total": 3.2563967194354375,
-        "updatedAt": "2026-12-17T21:54:32.452Z"
+        "updatedAt": "2026-12-18T01:18:03.002Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 24,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 24
+          },
+          {
+            "date": "2026-12-18",
             "value": 24
           }
         ],
@@ -233,17 +249,21 @@
         "nii": 1.4580523055375083,
         "retail": 0.8534893380286472,
         "total": 0.8027440661038026,
-        "updatedAt": "2026-12-17T21:54:33.008Z"
+        "updatedAt": "2026-12-18T01:18:03.644Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 106,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 106
+          },
+          {
+            "date": "2026-12-18",
             "value": 106
           }
         ],
@@ -270,7 +290,7 @@
         "nii": 0.1505442397525225,
         "retail": 0.04057488523929227,
         "total": 0.052998549161410995,
-        "updatedAt": "2026-12-17T21:54:33.572Z"
+        "updatedAt": "2026-12-18T01:18:04.181Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -296,17 +316,21 @@
         "nii": 1.3127290955230426,
         "retail": 0.19615276167799744,
         "total": 0.42911521574700245,
-        "updatedAt": "2026-12-17T21:54:34.129Z"
+        "updatedAt": "2026-12-18T01:18:04.762Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 5.2,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 5.2
+          },
+          {
+            "date": "2026-12-18",
             "value": 5.2
           }
         ],
@@ -332,7 +356,7 @@
         "nii": 0,
         "retail": 0,
         "total": 1.19,
-        "updatedAt": "2026-12-17T21:54:34.827Z"
+        "updatedAt": "2026-12-18T01:18:05.662Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -358,17 +382,21 @@
         "nii": 3.781602434997504,
         "retail": 1.8568448103627024,
         "total": 2.2122815975057195,
-        "updatedAt": "2026-12-17T21:54:31.137Z"
+        "updatedAt": "2026-12-18T01:17:57.227Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 3,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 3
+          },
+          {
+            "date": "2026-12-18",
             "value": 3
           }
         ],
@@ -395,17 +423,21 @@
         "nii": 0.15318126883595698,
         "retail": 0.2534972113872255,
         "total": 0.4696193502675634,
-        "updatedAt": "2026-12-17T21:54:31.794Z"
+        "updatedAt": "2026-12-18T01:17:57.781Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 1
+          },
+          {
+            "date": "2026-12-18",
             "value": 1
           }
         ],
@@ -435,14 +467,18 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-17T21:54:35.431Z"
+        "updatedAt": "2026-12-18T01:18:06.909Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 2
+          },
+          {
+            "date": "2026-12-18",
             "value": 2
           }
         ],
@@ -472,14 +508,18 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-17T21:54:36.088Z"
+        "updatedAt": "2026-12-18T01:18:07.746Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 2
+          },
+          {
+            "date": "2026-12-18",
             "value": 2
           }
         ],
@@ -504,10 +544,14 @@
       "listingDate": "2026-12-22",
       "gmp": {
         "value": 8,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 8
+          },
+          {
+            "date": "2026-12-18",
             "value": 8
           }
         ],
@@ -545,15 +589,15 @@
       "lotSize": 1153,
       "issueSizeCr": 3350,
       "issueType": "Fresh Issue",
+      "listingDate": "2026-12-18",
       "allotmentDate": "2026-12-16",
       "refundDate": "2026-12-17",
-      "listingDate": "2026-12-18",
       "subscription": {
         "qib": 1.576870204837265,
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-17T21:54:41.282Z"
+        "updatedAt": "2026-12-18T01:18:13.069Z"
       },
       "website": "https://prismlife.com",
       "logoUrl": "https://prismlife.com/img/PrismMainLogo.webp"
@@ -571,22 +615,26 @@
       "lotSize": 118,
       "issueSizeCr": 1329.36,
       "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-18",
       "allotmentDate": "2026-12-16",
       "refundDate": "2026-12-17",
-      "listingDate": "2026-12-18",
       "subscription": {
         "qib": 143.61175026740244,
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-17T21:54:46.477Z"
+        "updatedAt": "2026-12-18T01:18:18.419Z"
       },
       "gmp": {
         "value": 49.5,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 49.5
+          },
+          {
+            "date": "2026-12-18",
             "value": 49.5
           }
         ],
@@ -611,10 +659,14 @@
       "listingDate": "2026-12-18",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-17T23:37:00+05:30",
+        "updatedAt": "2026-12-18T06:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 1
+          },
+          {
+            "date": "2026-12-18",
             "value": 1
           }
         ],
@@ -644,7 +696,7 @@
         "nii": 2.092833018137036,
         "retail": 0.5837306182039629,
         "total": 2.793782484142089,
-        "updatedAt": "2026-12-17T21:54:51.827Z"
+        "updatedAt": "2026-12-18T01:18:23.852Z"
       },
       "sector": "Other Financial Services",
       "gmp": {
@@ -683,7 +735,7 @@
         "nii": 67.07743123061013,
         "retail": 16.0421468459152,
         "total": 62.71250137834228,
-        "updatedAt": "2026-12-17T21:54:57.227Z"
+        "updatedAt": "2026-12-18T01:18:29.086Z"
       },
       "sector": "Other Industrial Products",
       "gmp": {
@@ -812,10 +864,14 @@
       "listingDate": "2026-12-16",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-17T05:55:00+05:30",
+        "updatedAt": "2026-12-18T05:55:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
+            "value": 1
+          },
+          {
+            "date": "2026-12-18",
             "value": 1
           }
         ],
