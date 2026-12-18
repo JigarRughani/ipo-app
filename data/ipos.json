@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:18:30.257Z",
+  "updatedAt": "2026-12-18T07:02:19.090Z",
   "ipos": [
     {
       "id": "ig2417",
@@ -49,8 +49,8 @@
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
-        "value": 26.5,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "value": 24,
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -58,7 +58,7 @@
           },
           {
             "date": "2026-12-18",
-            "value": 26.5
+            "value": 24
           }
         ],
         "source": "investorgain.com"
@@ -82,7 +82,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 6.5,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -99,21 +99,22 @@
       "logoUrl": "https://www.supreetchemicals.com/uploads/images/1/logo-dark1.png"
     },
     {
-      "id": "ig1634",
-      "name": "Ecofuel Systems India",
+      "id": "ecofuel",
+      "name": "Eco Fuel Systems (India) Limited",
+      "symbol": "ECOFUEL",
       "category": "SME",
       "exchange": "NSE SME",
       "openDate": "2026-12-21",
       "closeDate": "2026-12-23",
-      "priceBandMin": 108,
+      "priceBandMin": 102,
       "priceBandMax": 108,
       "lotSize": 1200,
       "issueSizeCr": 64.83,
+      "issueType": "Fresh Issue",
       "allotmentDate": "2026-12-24",
       "refundDate": "2026-12-25",
       "listingDate": "2026-12-29",
-      "website": "https://www.ecofuel.in",
-      "logoUrl": "https://ecofuel.in/wp-content/uploads/2026/07/Frame-3-1.png"
+      "website": "https://ecofuel.com"
     },
     {
       "id": "ig1629",
@@ -146,18 +147,18 @@
       "issueSizeCr": 1100,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "retail": 0,
-        "total": 0,
-        "updatedAt": "2026-12-18T01:18:06.252Z"
+        "qib": 0.0013195636363636364,
+        "nii": 2.453776946717242,
+        "retail": 1.4165902102139083,
+        "total": 1.2344814457178246,
+        "updatedAt": "2026-12-18T07:01:49.210Z"
       },
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
       "gmp": {
-        "value": 307,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "value": 310,
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -165,7 +166,7 @@
           },
           {
             "date": "2026-12-18",
-            "value": 307
+            "value": 310
           }
         ],
         "source": "investorgain.com"
@@ -204,18 +205,18 @@
       "issueSizeCr": 306.72,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 10.705481975967958,
-        "nii": 0.21106542056074767,
-        "retail": 0.30491855807743656,
-        "total": 3.2563967194354375,
-        "updatedAt": "2026-12-18T01:18:03.002Z"
+        "qib": 10.705818424566088,
+        "nii": 0.4216181575433912,
+        "retail": 0.7176654587068472,
+        "total": 3.5079847415601755,
+        "updatedAt": "2026-12-18T07:01:41.106Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 24,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -245,18 +246,18 @@
       "issueSizeCr": 3672.8,
       "issueType": "Offer for Sale",
       "subscription": {
-        "qib": 0.2224586095967334,
-        "nii": 1.4580523055375083,
-        "retail": 0.8534893380286472,
-        "total": 0.8027440661038026,
-        "updatedAt": "2026-12-18T01:18:03.644Z"
+        "qib": 0.224688156992537,
+        "nii": 2.89581390921152,
+        "retail": 1.4880161284846094,
+        "total": 1.4287362640396308,
+        "updatedAt": "2026-12-18T07:01:41.733Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
-        "value": 106,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "value": 92,
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -264,7 +265,7 @@
           },
           {
             "date": "2026-12-18",
-            "value": 106
+            "value": 92
           }
         ],
         "source": "investorgain.com"
@@ -287,10 +288,10 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 0,
-        "nii": 0.1505442397525225,
-        "retail": 0.04057488523929227,
-        "total": 0.052998549161410995,
-        "updatedAt": "2026-12-18T01:18:04.181Z"
+        "nii": 0.23374394309809754,
+        "retail": 0.06049079878927742,
+        "total": 0.08102383090235993,
+        "updatedAt": "2026-12-18T07:01:42.431Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -313,17 +314,17 @@
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
         "qib": 0.17408910053573107,
-        "nii": 1.3127290955230426,
-        "retail": 0.19615276167799744,
-        "total": 0.42911521574700245,
-        "updatedAt": "2026-12-18T01:18:04.762Z"
+        "nii": 1.5153043641718098,
+        "retail": 0.321948861627423,
+        "total": 0.5354222518607368,
+        "updatedAt": "2026-12-18T07:01:43.107Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
-        "value": 5.2,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "value": 5.5,
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -331,7 +332,7 @@
           },
           {
             "date": "2026-12-18",
-            "value": 5.2
+            "value": 5.5
           }
         ],
         "source": "investorgain.com"
@@ -355,8 +356,8 @@
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 1.19,
-        "updatedAt": "2026-12-18T01:18:05.662Z"
+        "total": 1.27,
+        "updatedAt": "2026-12-18T07:01:48.519Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -378,18 +379,18 @@
       "issueSizeCr": 425,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 1.6378153860041766,
-        "nii": 3.781602434997504,
-        "retail": 1.8568448103627024,
-        "total": 2.2122815975057195,
-        "updatedAt": "2026-12-18T01:17:57.227Z"
+        "qib": 1.639788148234587,
+        "nii": 6.198333967447267,
+        "retail": 3.286637289757361,
+        "total": 3.4576654337762625,
+        "updatedAt": "2026-12-18T07:01:39.963Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 3,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -419,18 +420,18 @@
       "issueSizeCr": 2115,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 1.0785397092174,
-        "nii": 0.15318126883595698,
-        "retail": 0.2534972113872255,
-        "total": 0.4696193502675634,
-        "updatedAt": "2026-12-18T01:17:57.781Z"
+        "qib": 2.3658596317977594,
+        "nii": 0.39387163089252564,
+        "retail": 0.38176299922657225,
+        "total": 0.9511601242714885,
+        "updatedAt": "2026-12-18T07:01:40.482Z"
       },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -467,11 +468,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-18T01:18:06.909Z"
+        "updatedAt": "2026-12-18T07:01:54.585Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -508,11 +509,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-18T01:18:07.746Z"
+        "updatedAt": "2026-12-18T07:01:55.252Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -544,7 +545,7 @@
       "listingDate": "2026-12-22",
       "gmp": {
         "value": 8,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "updatedAt": "2026-12-18T12:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -597,8 +598,20 @@
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-18T01:18:13.069Z"
+        "updatedAt": "2026-12-18T07:02:00.549Z"
       },
+      "gmp": {
+        "value": 0.1,
+        "updatedAt": "2026-12-18T09:32:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "value": 0.1
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 13.5,
       "website": "https://prismlife.com",
       "logoUrl": "https://prismlife.com/img/PrismMainLogo.webp"
     },
@@ -623,11 +636,11 @@
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-18T01:18:18.419Z"
+        "updatedAt": "2026-12-18T07:02:06.563Z"
       },
       "gmp": {
         "value": 49.5,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "updatedAt": "2026-12-18T09:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -640,6 +653,7 @@
         ],
         "source": "investorgain.com"
       },
+      "listingPrice": 166,
       "website": "https://atomberg.com",
       "logoUrl": "https://atomberg.com/cdn/shop/files/Atomberg-logo.svg?v=1783567939&width=500"
     },
@@ -659,7 +673,7 @@
       "listingDate": "2026-12-18",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-18T06:02:00+05:30",
+        "updatedAt": "2026-12-18T09:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -696,7 +710,7 @@
         "nii": 2.092833018137036,
         "retail": 0.5837306182039629,
         "total": 2.793782484142089,
-        "updatedAt": "2026-12-18T01:18:23.852Z"
+        "updatedAt": "2026-12-18T07:02:12.596Z"
       },
       "sector": "Other Financial Services",
       "gmp": {
@@ -735,7 +749,7 @@
         "nii": 67.07743123061013,
         "retail": 16.0421468459152,
         "total": 62.71250137834228,
-        "updatedAt": "2026-12-18T01:18:29.086Z"
+        "updatedAt": "2026-12-18T07:02:17.977Z"
       },
       "sector": "Other Industrial Products",
       "gmp": {
@@ -752,34 +766,6 @@
       "listingPrice": 530.05,
       "website": "https://lalbabagroup.com",
       "iconUrl": "https://lalbabagroup.com/wp-content/uploads/2026/06/cropped-fav-192x192.png"
-    },
-    {
-      "id": "veritasfin",
-      "name": "Veritas Finance Limited",
-      "symbol": "VERITASFIN",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "priceBandMin": 333,
-      "priceBandMax": 351,
-      "lotSize": 42,
-      "issueSizeCr": 1183.57,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-16",
-      "allotmentDate": "2026-12-14",
-      "refundDate": "2026-12-15",
-      "sector": "Non Banking Financial Company (NBFC)",
-      "subscription": {
-        "qib": 3.0655201280429503,
-        "nii": 0.530529355006619,
-        "retail": 0.16486757084545106,
-        "total": 1.0612965536201604,
-        "updatedAt": "2026-12-16T14:58:13.452Z"
-      },
-      "listingPrice": 316,
-      "website": "https://www.veritasfin.in",
-      "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
     },
     {
       "id": "incrdfin",
@@ -808,6 +794,34 @@
       "listingPrice": 149.51,
       "website": "https://www.incredholdings.com",
       "iconUrl": "https://www.incredholdings.com/icons/icon-512x512.png?v=b4a632933ec9736779c664f70f1de9b0"
+    },
+    {
+      "id": "veritasfin",
+      "name": "Veritas Finance Limited",
+      "symbol": "VERITASFIN",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "priceBandMin": 333,
+      "priceBandMax": 351,
+      "lotSize": 42,
+      "issueSizeCr": 1183.57,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-16",
+      "allotmentDate": "2026-12-14",
+      "refundDate": "2026-12-15",
+      "sector": "Non Banking Financial Company (NBFC)",
+      "subscription": {
+        "qib": 3.0655201280429503,
+        "nii": 0.530529355006619,
+        "retail": 0.16486757084545106,
+        "total": 1.0612965536201604,
+        "updatedAt": "2026-12-16T14:58:13.452Z"
+      },
+      "listingPrice": 316,
+      "website": "https://www.veritasfin.in",
+      "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
     },
     {
       "id": "acol",
@@ -1270,34 +1284,6 @@
       "website": "https://www.encubeethicals.com"
     },
     {
-      "id": "monomark",
-      "name": "Monomark Engineering (India) Limited",
-      "symbol": "MONOMARK",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-02",
-      "closeDate": "2026-12-04",
-      "priceBandMin": 60,
-      "priceBandMax": 65,
-      "lotSize": 0,
-      "issueSizeCr": 122.91,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-09",
-      "allotmentDate": "2026-12-07",
-      "refundDate": "2026-12-08",
-      "sector": "Diversified Commercial Services",
-      "subscription": {
-        "qib": 133.27423256589924,
-        "nii": 270.70683732269504,
-        "retail": 87.34578772013327,
-        "total": 139.82402075103516,
-        "updatedAt": "2026-12-16T14:37:23.602Z"
-      },
-      "listingPrice": 80.88,
-      "website": "https://www.monomark.co.in",
-      "logoUrl": "https://monomark.co.in/wp-content/uploads/2022/11/mono-mark-engineering-blue-e1642414907724.png"
-    },
-    {
       "id": "swara",
       "name": "Swara Baby Products Limited",
       "symbol": "SWARA",
@@ -1324,6 +1310,34 @@
       "listingPrice": 91,
       "website": "https://swarababy.com",
       "logoUrl": "https://www.swarababy.com/wp-content/uploads/2026/08/site-footer-swara-baby-group-logo-1.png"
+    },
+    {
+      "id": "monomark",
+      "name": "Monomark Engineering (India) Limited",
+      "symbol": "MONOMARK",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-02",
+      "closeDate": "2026-12-04",
+      "priceBandMin": 60,
+      "priceBandMax": 65,
+      "lotSize": 0,
+      "issueSizeCr": 122.91,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-09",
+      "allotmentDate": "2026-12-07",
+      "refundDate": "2026-12-08",
+      "sector": "Diversified Commercial Services",
+      "subscription": {
+        "qib": 133.27423256589924,
+        "nii": 270.70683732269504,
+        "retail": 87.34578772013327,
+        "total": 139.82402075103516,
+        "updatedAt": "2026-12-16T14:37:23.602Z"
+      },
+      "listingPrice": 80.88,
+      "website": "https://www.monomark.co.in",
+      "logoUrl": "https://monomark.co.in/wp-content/uploads/2022/11/mono-mark-engineering-blue-e1642414907724.png"
     },
     {
       "id": "matangi",
