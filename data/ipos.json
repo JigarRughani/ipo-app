@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:17:53.484Z",
+  "updatedAt": "2026-12-18T19:12:17.566Z",
   "ipos": [
     {
       "id": "kbuild",
@@ -19,7 +19,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 7,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -46,12 +46,12 @@
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
-        "value": 8.5,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "value": 7.5,
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
-            "value": 8.5
+            "value": 7.5
           }
         ],
         "source": "investorgain.com"
@@ -75,12 +75,12 @@
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
-        "value": 7,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "value": 7.5,
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
-            "value": 7
+            "value": 7.5
           }
         ],
         "source": "investorgain.com"
@@ -155,14 +155,14 @@
         "nii": 6.690565173571117,
         "retail": 2.9500811952234787,
         "total": 2.9109556832733317,
-        "updatedAt": "2026-12-18T14:17:20.935Z"
+        "updatedAt": "2026-12-18T19:11:44.595Z"
       },
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
       "gmp": {
         "value": 275,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -194,7 +194,7 @@
       "listingDate": "2026-12-28",
       "gmp": {
         "value": 2.5,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -224,14 +224,14 @@
         "nii": 0.7120534045393858,
         "retail": 1.0332954415411024,
         "total": 3.7282281136753768,
-        "updatedAt": "2026-12-18T14:16:58.600Z"
+        "updatedAt": "2026-12-18T19:11:31.725Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 24,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -265,14 +265,14 @@
         "nii": 5.44177723790955,
         "retail": 2.1476844133050146,
         "total": 2.3209335750044855,
-        "updatedAt": "2026-12-18T14:17:03.999Z"
+        "updatedAt": "2026-12-18T19:11:32.491Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
-        "value": 87,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "value": 90,
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -280,7 +280,7 @@
           },
           {
             "date": "2026-12-18",
-            "value": 87
+            "value": 90
           }
         ],
         "source": "investorgain.com"
@@ -306,7 +306,7 @@
         "nii": 0.23976662521579203,
         "retail": 0.07267304144184565,
         "total": 0.08846897084409688,
-        "updatedAt": "2026-12-18T14:17:09.520Z"
+        "updatedAt": "2026-12-18T19:11:33.187Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -332,14 +332,14 @@
         "nii": 1.8509038503712523,
         "retail": 0.45874154668289824,
         "total": 1.4142091812758186,
-        "updatedAt": "2026-12-18T14:17:14.889Z"
+        "updatedAt": "2026-12-18T19:11:38.630Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 5.5,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -372,18 +372,18 @@
         "nii": 0,
         "retail": 0,
         "total": 1.51,
-        "updatedAt": "2026-12-18T14:17:20.312Z"
+        "updatedAt": "2026-12-18T19:11:43.978Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
-        "value": 3,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "value": 1,
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
-            "value": 3
+            "value": 1
           }
         ],
         "source": "investorgain.com"
@@ -392,36 +392,23 @@
       "logoUrl": "https://www.haritindustries.com/_next/static/media/haritlogo.561a5e58.svg"
     },
     {
-      "id": "sillverton",
-      "name": "Sillverton Industries Limited",
-      "symbol": "SILLVERTON",
+      "id": "ig1814",
+      "name": "Sillverton Industries",
       "category": "MAINBOARD",
-      "exchange": "NSE",
+      "exchange": "BSE",
       "openDate": "2026-12-16",
       "closeDate": "2026-12-18",
-      "priceBandMin": 68,
+      "priceBandMin": 72,
       "priceBandMax": 72,
       "lotSize": 208,
       "issueSizeCr": 425,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "subscription": {
-        "qib": 3.2264350138874973,
-        "nii": 16.18174170736049,
-        "retail": 6.0940160515711685,
-        "total": 7.477570810633623,
-        "updatedAt": "2026-12-18T14:16:52.651Z"
-      },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
-          {
-            "date": "2026-12-17",
-            "value": 3
-          },
           {
             "date": "2026-12-18",
             "value": 2
@@ -433,36 +420,23 @@
       "logoUrl": "https://sillvertonindustries.com/assets/images/logo.webp"
     },
     {
-      "id": "svatantra",
-      "name": "Svatantra Microfin Limited",
-      "symbol": "SVATANTRA",
+      "id": "ig2374",
+      "name": "Svatantra Microfin",
       "category": "MAINBOARD",
-      "exchange": "NSE",
+      "exchange": "BSE",
       "openDate": "2026-12-16",
       "closeDate": "2026-12-18",
-      "priceBandMin": 104,
+      "priceBandMin": 110,
       "priceBandMax": 110,
       "lotSize": 136,
       "issueSizeCr": 2115,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "subscription": {
-        "qib": 5.063644895162222,
-        "nii": 1.592754279154883,
-        "retail": 1.0698353690918747,
-        "total": 2.313385602704803,
-        "updatedAt": "2026-12-18T14:16:53.278Z"
-      },
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 1.5,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
-          {
-            "date": "2026-12-17",
-            "value": 1
-          },
           {
             "date": "2026-12-18",
             "value": 1.5
@@ -470,8 +444,7 @@
         ],
         "source": "investorgain.com"
       },
-      "website": "https://www.svatantramicrofin.com",
-      "logoUrl": "https://www.svatantramicrofin.com/_next/static/media/header_logo.0_bzy0h6uik-f.svg"
+      "website": "https://www.svatantramicrofin.com"
     },
     {
       "id": "dasra",
@@ -494,11 +467,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-18T14:17:26.258Z"
+        "updatedAt": "2026-12-18T19:11:49.925Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -535,11 +508,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-18T14:17:31.556Z"
+        "updatedAt": "2026-12-18T19:11:55.307Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -570,8 +543,8 @@
       "refundDate": "2026-12-21",
       "listingDate": "2026-12-22",
       "gmp": {
-        "value": 8,
-        "updatedAt": "2026-12-18T18:37:00+05:30",
+        "value": 4,
+        "updatedAt": "2026-12-18T23:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -579,7 +552,7 @@
           },
           {
             "date": "2026-12-18",
-            "value": 8
+            "value": 4
           }
         ],
         "source": "investorgain.com"
@@ -624,7 +597,7 @@
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-18T14:17:36.746Z"
+        "updatedAt": "2026-12-18T19:12:00.592Z"
       },
       "sector": "Tour Travel Related Services",
       "gmp": {
@@ -663,7 +636,7 @@
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-18T14:17:42.100Z"
+        "updatedAt": "2026-12-18T19:12:05.974Z"
       },
       "sector": "Household Appliances",
       "gmp": {
@@ -738,7 +711,7 @@
         "nii": 2.092833018137036,
         "retail": 0.5837306182039629,
         "total": 2.793782484142089,
-        "updatedAt": "2026-12-18T14:17:47.519Z"
+        "updatedAt": "2026-12-18T19:12:11.490Z"
       },
       "sector": "Other Financial Services",
       "gmp": {
@@ -777,7 +750,7 @@
         "nii": 67.07743123061013,
         "retail": 16.0421468459152,
         "total": 62.71250137834228,
-        "updatedAt": "2026-12-18T14:17:52.792Z"
+        "updatedAt": "2026-12-18T19:12:16.843Z"
       },
       "sector": "Other Industrial Products",
       "gmp": {
