@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:36:38.911Z",
+  "updatedAt": "2026-12-20T05:58:18.714Z",
   "ipos": [
     {
       "id": "kbuild",
@@ -19,7 +19,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 7,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -27,6 +27,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 7
+          },
+          {
+            "date": "2026-12-20",
             "value": 7
           }
         ],
@@ -51,7 +55,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 4.5,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -59,6 +63,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 4.5
+          },
+          {
+            "date": "2026-12-20",
             "value": 4.5
           }
         ],
@@ -84,7 +92,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 10,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -92,6 +100,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 10
+          },
+          {
+            "date": "2026-12-20",
             "value": 10
           }
         ],
@@ -132,10 +144,14 @@
       "listingDate": "2026-12-29",
       "gmp": {
         "value": 5,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
+            "value": 5
+          },
+          {
+            "date": "2026-12-20",
             "value": 5
           }
         ],
@@ -178,14 +194,14 @@
         "nii": 6.690565173571117,
         "retail": 2.9500811952234787,
         "total": 2.9109556832733317,
-        "updatedAt": "2026-12-20T00:36:21.821Z"
+        "updatedAt": "2026-12-20T05:58:05.853Z"
       },
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
       "gmp": {
         "value": 266,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -197,6 +213,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 266
+          },
+          {
+            "date": "2026-12-20",
             "value": 266
           }
         ],
@@ -221,7 +241,7 @@
       "listingDate": "2026-12-28",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -229,6 +249,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 1
+          },
+          {
+            "date": "2026-12-20",
             "value": 1
           }
         ],
@@ -255,14 +279,14 @@
         "nii": 0.7120534045393858,
         "retail": 1.0332954415411024,
         "total": 3.7282281136753768,
-        "updatedAt": "2026-12-20T00:36:18.903Z"
+        "updatedAt": "2026-12-20T05:57:57.870Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 27,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -274,6 +298,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 27
+          },
+          {
+            "date": "2026-12-20",
             "value": 27
           }
         ],
@@ -300,14 +328,14 @@
         "nii": 5.44177723790955,
         "retail": 2.1476844133050146,
         "total": 2.3209335750044855,
-        "updatedAt": "2026-12-20T00:36:19.464Z"
+        "updatedAt": "2026-12-20T05:57:58.451Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 90,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -319,6 +347,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 90
+          },
+          {
+            "date": "2026-12-20",
             "value": 90
           }
         ],
@@ -345,7 +377,7 @@
         "nii": 0.23976662521579203,
         "retail": 0.07267304144184565,
         "total": 0.08846897084409688,
-        "updatedAt": "2026-12-20T00:36:20.025Z"
+        "updatedAt": "2026-12-20T05:57:59.097Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -371,14 +403,14 @@
         "nii": 1.8509038503712523,
         "retail": 0.45874154668289824,
         "total": 1.4142091812758186,
-        "updatedAt": "2026-12-20T00:36:20.562Z"
+        "updatedAt": "2026-12-20T05:57:59.707Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
-        "value": 5.7,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "value": 6,
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -391,6 +423,10 @@
           {
             "date": "2026-12-19",
             "value": 5.7
+          },
+          {
+            "date": "2026-12-20",
+            "value": 6
           }
         ],
         "source": "investorgain.com"
@@ -415,14 +451,14 @@
         "nii": 0,
         "retail": 0,
         "total": 1.51,
-        "updatedAt": "2026-12-20T00:36:21.278Z"
+        "updatedAt": "2026-12-20T05:58:04.898Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -430,6 +466,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 1
+          },
+          {
+            "date": "2026-12-20",
             "value": 1
           }
         ],
@@ -454,7 +494,7 @@
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -462,6 +502,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 2
+          },
+          {
+            "date": "2026-12-20",
             "value": 2
           }
         ],
@@ -486,7 +530,7 @@
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 1.5,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -494,6 +538,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 1.5
+          },
+          {
+            "date": "2026-12-20",
             "value": 1.5
           }
         ],
@@ -522,11 +570,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-20T00:36:26.967Z"
+        "updatedAt": "2026-12-20T05:58:11.234Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -538,6 +586,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 2
+          },
+          {
+            "date": "2026-12-20",
             "value": 2
           }
         ],
@@ -567,11 +619,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-20T00:36:27.663Z"
+        "updatedAt": "2026-12-20T05:58:11.922Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -583,6 +635,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 2
+          },
+          {
+            "date": "2026-12-20",
             "value": 2
           }
         ],
@@ -607,7 +663,7 @@
       "listingDate": "2026-12-22",
       "gmp": {
         "value": 4,
-        "updatedAt": "2026-12-19T23:37:00+05:30",
+        "updatedAt": "2026-12-20T11:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -619,6 +675,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 4
+          },
+          {
+            "date": "2026-12-20",
             "value": 4
           }
         ],
@@ -664,7 +724,7 @@
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-20T00:36:32.908Z"
+        "updatedAt": "2026-12-20T05:58:12.574Z"
       },
       "sector": "Tour Travel Related Services",
       "gmp": {
@@ -703,7 +763,7 @@
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-20T00:36:38.216Z"
+        "updatedAt": "2026-12-20T05:58:18.051Z"
       },
       "sector": "Household Appliances",
       "gmp": {
@@ -836,34 +896,6 @@
       "iconUrl": "https://lalbabagroup.com/wp-content/uploads/2026/06/cropped-fav-192x192.png"
     },
     {
-      "id": "incrdfin",
-      "name": "InCred Holdings Limited",
-      "symbol": "INCRDFIN",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "priceBandMin": 123,
-      "priceBandMax": 130,
-      "lotSize": 115,
-      "issueSizeCr": 1494.05,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-16",
-      "allotmentDate": "2026-12-14",
-      "refundDate": "2026-12-15",
-      "sector": "Holding Company",
-      "subscription": {
-        "qib": 13.049872286144453,
-        "nii": 1.7700174478941144,
-        "retail": 0.8751434203522266,
-        "total": 4.405024363673657,
-        "updatedAt": "2026-12-16T14:58:08.237Z"
-      },
-      "listingPrice": 149.51,
-      "website": "https://www.incredholdings.com",
-      "iconUrl": "https://www.incredholdings.com/icons/icon-512x512.png?v=b4a632933ec9736779c664f70f1de9b0"
-    },
-    {
       "id": "veritasfin",
       "name": "Veritas Finance Limited",
       "symbol": "VERITASFIN",
@@ -890,6 +922,34 @@
       "listingPrice": 316,
       "website": "https://www.veritasfin.in",
       "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
+    },
+    {
+      "id": "incrdfin",
+      "name": "InCred Holdings Limited",
+      "symbol": "INCRDFIN",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "priceBandMin": 123,
+      "priceBandMax": 130,
+      "lotSize": 115,
+      "issueSizeCr": 1494.05,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-16",
+      "allotmentDate": "2026-12-14",
+      "refundDate": "2026-12-15",
+      "sector": "Holding Company",
+      "subscription": {
+        "qib": 13.049872286144453,
+        "nii": 1.7700174478941144,
+        "retail": 0.8751434203522266,
+        "total": 4.405024363673657,
+        "updatedAt": "2026-12-16T14:58:08.237Z"
+      },
+      "listingPrice": 149.51,
+      "website": "https://www.incredholdings.com",
+      "iconUrl": "https://www.incredholdings.com/icons/icon-512x512.png?v=b4a632933ec9736779c664f70f1de9b0"
     },
     {
       "id": "acol",
@@ -946,7 +1006,7 @@
       "listingDate": "2026-12-16",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-19T05:55:00+05:30",
+        "updatedAt": "2026-12-20T05:55:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -958,6 +1018,10 @@
           },
           {
             "date": "2026-12-19",
+            "value": 1
+          },
+          {
+            "date": "2026-12-20",
             "value": 1
           }
         ],
@@ -1356,34 +1420,6 @@
       "website": "https://www.encubeethicals.com"
     },
     {
-      "id": "swara",
-      "name": "Swara Baby Products Limited",
-      "symbol": "SWARA",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-02",
-      "closeDate": "2026-12-04",
-      "priceBandMin": 105,
-      "priceBandMax": 111,
-      "lotSize": 0,
-      "issueSizeCr": 592.54,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-09",
-      "allotmentDate": "2026-12-07",
-      "refundDate": "2026-12-08",
-      "sector": "Personal Care",
-      "subscription": {
-        "qib": 1.6000314835695533,
-        "nii": 0.3096878679381616,
-        "retail": 0.2753543661971831,
-        "total": 0.6639133073211136,
-        "updatedAt": "2026-12-16T14:37:28.907Z"
-      },
-      "listingPrice": 91,
-      "website": "https://swarababy.com",
-      "logoUrl": "https://www.swarababy.com/wp-content/uploads/2026/08/site-footer-swara-baby-group-logo-1.png"
-    },
-    {
       "id": "monomark",
       "name": "Monomark Engineering (India) Limited",
       "symbol": "MONOMARK",
@@ -1410,6 +1446,34 @@
       "listingPrice": 80.88,
       "website": "https://www.monomark.co.in",
       "logoUrl": "https://monomark.co.in/wp-content/uploads/2022/11/mono-mark-engineering-blue-e1642414907724.png"
+    },
+    {
+      "id": "swara",
+      "name": "Swara Baby Products Limited",
+      "symbol": "SWARA",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-02",
+      "closeDate": "2026-12-04",
+      "priceBandMin": 105,
+      "priceBandMax": 111,
+      "lotSize": 0,
+      "issueSizeCr": 592.54,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-09",
+      "allotmentDate": "2026-12-07",
+      "refundDate": "2026-12-08",
+      "sector": "Personal Care",
+      "subscription": {
+        "qib": 1.6000314835695533,
+        "nii": 0.3096878679381616,
+        "retail": 0.2753543661971831,
+        "total": 0.6639133073211136,
+        "updatedAt": "2026-12-16T14:37:28.907Z"
+      },
+      "listingPrice": 91,
+      "website": "https://swarababy.com",
+      "logoUrl": "https://www.swarababy.com/wp-content/uploads/2026/08/site-footer-swara-baby-group-logo-1.png"
     },
     {
       "id": "matangi",
