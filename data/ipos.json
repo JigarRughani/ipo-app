@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:36:28.491Z",
+  "updatedAt": "2026-12-20T00:36:38.911Z",
   "ipos": [
     {
       "id": "kbuild",
@@ -178,7 +178,7 @@
         "nii": 6.690565173571117,
         "retail": 2.9500811952234787,
         "total": 2.9109556832733317,
-        "updatedAt": "2026-12-19T21:36:24.241Z"
+        "updatedAt": "2026-12-20T00:36:21.821Z"
       },
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
@@ -255,7 +255,7 @@
         "nii": 0.7120534045393858,
         "retail": 1.0332954415411024,
         "total": 3.7282281136753768,
-        "updatedAt": "2026-12-19T21:36:21.404Z"
+        "updatedAt": "2026-12-20T00:36:18.903Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -300,7 +300,7 @@
         "nii": 5.44177723790955,
         "retail": 2.1476844133050146,
         "total": 2.3209335750044855,
-        "updatedAt": "2026-12-19T21:36:21.964Z"
+        "updatedAt": "2026-12-20T00:36:19.464Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -345,7 +345,7 @@
         "nii": 0.23976662521579203,
         "retail": 0.07267304144184565,
         "total": 0.08846897084409688,
-        "updatedAt": "2026-12-19T21:36:22.521Z"
+        "updatedAt": "2026-12-20T00:36:20.025Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -371,7 +371,7 @@
         "nii": 1.8509038503712523,
         "retail": 0.45874154668289824,
         "total": 1.4142091812758186,
-        "updatedAt": "2026-12-19T21:36:23.051Z"
+        "updatedAt": "2026-12-20T00:36:20.562Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -415,7 +415,7 @@
         "nii": 0,
         "retail": 0,
         "total": 1.51,
-        "updatedAt": "2026-12-19T21:36:23.705Z"
+        "updatedAt": "2026-12-20T00:36:21.278Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -522,7 +522,7 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-19T21:36:24.810Z"
+        "updatedAt": "2026-12-20T00:36:26.967Z"
       },
       "gmp": {
         "value": 2,
@@ -567,7 +567,7 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-19T21:36:25.350Z"
+        "updatedAt": "2026-12-20T00:36:27.663Z"
       },
       "gmp": {
         "value": 2,
@@ -664,7 +664,7 @@
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-19T21:36:26.199Z"
+        "updatedAt": "2026-12-20T00:36:32.908Z"
       },
       "sector": "Tour Travel Related Services",
       "gmp": {
@@ -703,7 +703,7 @@
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-19T21:36:26.734Z"
+        "updatedAt": "2026-12-20T00:36:38.216Z"
       },
       "sector": "Household Appliances",
       "gmp": {
@@ -773,6 +773,7 @@
       "listingDate": "2026-12-17",
       "allotmentDate": "2026-12-15",
       "refundDate": "2026-12-16",
+      "sector": "Other Financial Services",
       "subscription": {
         "qib": 7.369535961959421,
         "nii": 2.092833018137036,
@@ -780,7 +781,6 @@
         "total": 2.793782484142089,
         "updatedAt": "2026-12-19T21:36:27.291Z"
       },
-      "sector": "Other Financial Services",
       "gmp": {
         "value": 3,
         "updatedAt": "2026-12-17T09:37:00+05:30",
@@ -812,6 +812,7 @@
       "listingDate": "2026-12-17",
       "allotmentDate": "2026-12-15",
       "refundDate": "2026-12-16",
+      "sector": "Other Industrial Products",
       "subscription": {
         "qib": 141.11189199094437,
         "nii": 67.07743123061013,
@@ -819,7 +820,6 @@
         "total": 62.71250137834228,
         "updatedAt": "2026-12-19T21:36:27.835Z"
       },
-      "sector": "Other Industrial Products",
       "gmp": {
         "value": 114,
         "updatedAt": "2026-12-17T09:37:00+05:30",
