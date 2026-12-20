@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:58:18.714Z",
+  "updatedAt": "2026-12-20T11:57:48.252Z",
   "ipos": [
     {
       "id": "kbuild",
@@ -19,7 +19,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 7,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -55,7 +55,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 4.5,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -92,7 +92,7 @@
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 10,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -144,7 +144,7 @@
       "listingDate": "2026-12-29",
       "gmp": {
         "value": 5,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -194,14 +194,14 @@
         "nii": 6.690565173571117,
         "retail": 2.9500811952234787,
         "total": 2.9109556832733317,
-        "updatedAt": "2026-12-20T05:58:05.853Z"
+        "updatedAt": "2026-12-20T11:57:26.307Z"
       },
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
       "gmp": {
         "value": 266,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -241,7 +241,7 @@
       "listingDate": "2026-12-28",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -279,14 +279,14 @@
         "nii": 0.7120534045393858,
         "retail": 1.0332954415411024,
         "total": 3.7282281136753768,
-        "updatedAt": "2026-12-20T05:57:57.870Z"
+        "updatedAt": "2026-12-20T11:57:08.767Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
-        "value": 27,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "value": 31,
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -302,7 +302,7 @@
           },
           {
             "date": "2026-12-20",
-            "value": 27
+            "value": 31
           }
         ],
         "source": "investorgain.com"
@@ -328,14 +328,14 @@
         "nii": 5.44177723790955,
         "retail": 2.1476844133050146,
         "total": 2.3209335750044855,
-        "updatedAt": "2026-12-20T05:57:58.451Z"
+        "updatedAt": "2026-12-20T11:57:09.442Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
-        "value": 90,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "value": 89,
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -351,7 +351,7 @@
           },
           {
             "date": "2026-12-20",
-            "value": 90
+            "value": 89
           }
         ],
         "source": "investorgain.com"
@@ -377,7 +377,7 @@
         "nii": 0.23976662521579203,
         "retail": 0.07267304144184565,
         "total": 0.08846897084409688,
-        "updatedAt": "2026-12-20T05:57:59.097Z"
+        "updatedAt": "2026-12-20T11:57:14.632Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -403,14 +403,14 @@
         "nii": 1.8509038503712523,
         "retail": 0.45874154668289824,
         "total": 1.4142091812758186,
-        "updatedAt": "2026-12-20T05:57:59.707Z"
+        "updatedAt": "2026-12-20T11:57:15.630Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 6,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -451,14 +451,14 @@
         "nii": 0,
         "retail": 0,
         "total": 1.51,
-        "updatedAt": "2026-12-20T05:58:04.898Z"
+        "updatedAt": "2026-12-20T11:57:20.931Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
       "listingDate": "2026-12-24",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -494,7 +494,7 @@
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -530,7 +530,7 @@
       "listingDate": "2026-12-23",
       "gmp": {
         "value": 1.5,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -570,11 +570,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-20T05:58:11.234Z"
+        "updatedAt": "2026-12-20T11:57:31.653Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -619,11 +619,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-20T05:58:11.922Z"
+        "updatedAt": "2026-12-20T11:57:37.018Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -663,7 +663,7 @@
       "listingDate": "2026-12-22",
       "gmp": {
         "value": 4,
-        "updatedAt": "2026-12-20T11:02:00+05:30",
+        "updatedAt": "2026-12-20T17:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -724,7 +724,7 @@
         "nii": 1.462374450790981,
         "retail": 2.6358179081944675,
         "total": 1.744912847041299,
-        "updatedAt": "2026-12-20T05:58:12.574Z"
+        "updatedAt": "2026-12-20T11:57:42.303Z"
       },
       "sector": "Tour Travel Related Services",
       "gmp": {
@@ -763,7 +763,7 @@
         "nii": 146.41192607205977,
         "retail": 82.15831631833676,
         "total": 132.55317252938147,
-        "updatedAt": "2026-12-20T05:58:18.051Z"
+        "updatedAt": "2026-12-20T11:57:47.604Z"
       },
       "sector": "Household Appliances",
       "gmp": {
@@ -896,34 +896,6 @@
       "iconUrl": "https://lalbabagroup.com/wp-content/uploads/2026/06/cropped-fav-192x192.png"
     },
     {
-      "id": "veritasfin",
-      "name": "Veritas Finance Limited",
-      "symbol": "VERITASFIN",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "priceBandMin": 333,
-      "priceBandMax": 351,
-      "lotSize": 42,
-      "issueSizeCr": 1183.57,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-16",
-      "allotmentDate": "2026-12-14",
-      "refundDate": "2026-12-15",
-      "sector": "Non Banking Financial Company (NBFC)",
-      "subscription": {
-        "qib": 3.0655201280429503,
-        "nii": 0.530529355006619,
-        "retail": 0.16486757084545106,
-        "total": 1.0612965536201604,
-        "updatedAt": "2026-12-16T14:58:13.452Z"
-      },
-      "listingPrice": 316,
-      "website": "https://www.veritasfin.in",
-      "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
-    },
-    {
       "id": "incrdfin",
       "name": "InCred Holdings Limited",
       "symbol": "INCRDFIN",
@@ -950,6 +922,34 @@
       "listingPrice": 149.51,
       "website": "https://www.incredholdings.com",
       "iconUrl": "https://www.incredholdings.com/icons/icon-512x512.png?v=b4a632933ec9736779c664f70f1de9b0"
+    },
+    {
+      "id": "veritasfin",
+      "name": "Veritas Finance Limited",
+      "symbol": "VERITASFIN",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "priceBandMin": 333,
+      "priceBandMax": 351,
+      "lotSize": 42,
+      "issueSizeCr": 1183.57,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-16",
+      "allotmentDate": "2026-12-14",
+      "refundDate": "2026-12-15",
+      "sector": "Non Banking Financial Company (NBFC)",
+      "subscription": {
+        "qib": 3.0655201280429503,
+        "nii": 0.530529355006619,
+        "retail": 0.16486757084545106,
+        "total": 1.0612965536201604,
+        "updatedAt": "2026-12-16T14:58:13.452Z"
+      },
+      "listingPrice": 316,
+      "website": "https://www.veritasfin.in",
+      "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
     },
     {
       "id": "acol",
@@ -1420,34 +1420,6 @@
       "website": "https://www.encubeethicals.com"
     },
     {
-      "id": "monomark",
-      "name": "Monomark Engineering (India) Limited",
-      "symbol": "MONOMARK",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-02",
-      "closeDate": "2026-12-04",
-      "priceBandMin": 60,
-      "priceBandMax": 65,
-      "lotSize": 0,
-      "issueSizeCr": 122.91,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-09",
-      "allotmentDate": "2026-12-07",
-      "refundDate": "2026-12-08",
-      "sector": "Diversified Commercial Services",
-      "subscription": {
-        "qib": 133.27423256589924,
-        "nii": 270.70683732269504,
-        "retail": 87.34578772013327,
-        "total": 139.82402075103516,
-        "updatedAt": "2026-12-16T14:37:23.602Z"
-      },
-      "listingPrice": 80.88,
-      "website": "https://www.monomark.co.in",
-      "logoUrl": "https://monomark.co.in/wp-content/uploads/2022/11/mono-mark-engineering-blue-e1642414907724.png"
-    },
-    {
       "id": "swara",
       "name": "Swara Baby Products Limited",
       "symbol": "SWARA",
@@ -1474,6 +1446,34 @@
       "listingPrice": 91,
       "website": "https://swarababy.com",
       "logoUrl": "https://www.swarababy.com/wp-content/uploads/2026/08/site-footer-swara-baby-group-logo-1.png"
+    },
+    {
+      "id": "monomark",
+      "name": "Monomark Engineering (India) Limited",
+      "symbol": "MONOMARK",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-02",
+      "closeDate": "2026-12-04",
+      "priceBandMin": 60,
+      "priceBandMax": 65,
+      "lotSize": 0,
+      "issueSizeCr": 122.91,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-09",
+      "allotmentDate": "2026-12-07",
+      "refundDate": "2026-12-08",
+      "sector": "Diversified Commercial Services",
+      "subscription": {
+        "qib": 133.27423256589924,
+        "nii": 270.70683732269504,
+        "retail": 87.34578772013327,
+        "total": 139.82402075103516,
+        "updatedAt": "2026-12-16T14:37:23.602Z"
+      },
+      "listingPrice": 80.88,
+      "website": "https://www.monomark.co.in",
+      "logoUrl": "https://monomark.co.in/wp-content/uploads/2022/11/mono-mark-engineering-blue-e1642414907724.png"
     },
     {
       "id": "matangi",
