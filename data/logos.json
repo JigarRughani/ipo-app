@@ -176,10 +176,28 @@
     "ig2374": {
       "website": "https://www.svatantramicrofin.com",
       "checkedAt": "2026-12-18T19:12:52.042Z"
+    },
+    "ig2488": {
+      "website": "https://conceptia.com",
+      "checkedAt": "2026-12-21T06:06:32.292Z"
+    },
+    "ig1863": {
+      "website": "https://translinetechnologies.com",
+      "checkedAt": "2026-12-21T06:06:33.473Z"
     }
   },
   "https://ecofuel.com": {
     "v": 2,
     "checkedAt": "2026-12-18T07:02:45.045Z"
+  },
+  "https://conceptia.com": {
+    "v": 2,
+    "logoUrl": "https://conceptia.com/wp-content/uploads/2024/03/6-1-e1711395216757.png",
+    "checkedAt": "2026-12-21T06:06:36.115Z"
+  },
+  "https://translinetechnologies.com": {
+    "v": 2,
+    "logoUrl": "https://translinetechnologies.com/android-chrome-512x512.png",
+    "checkedAt": "2026-12-21T06:06:36.634Z"
   }
 }
