@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:39:57.815Z",
+  "updatedAt": "2026-12-21T00:18:08.393Z",
   "ipos": [
     {
       "id": "kbuild",
@@ -142,6 +142,13 @@
       "allotmentDate": "2026-12-24",
       "refundDate": "2026-12-25",
       "listingDate": "2026-12-29",
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0,
+        "updatedAt": "2026-12-21T00:17:46.961Z"
+      },
       "gmp": {
         "value": 10,
         "updatedAt": "2026-12-20T23:37:00+05:30",
@@ -194,7 +201,7 @@
         "nii": 6.690565173571117,
         "retail": 2.9500811952234787,
         "total": 2.9109556832733317,
-        "updatedAt": "2026-12-20T20:39:24.381Z"
+        "updatedAt": "2026-12-21T00:17:41.579Z"
       },
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
@@ -279,7 +286,7 @@
         "nii": 0.7120534045393858,
         "retail": 1.0332954415411024,
         "total": 3.7282281136753768,
-        "updatedAt": "2026-12-20T20:38:56.839Z"
+        "updatedAt": "2026-12-21T00:17:15.593Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -328,7 +335,7 @@
         "nii": 5.44177723790955,
         "retail": 2.1476844133050146,
         "total": 2.3209335750044855,
-        "updatedAt": "2026-12-20T20:39:02.406Z"
+        "updatedAt": "2026-12-21T00:17:20.838Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -377,7 +384,7 @@
         "nii": 0.23976662521579203,
         "retail": 0.07267304144184565,
         "total": 0.08846897084409688,
-        "updatedAt": "2026-12-20T20:39:07.834Z"
+        "updatedAt": "2026-12-21T00:17:25.873Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -403,7 +410,7 @@
         "nii": 1.8509038503712523,
         "retail": 0.45874154668289824,
         "total": 1.4142091812758186,
-        "updatedAt": "2026-12-20T20:39:13.383Z"
+        "updatedAt": "2026-12-21T00:17:31.046Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -451,7 +458,7 @@
         "nii": 0,
         "retail": 0,
         "total": 1.51,
-        "updatedAt": "2026-12-20T20:39:18.878Z"
+        "updatedAt": "2026-12-21T00:17:36.314Z"
       },
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
@@ -480,7 +487,7 @@
         "nii": 16.18174170736049,
         "retail": 6.0940160515711685,
         "total": 7.477570810633623,
-        "updatedAt": "2026-12-20T20:39:29.847Z"
+        "updatedAt": "2026-12-21T00:17:52.225Z"
       },
       "gmp": {
         "value": 2,
@@ -517,7 +524,7 @@
         "nii": 1.592754279154883,
         "retail": 1.0698353690918747,
         "total": 2.313385602704803,
-        "updatedAt": "2026-12-20T20:39:35.277Z"
+        "updatedAt": "2026-12-21T00:17:57.398Z"
       },
       "gmp": {
         "value": 1.5,
@@ -554,7 +561,7 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-20T20:39:40.743Z"
+        "updatedAt": "2026-12-21T00:18:02.610Z"
       },
       "gmp": {
         "value": 2,
@@ -603,7 +610,7 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-20T20:39:46.244Z"
+        "updatedAt": "2026-12-21T00:18:07.768Z"
       },
       "gmp": {
         "value": 2,
@@ -703,6 +710,7 @@
       "listingDate": "2026-12-18",
       "allotmentDate": "2026-12-16",
       "refundDate": "2026-12-17",
+      "sector": "Tour Travel Related Services",
       "subscription": {
         "qib": 1.576870204837265,
         "nii": 1.462374450790981,
@@ -710,7 +718,6 @@
         "total": 1.744912847041299,
         "updatedAt": "2026-12-20T20:39:51.667Z"
       },
-      "sector": "Tour Travel Related Services",
       "gmp": {
         "value": 0.1,
         "updatedAt": "2026-12-18T09:32:00+05:30",
@@ -742,6 +749,7 @@
       "listingDate": "2026-12-18",
       "allotmentDate": "2026-12-16",
       "refundDate": "2026-12-17",
+      "sector": "Household Appliances",
       "subscription": {
         "qib": 143.61175026740244,
         "nii": 146.41192607205977,
@@ -749,7 +757,6 @@
         "total": 132.55317252938147,
         "updatedAt": "2026-12-20T20:39:57.066Z"
       },
-      "sector": "Household Appliances",
       "gmp": {
         "value": 49.5,
         "updatedAt": "2026-12-18T09:37:00+05:30",
