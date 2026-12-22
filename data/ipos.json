@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:56:53.229Z",
+  "updatedAt": "2026-12-22T03:46:28.114Z",
   "ipos": [
     {
       "id": "ig2488",
@@ -34,10 +34,14 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 18,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-21",
+            "value": 18
+          },
+          {
+            "date": "2026-12-22",
             "value": 18
           }
         ],
@@ -64,14 +68,14 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-21T22:56:17.327Z"
+        "updatedAt": "2026-12-22T03:45:39.697Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 7,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -87,6 +91,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 7
+          },
+          {
+            "date": "2026-12-22",
             "value": 7
           }
         ],
@@ -111,14 +119,14 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-21T22:56:17.327Z"
+        "updatedAt": "2026-12-22T03:45:40.026Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 3,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -134,6 +142,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 3
+          },
+          {
+            "date": "2026-12-22",
             "value": 3
           }
         ],
@@ -159,14 +171,14 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-21T22:56:17.327Z"
+        "updatedAt": "2026-12-22T03:45:46.881Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 15,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -182,6 +194,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 15
+          },
+          {
+            "date": "2026-12-22",
             "value": 15
           }
         ],
@@ -222,14 +238,14 @@
         "nii": 0,
         "retail": 0,
         "total": 0.41,
-        "updatedAt": "2026-12-21T22:56:18.366Z"
+        "updatedAt": "2026-12-22T03:45:39.363Z"
       },
       "allotmentDate": "2026-12-24",
       "refundDate": "2026-12-25",
       "listingDate": "2026-12-29",
       "gmp": {
         "value": 23,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -241,6 +257,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 23
+          },
+          {
+            "date": "2026-12-22",
             "value": 23
           }
         ],
@@ -283,14 +303,14 @@
         "nii": 43.438932358898995,
         "retail": 11.350998087513702,
         "total": 15.045850000485403,
-        "updatedAt": "2026-12-21T22:56:17.714Z"
+        "updatedAt": "2026-12-22T03:45:38.918Z"
       },
       "allotmentDate": "2026-12-23",
       "refundDate": "2026-12-24",
       "listingDate": "2026-12-28",
       "gmp": {
         "value": 270,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -310,6 +330,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 270
+          },
+          {
+            "date": "2026-12-22",
             "value": 270
           }
         ],
@@ -356,11 +380,11 @@
         "nii": 46.576281467463055,
         "retail": 7.843457734818622,
         "total": 64.75948247557388,
-        "updatedAt": "2026-12-21T22:56:23.813Z"
+        "updatedAt": "2026-12-22T03:45:52.658Z"
       },
       "gmp": {
         "value": 110,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -380,6 +404,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 110
+          },
+          {
+            "date": "2026-12-22",
             "value": 110
           }
         ],
@@ -409,7 +437,7 @@
         "nii": 1.4807813393084535,
         "retail": 0.3508700979716824,
         "total": 1.0942580714102323,
-        "updatedAt": "2026-12-21T22:56:29.093Z"
+        "updatedAt": "2026-12-22T03:45:57.944Z"
       },
       "website": "https://www.polohotelsandresorts.com",
       "logoUrl": "https://assets.simplotel.com/simplotel/image/upload/x_0,y_0,w_500,h_500,r_0,c_crop,q_80,dpr_1,f_auto,fl_progressive/w_355,h_200,f_auto,c_fit/polo-hotels-and-resorts/WhatsApp_Image_2026-05-14_at_12.12.43_PM-removebg-preview"
@@ -435,11 +463,11 @@
         "nii": 11.856480640854473,
         "retail": 4.913467861911119,
         "total": 8.549296204463094,
-        "updatedAt": "2026-12-21T22:56:34.566Z"
+        "updatedAt": "2026-12-22T03:46:03.609Z"
       },
       "gmp": {
         "value": 25,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -459,6 +487,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 25
+          },
+          {
+            "date": "2026-12-22",
             "value": 25
           }
         ],
@@ -488,11 +520,11 @@
         "nii": 16.353770481531377,
         "retail": 4.156776304305989,
         "total": 9.691791275236872,
-        "updatedAt": "2026-12-21T22:56:39.985Z"
+        "updatedAt": "2026-12-22T03:46:04.244Z"
       },
       "gmp": {
         "value": 7,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -512,6 +544,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 7
+          },
+          {
+            "date": "2026-12-22",
             "value": 7
           }
         ],
@@ -540,51 +576,10 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-21T22:56:40.685Z"
+        "updatedAt": "2026-12-22T03:46:09.679Z"
       },
       "website": "https://www.haritindustries.com",
       "logoUrl": "https://www.haritindustries.com/_next/static/media/haritlogo.561a5e58.svg"
-    },
-    {
-      "id": "sillverton",
-      "name": "Sillverton Industries Limited",
-      "symbol": "SILLVERTON",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-16",
-      "closeDate": "2026-12-18",
-      "priceBandMin": 68,
-      "priceBandMax": 72,
-      "lotSize": 208,
-      "issueSizeCr": 425,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "allotmentDate": "2026-12-21",
-      "refundDate": "2026-12-22",
-      "listingDate": "2026-12-23",
-      "subscription": {
-        "qib": 3.2264350138874973,
-        "nii": 16.18174170736049,
-        "retail": 6.0940160515711685,
-        "total": 7.477570810633623,
-        "updatedAt": "2026-12-21T22:56:45.941Z"
-      },
-      "gmp": {
-        "value": 2,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-20",
-            "value": 2
-          },
-          {
-            "date": "2026-12-21",
-            "value": 2
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "website": "https://sillvertonindustries.com",
-      "logoUrl": "https://sillvertonindustries.com/assets/images/logo.webp"
     },
     {
       "id": "svatantra",
@@ -607,11 +602,11 @@
         "nii": 1.592754279154883,
         "retail": 1.0698353690918747,
         "total": 2.313385602704803,
-        "updatedAt": "2026-12-21T22:56:51.230Z"
+        "updatedAt": "2026-12-22T03:46:15.170Z"
       },
       "gmp": {
         "value": 1.5,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-20",
@@ -620,12 +615,61 @@
           {
             "date": "2026-12-21",
             "value": 1.5
+          },
+          {
+            "date": "2026-12-22",
+            "value": 1.5
           }
         ],
         "source": "investorgain.com"
       },
       "website": "https://www.svatantramicrofin.com",
       "logoUrl": "https://www.svatantramicrofin.com/_next/static/media/header_logo.0_bzy0h6uik-f.svg"
+    },
+    {
+      "id": "sillverton",
+      "name": "Sillverton Industries Limited",
+      "symbol": "SILLVERTON",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-16",
+      "closeDate": "2026-12-18",
+      "priceBandMin": 68,
+      "priceBandMax": 72,
+      "lotSize": 208,
+      "issueSizeCr": 425,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "allotmentDate": "2026-12-21",
+      "refundDate": "2026-12-22",
+      "listingDate": "2026-12-23",
+      "subscription": {
+        "qib": 3.2264350138874973,
+        "nii": 16.18174170736049,
+        "retail": 6.0940160515711685,
+        "total": 7.477570810633623,
+        "updatedAt": "2026-12-22T03:46:15.724Z"
+      },
+      "gmp": {
+        "value": 2,
+        "updatedAt": "2026-12-22T07:37:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-20",
+            "value": 2
+          },
+          {
+            "date": "2026-12-21",
+            "value": 2
+          },
+          {
+            "date": "2026-12-22",
+            "value": 2
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "website": "https://sillvertonindustries.com",
+      "logoUrl": "https://sillvertonindustries.com/assets/images/logo.webp"
     },
     {
       "id": "add",
@@ -648,11 +692,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-21T22:56:51.829Z"
+        "updatedAt": "2026-12-22T03:46:21.196Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -672,6 +716,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 2
+          },
+          {
+            "date": "2026-12-22",
             "value": 2
           }
         ],
@@ -701,11 +749,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-21T22:56:52.388Z"
+        "updatedAt": "2026-12-22T03:46:26.806Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -725,6 +773,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 2
+          },
+          {
+            "date": "2026-12-22",
             "value": 2
           }
         ],
@@ -749,7 +801,7 @@
       "listingDate": "2026-12-22",
       "gmp": {
         "value": 4,
-        "updatedAt": "2026-12-21T23:37:00+05:30",
+        "updatedAt": "2026-12-22T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -769,6 +821,10 @@
           },
           {
             "date": "2026-12-21",
+            "value": 4
+          },
+          {
+            "date": "2026-12-22",
             "value": 4
           }
         ],
@@ -792,45 +848,6 @@
       "refundDate": "2026-12-21",
       "listingDate": "2026-12-22",
       "website": "https://paptechcorp.in"
-    },
-    {
-      "id": "prismoyo",
-      "name": "Oravel Stays Limited",
-      "symbol": "PRISMOYO",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "priceBandMin": 12,
-      "priceBandMax": 13,
-      "lotSize": 1153,
-      "issueSizeCr": 3350,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-18",
-      "allotmentDate": "2026-12-16",
-      "refundDate": "2026-12-17",
-      "sector": "Tour Travel Related Services",
-      "subscription": {
-        "qib": 1.576870204837265,
-        "nii": 1.462374450790981,
-        "retail": 2.6358179081944675,
-        "total": 1.744912847041299,
-        "updatedAt": "2026-12-20T20:39:51.667Z"
-      },
-      "gmp": {
-        "value": 0.1,
-        "updatedAt": "2026-12-18T09:32:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-18",
-            "value": 0.1
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "listingPrice": 13.5,
-      "website": "https://prismlife.com",
-      "logoUrl": "https://prismlife.com/img/PrismMainLogo.webp"
     },
     {
       "id": "atomberg",
@@ -874,6 +891,45 @@
       "listingPrice": 166,
       "website": "https://atomberg.com",
       "logoUrl": "https://atomberg.com/cdn/shop/files/Atomberg-logo.svg?v=1783567939&width=500"
+    },
+    {
+      "id": "prismoyo",
+      "name": "Oravel Stays Limited",
+      "symbol": "PRISMOYO",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-11",
+      "closeDate": "2026-12-15",
+      "priceBandMin": 12,
+      "priceBandMax": 13,
+      "lotSize": 1153,
+      "issueSizeCr": 3350,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-18",
+      "allotmentDate": "2026-12-16",
+      "refundDate": "2026-12-17",
+      "sector": "Tour Travel Related Services",
+      "subscription": {
+        "qib": 1.576870204837265,
+        "nii": 1.462374450790981,
+        "retail": 2.6358179081944675,
+        "total": 1.744912847041299,
+        "updatedAt": "2026-12-20T20:39:51.667Z"
+      },
+      "gmp": {
+        "value": 0.1,
+        "updatedAt": "2026-12-18T09:32:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "value": 0.1
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 13.5,
+      "website": "https://prismlife.com",
+      "logoUrl": "https://prismlife.com/img/PrismMainLogo.webp"
     },
     {
       "id": "ig2002",
@@ -986,34 +1042,6 @@
       "iconUrl": "https://lalbabagroup.com/wp-content/uploads/2026/06/cropped-fav-192x192.png"
     },
     {
-      "id": "veritasfin",
-      "name": "Veritas Finance Limited",
-      "symbol": "VERITASFIN",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "priceBandMin": 333,
-      "priceBandMax": 351,
-      "lotSize": 42,
-      "issueSizeCr": 1183.57,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-16",
-      "allotmentDate": "2026-12-14",
-      "refundDate": "2026-12-15",
-      "sector": "Non Banking Financial Company (NBFC)",
-      "subscription": {
-        "qib": 3.0655201280429503,
-        "nii": 0.530529355006619,
-        "retail": 0.16486757084545106,
-        "total": 1.0612965536201604,
-        "updatedAt": "2026-12-16T14:58:13.452Z"
-      },
-      "listingPrice": 316,
-      "website": "https://www.veritasfin.in",
-      "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
-    },
-    {
       "id": "incrdfin",
       "name": "InCred Holdings Limited",
       "symbol": "INCRDFIN",
@@ -1040,6 +1068,34 @@
       "listingPrice": 149.51,
       "website": "https://www.incredholdings.com",
       "iconUrl": "https://www.incredholdings.com/icons/icon-512x512.png?v=b4a632933ec9736779c664f70f1de9b0"
+    },
+    {
+      "id": "veritasfin",
+      "name": "Veritas Finance Limited",
+      "symbol": "VERITASFIN",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "priceBandMin": 333,
+      "priceBandMax": 351,
+      "lotSize": 42,
+      "issueSizeCr": 1183.57,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-16",
+      "allotmentDate": "2026-12-14",
+      "refundDate": "2026-12-15",
+      "sector": "Non Banking Financial Company (NBFC)",
+      "subscription": {
+        "qib": 3.0655201280429503,
+        "nii": 0.530529355006619,
+        "retail": 0.16486757084545106,
+        "total": 1.0612965536201604,
+        "updatedAt": "2026-12-16T14:58:13.452Z"
+      },
+      "listingPrice": 316,
+      "website": "https://www.veritasfin.in",
+      "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
     },
     {
       "id": "acol",
@@ -1096,7 +1152,7 @@
       "listingDate": "2026-12-16",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-21T05:55:00+05:30",
+        "updatedAt": "2026-12-22T05:55:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -1117,51 +1173,16 @@
           {
             "date": "2026-12-21",
             "value": 1
+          },
+          {
+            "date": "2026-12-22",
+            "value": 1
           }
         ],
         "source": "investorgain.com"
       },
       "website": "https://sobofilms.com",
       "logoUrl": "https://sobofilms.com/wp-content/uploads/2025/09/sobo_films_logo.png"
-    },
-    {
-      "id": "mehtahitec",
-      "name": "Mehta Hitech Industries Limited",
-      "symbol": "MEHTAHITEC",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-08",
-      "closeDate": "2026-12-10",
-      "priceBandMin": 225,
-      "priceBandMax": 240,
-      "lotSize": 60,
-      "issueSizeCr": 153.24,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-15",
-      "allotmentDate": "2026-12-11",
-      "refundDate": "2026-12-14",
-      "sector": "Industrial Products",
-      "subscription": {
-        "qib": 65.13828871892926,
-        "nii": 227.89509241555132,
-        "retail": 35.21472275334608,
-        "total": 82.93499069396437,
-        "updatedAt": "2026-12-16T14:36:31.023Z"
-      },
-      "gmp": {
-        "value": 26,
-        "updatedAt": "2026-12-15T09:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-15",
-            "value": 26
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "listingPrice": 250.5,
-      "website": "https://mehtaindia.com",
-      "logoUrl": "https://mehtaindia.com/wp-content/uploads/2025/07/Mehta_india.png"
     },
     {
       "id": "milegears",
@@ -1201,6 +1222,45 @@
       "listingPrice": 222,
       "website": "https://milestonegroup.co.in",
       "logoUrl": "https://milestonegroup.co.in/wp-content/uploads/2025/10/Logo-4.png"
+    },
+    {
+      "id": "mehtahitec",
+      "name": "Mehta Hitech Industries Limited",
+      "symbol": "MEHTAHITEC",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "priceBandMin": 225,
+      "priceBandMax": 240,
+      "lotSize": 60,
+      "issueSizeCr": 153.24,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-15",
+      "allotmentDate": "2026-12-11",
+      "refundDate": "2026-12-14",
+      "sector": "Industrial Products",
+      "subscription": {
+        "qib": 65.13828871892926,
+        "nii": 227.89509241555132,
+        "retail": 35.21472275334608,
+        "total": 82.93499069396437,
+        "updatedAt": "2026-12-16T14:36:31.023Z"
+      },
+      "gmp": {
+        "value": 26,
+        "updatedAt": "2026-12-15T09:37:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-15",
+            "value": 26
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 250.5,
+      "website": "https://mehtaindia.com",
+      "logoUrl": "https://mehtaindia.com/wp-content/uploads/2025/07/Mehta_india.png"
     },
     {
       "id": "ig2068",
@@ -1259,45 +1319,6 @@
       "logoUrl": "https://www.gvfpl.com/wp-content/uploads/2026/03/logo-GVFLimited.webp"
     },
     {
-      "id": "sfabtech",
-      "name": "Shreyas Fabtech Limited",
-      "symbol": "SFABTECH",
-      "category": "SME",
-      "exchange": "NSE SME",
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "priceBandMin": 66,
-      "priceBandMax": 70,
-      "lotSize": 2000,
-      "issueSizeCr": 40.4,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-14",
-      "allotmentDate": "2026-12-10",
-      "refundDate": "2026-12-11",
-      "sector": "Iron & Steel Products",
-      "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "retail": 0,
-        "total": 0,
-        "updatedAt": "2026-12-16T14:36:52.018Z"
-      },
-      "gmp": {
-        "value": 3,
-        "updatedAt": "2026-12-14T09:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-14",
-            "value": 3
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "listingPrice": 78.35,
-      "website": "https://www.shreyas.biz",
-      "logoUrl": "https://www.shreyas.biz/wp-content/uploads/2023/10/logo.png"
-    },
-    {
       "id": "yogiraj",
       "name": "Yogiraj Powertech Limited",
       "symbol": "YOGIRAJ",
@@ -1337,6 +1358,45 @@
       "logoUrl": "https://www.yogirajpowertech.com/YPL_logo.png"
     },
     {
+      "id": "sfabtech",
+      "name": "Shreyas Fabtech Limited",
+      "symbol": "SFABTECH",
+      "category": "SME",
+      "exchange": "NSE SME",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "priceBandMin": 66,
+      "priceBandMax": 70,
+      "lotSize": 2000,
+      "issueSizeCr": 40.4,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-14",
+      "allotmentDate": "2026-12-10",
+      "refundDate": "2026-12-11",
+      "sector": "Iron & Steel Products",
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0,
+        "updatedAt": "2026-12-16T14:36:52.018Z"
+      },
+      "gmp": {
+        "value": 3,
+        "updatedAt": "2026-12-14T09:37:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-14",
+            "value": 3
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 78.35,
+      "website": "https://www.shreyas.biz",
+      "logoUrl": "https://www.shreyas.biz/wp-content/uploads/2023/10/logo.png"
+    },
+    {
       "id": "ig2300",
       "name": "Cloud Interiors",
       "category": "SME",
@@ -1352,34 +1412,6 @@
       "listingDate": "2026-12-14",
       "website": "https://cloudinteriors.in",
       "logoUrl": "https://cloudinteriors.in/images/CI_Logo.svg"
-    },
-    {
-      "id": "integris",
-      "name": "Integris Medtech Limited",
-      "symbol": "INTEGRIS",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "priceBandMin": 450,
-      "priceBandMax": 473,
-      "lotSize": 0,
-      "issueSizeCr": 1112.6,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-11",
-      "allotmentDate": "2026-12-09",
-      "refundDate": "2026-12-10",
-      "sector": "Medical Equipment & Supplies",
-      "subscription": {
-        "qib": 1.5284467526354184,
-        "nii": 2.77834580808801,
-        "retail": 1.9511567570340649,
-        "total": 1.9541667599366235,
-        "updatedAt": "2026-12-16T14:36:57.221Z"
-      },
-      "listingPrice": 494,
-      "website": "https://www.integrismedtech.com",
-      "logoUrl": "https://integrismedtech.com/wp-content/uploads/2026/11/integris-medtech-logo.png"
     },
     {
       "id": "tmcindia",
@@ -1418,6 +1450,34 @@
       },
       "listingPrice": 796,
       "website": "https://www.tmc-india.com"
+    },
+    {
+      "id": "integris",
+      "name": "Integris Medtech Limited",
+      "symbol": "INTEGRIS",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "priceBandMin": 450,
+      "priceBandMax": 473,
+      "lotSize": 0,
+      "issueSizeCr": 1112.6,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-11",
+      "allotmentDate": "2026-12-09",
+      "refundDate": "2026-12-10",
+      "sector": "Medical Equipment & Supplies",
+      "subscription": {
+        "qib": 1.5284467526354184,
+        "nii": 2.77834580808801,
+        "retail": 1.9511567570340649,
+        "total": 1.9541667599366235,
+        "updatedAt": "2026-12-16T14:36:57.221Z"
+      },
+      "listingPrice": 494,
+      "website": "https://www.integrismedtech.com",
+      "logoUrl": "https://integrismedtech.com/wp-content/uploads/2026/11/integris-medtech-logo.png"
     },
     {
       "id": "travelplus",
