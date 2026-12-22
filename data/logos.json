@@ -184,6 +184,22 @@
     "ig1863": {
       "website": "https://translinetechnologies.com",
       "checkedAt": "2026-12-21T06:06:33.473Z"
+    },
+    "transline": {
+      "website": "https://transline.co.in",
+      "checkedAt": "2026-12-22T11:12:14.916Z"
+    },
+    "conceptia": {
+      "website": "https://www.conceptia.in",
+      "checkedAt": "2026-12-22T11:12:15.814Z"
+    },
+    "ig1942": {
+      "website": "https://oswalcables.com",
+      "checkedAt": "2026-12-22T11:12:19.547Z"
+    },
+    "ig1893": {
+      "website": "https://www.shriramfood.com",
+      "checkedAt": "2026-12-22T11:12:22.577Z"
     }
   },
   "https://ecofuel.com": {
@@ -199,5 +215,25 @@
     "v": 2,
     "logoUrl": "https://translinetechnologies.com/android-chrome-512x512.png",
     "checkedAt": "2026-12-21T06:06:36.634Z"
+  },
+  "https://transline.co.in": {
+    "v": 2,
+    "logoUrl": "https://transline.co.in/assets/img/transline-logo-white.png",
+    "checkedAt": "2026-12-22T11:12:22.720Z"
+  },
+  "https://www.conceptia.in": {
+    "v": 2,
+    "logoUrl": "https://www.conceptia.in/wp-content/themes/conceptia/logo.png",
+    "checkedAt": "2026-12-22T11:12:23.064Z"
+  },
+  "https://oswalcables.com": {
+    "v": 2,
+    "iconUrl": "https://oswalcables.com/wp-content/uploads/2026/01/cropped-OSWAL-192x192.png",
+    "checkedAt": "2026-12-22T11:12:26.976Z"
+  },
+  "https://www.shriramfood.com": {
+    "v": 2,
+    "logoUrl": "http://www.shriramfood.com/wp-content/uploads/2025/01/shriram-food.jpg",
+    "checkedAt": "2026-12-22T11:12:29.423Z"
   }
 }
