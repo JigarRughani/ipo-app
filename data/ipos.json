@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:28:05.781Z",
+  "updatedAt": "2026-12-23T03:35:54.866Z",
   "ipos": [
     {
       "id": "transline",
@@ -19,10 +19,14 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 18,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
+            "value": 18
+          },
+          {
+            "date": "2026-12-23",
             "value": 18
           }
         ],
@@ -48,12 +52,16 @@
       "refundDate": "2027-01-01",
       "listingDate": "2027-01-04",
       "gmp": {
-        "value": 20,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "value": 50,
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
             "value": 20
+          },
+          {
+            "date": "2026-12-23",
+            "value": 50
           }
         ],
         "source": "investorgain.com"
@@ -113,7 +121,7 @@
         "nii": 0.27311111111111114,
         "retail": 0.5128253968253969,
         "total": 0.5271587301587302,
-        "updatedAt": "2026-12-22T18:09:49.620Z"
+        "updatedAt": "2026-12-23T03:34:55.878Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
@@ -137,14 +145,14 @@
         "nii": 0.09826630542745174,
         "retail": 0.40146474495316836,
         "total": 0.10044880272816528,
-        "updatedAt": "2026-12-22T18:09:55.691Z"
+        "updatedAt": "2026-12-23T03:35:02.253Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 0.5,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -164,6 +172,10 @@
           },
           {
             "date": "2026-12-22",
+            "value": 0.5
+          },
+          {
+            "date": "2026-12-23",
             "value": 0.5
           }
         ],
@@ -189,14 +201,14 @@
         "nii": 0.6369723415070354,
         "retail": 0.47839001309562756,
         "total": 0.757237327823764,
-        "updatedAt": "2026-12-22T18:09:56.251Z"
+        "updatedAt": "2026-12-23T03:35:07.630Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
-        "value": 7,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "value": 12,
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -217,6 +229,10 @@
           {
             "date": "2026-12-22",
             "value": 7
+          },
+          {
+            "date": "2026-12-23",
+            "value": 12
           }
         ],
         "source": "investorgain.com"
@@ -256,14 +272,14 @@
         "nii": 0,
         "retail": 0,
         "total": 0.97,
-        "updatedAt": "2026-12-22T18:09:48.738Z"
+        "updatedAt": "2026-12-23T03:34:55.303Z"
       },
       "allotmentDate": "2026-12-24",
       "refundDate": "2026-12-25",
       "listingDate": "2026-12-29",
       "gmp": {
         "value": 12,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -279,6 +295,10 @@
           },
           {
             "date": "2026-12-22",
+            "value": 12
+          },
+          {
+            "date": "2026-12-23",
             "value": 12
           }
         ],
@@ -316,19 +336,19 @@
       "lotSize": 27,
       "issueSizeCr": 1100,
       "issueType": "Offer for Sale + Fresh Issue",
+      "allotmentDate": "2026-12-23",
+      "refundDate": "2026-12-24",
+      "listingDate": "2026-12-28",
       "subscription": {
         "qib": 226.58234112,
         "nii": 121.03167635639672,
         "retail": 25.199397010265667,
         "total": 103.27287047556557,
-        "updatedAt": "2026-12-22T18:09:43.377Z"
+        "updatedAt": "2026-12-23T03:35:13.073Z"
       },
-      "allotmentDate": "2026-12-23",
-      "refundDate": "2026-12-24",
-      "listingDate": "2026-12-28",
       "gmp": {
         "value": 271,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -352,6 +372,10 @@
           },
           {
             "date": "2026-12-22",
+            "value": 271
+          },
+          {
+            "date": "2026-12-23",
             "value": 271
           }
         ],
@@ -378,63 +402,6 @@
       "logoUrl": "https://www.aparadvertisers.com/assets/img/logo.png"
     },
     {
-      "id": "carlindia",
-      "name": "Carlsberg India Limited",
-      "symbol": "CARLINDIA",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "priceBandMin": 404,
-      "priceBandMax": 425,
-      "lotSize": 35,
-      "issueSizeCr": 3672.8,
-      "issueType": "Offer for Sale",
-      "allotmentDate": "2026-12-22",
-      "refundDate": "2026-12-23",
-      "listingDate": "2026-12-24",
-      "subscription": {
-        "qib": 177.99993195931654,
-        "nii": 46.576281467463055,
-        "retail": 7.843457734818622,
-        "total": 64.75948247557388,
-        "updatedAt": "2026-12-22T18:10:01.588Z"
-      },
-      "gmp": {
-        "value": 97,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-17",
-            "value": 106
-          },
-          {
-            "date": "2026-12-18",
-            "value": 90
-          },
-          {
-            "date": "2026-12-19",
-            "value": 90
-          },
-          {
-            "date": "2026-12-20",
-            "value": 88
-          },
-          {
-            "date": "2026-12-21",
-            "value": 110
-          },
-          {
-            "date": "2026-12-22",
-            "value": 97
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "website": "https://carlsbergindia.com",
-      "logoUrl": "https://carlsbergindia.com/media/4c4fa4ij/carlsberg-india_rgb.png?width=172&mode=max"
-    },
-    {
       "id": "hotelpolo",
       "name": "Hotel Polo Towers Limited",
       "symbol": "HOTELPOLO",
@@ -455,7 +422,7 @@
         "nii": 1.4807813393084535,
         "retail": 0.3508700979716824,
         "total": 1.0942580714102323,
-        "updatedAt": "2026-12-22T18:10:07.036Z"
+        "updatedAt": "2026-12-23T03:35:19.470Z"
       },
       "website": "https://www.polohotelsandresorts.com",
       "logoUrl": "https://assets.simplotel.com/simplotel/image/upload/x_0,y_0,w_500,h_500,r_0,c_crop,q_80,dpr_1,f_auto,fl_progressive/w_355,h_200,f_auto,c_fit/polo-hotels-and-resorts/WhatsApp_Image_2026-05-14_at_12.12.43_PM-removebg-preview"
@@ -481,11 +448,11 @@
         "nii": 11.856480640854473,
         "retail": 4.913467861911119,
         "total": 8.549296204463094,
-        "updatedAt": "2026-12-22T18:10:12.480Z"
+        "updatedAt": "2026-12-23T03:35:24.911Z"
       },
       "gmp": {
         "value": 24,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -510,12 +477,77 @@
           {
             "date": "2026-12-22",
             "value": 24
+          },
+          {
+            "date": "2026-12-23",
+            "value": 24
           }
         ],
         "source": "investorgain.com"
       },
       "website": "https://www.applcontainers.com",
       "logoUrl": "https://www.applcontainers.com/assets/images/logo-bw.webp"
+    },
+    {
+      "id": "carlindia",
+      "name": "Carlsberg India Limited",
+      "symbol": "CARLINDIA",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "priceBandMin": 404,
+      "priceBandMax": 425,
+      "lotSize": 35,
+      "issueSizeCr": 3672.8,
+      "issueType": "Offer for Sale",
+      "allotmentDate": "2026-12-22",
+      "refundDate": "2026-12-23",
+      "listingDate": "2026-12-24",
+      "subscription": {
+        "qib": 177.99993195931654,
+        "nii": 46.576281467463055,
+        "retail": 7.843457734818622,
+        "total": 64.75948247557388,
+        "updatedAt": "2026-12-23T03:35:31.320Z"
+      },
+      "gmp": {
+        "value": 97,
+        "updatedAt": "2026-12-23T08:02:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-17",
+            "value": 106
+          },
+          {
+            "date": "2026-12-18",
+            "value": 90
+          },
+          {
+            "date": "2026-12-19",
+            "value": 90
+          },
+          {
+            "date": "2026-12-20",
+            "value": 88
+          },
+          {
+            "date": "2026-12-21",
+            "value": 110
+          },
+          {
+            "date": "2026-12-22",
+            "value": 97
+          },
+          {
+            "date": "2026-12-23",
+            "value": 97
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "website": "https://carlsbergindia.com",
+      "logoUrl": "https://carlsbergindia.com/media/4c4fa4ij/carlsberg-india_rgb.png?width=172&mode=max"
     },
     {
       "id": "ujinpharma",
@@ -538,11 +570,11 @@
         "nii": 16.353770481531377,
         "retail": 4.156776304305989,
         "total": 9.691791275236872,
-        "updatedAt": "2026-12-22T18:10:17.790Z"
+        "updatedAt": "2026-12-23T03:35:37.234Z"
       },
       "gmp": {
         "value": 6.5,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -566,6 +598,10 @@
           },
           {
             "date": "2026-12-22",
+            "value": 6.5
+          },
+          {
+            "date": "2026-12-23",
             "value": 6.5
           }
         ],
@@ -594,7 +630,7 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-22T18:10:23.178Z"
+        "updatedAt": "2026-12-23T03:35:42.909Z"
       },
       "website": "https://www.haritindustries.com",
       "logoUrl": "https://www.haritindustries.com/_next/static/media/haritlogo.561a5e58.svg"
@@ -612,19 +648,19 @@
       "lotSize": 208,
       "issueSizeCr": 425,
       "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-23",
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
-      "listingDate": "2026-12-23",
       "subscription": {
         "qib": 3.2264350138874973,
         "nii": 16.18174170736049,
         "retail": 6.0940160515711685,
         "total": 7.477570810633623,
-        "updatedAt": "2026-12-22T18:10:28.528Z"
+        "updatedAt": "2026-12-23T03:35:48.346Z"
       },
       "gmp": {
         "value": 1.5,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-20",
@@ -636,6 +672,10 @@
           },
           {
             "date": "2026-12-22",
+            "value": 1.5
+          },
+          {
+            "date": "2026-12-23",
             "value": 1.5
           }
         ],
@@ -657,19 +697,19 @@
       "lotSize": 136,
       "issueSizeCr": 2115,
       "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-23",
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
-      "listingDate": "2026-12-23",
       "subscription": {
         "qib": 5.063644895162222,
         "nii": 1.592754279154883,
         "retail": 1.0698353690918747,
         "total": 2.313385602704803,
-        "updatedAt": "2026-12-22T18:10:29.079Z"
+        "updatedAt": "2026-12-23T03:35:53.680Z"
       },
       "gmp": {
         "value": 1.5,
-        "updatedAt": "2026-12-22T23:37:00+05:30",
+        "updatedAt": "2026-12-23T08:02:00+05:30",
         "history": [
           {
             "date": "2026-12-20",
@@ -681,6 +721,10 @@
           },
           {
             "date": "2026-12-22",
+            "value": 1.5
+          },
+          {
+            "date": "2026-12-23",
             "value": 1.5
           }
         ],
@@ -705,6 +749,7 @@
       "listingDate": "2026-12-22",
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
+      "sector": "Trading & Distributors",
       "subscription": {
         "qib": 0,
         "nii": 0,
@@ -712,7 +757,6 @@
         "total": 0,
         "updatedAt": "2026-12-22T18:10:34.431Z"
       },
-      "sector": "Trading & Distributors",
       "gmp": {
         "value": 2,
         "updatedAt": "2026-12-22T09:37:00+05:30",
@@ -764,6 +808,7 @@
       "listingDate": "2026-12-22",
       "allotmentDate": "2026-12-18",
       "refundDate": "2026-12-21",
+      "sector": "Hospital",
       "subscription": {
         "qib": 0,
         "nii": 0,
@@ -771,7 +816,6 @@
         "total": 0,
         "updatedAt": "2026-12-22T18:10:40.009Z"
       },
-      "sector": "Hospital",
       "gmp": {
         "value": 2,
         "updatedAt": "2026-12-22T09:37:00+05:30",
@@ -1174,7 +1218,7 @@
       "listingDate": "2026-12-16",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-22T05:55:00+05:30",
+        "updatedAt": "2026-12-23T05:55:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -1198,6 +1242,10 @@
           },
           {
             "date": "2026-12-22",
+            "value": 1
+          },
+          {
+            "date": "2026-12-23",
             "value": 1
           }
         ],
