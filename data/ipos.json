@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:06:36.348Z",
+  "updatedAt": "2026-12-23T23:26:07.233Z",
   "ipos": [
     {
       "id": "oswalcable",
@@ -57,7 +57,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 18,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
+        "updatedAt": "2026-12-23T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -91,7 +91,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 50,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
+        "updatedAt": "2026-12-23T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -140,14 +140,14 @@
         "nii": 0.6063703703703703,
         "retail": 1.1815873015873015,
         "total": 1.0075555555555555,
-        "updatedAt": "2026-12-23T18:05:47.077Z"
+        "updatedAt": "2026-12-23T23:25:06.670Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 3.5,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
+        "updatedAt": "2026-12-23T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-23",
@@ -175,14 +175,14 @@
         "nii": 0.294709826250236,
         "retail": 0.9445951705505036,
         "total": 0.2516454543892551,
-        "updatedAt": "2026-12-23T18:05:47.625Z"
+        "updatedAt": "2026-12-23T23:25:12.202Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 0.5,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
+        "updatedAt": "2026-12-23T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -231,14 +231,14 @@
         "nii": 4.387705991497254,
         "retail": 1.90705770288412,
         "total": 2.4421248034806307,
-        "updatedAt": "2026-12-23T18:05:52.873Z"
+        "updatedAt": "2026-12-23T23:25:17.568Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 5,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
+        "updatedAt": "2026-12-23T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -297,19 +297,19 @@
       "lotSize": 1200,
       "issueSizeCr": 64.83,
       "issueType": "Fresh Issue",
+      "allotmentDate": "2026-12-24",
+      "refundDate": "2026-12-25",
+      "listingDate": "2026-12-29",
       "subscription": {
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 3.75,
-        "updatedAt": "2026-12-23T18:05:53.640Z"
+        "total": 0,
+        "updatedAt": "2026-12-23T23:25:22.960Z"
       },
-      "allotmentDate": "2026-12-24",
-      "refundDate": "2026-12-25",
-      "listingDate": "2026-12-29",
       "gmp": {
         "value": 12,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
+        "updatedAt": "2026-12-23T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -374,11 +374,11 @@
         "nii": 121.03167635639672,
         "retail": 25.199397010265667,
         "total": 103.27287047556557,
-        "updatedAt": "2026-12-23T18:05:58.885Z"
+        "updatedAt": "2026-12-23T23:25:28.347Z"
       },
       "gmp": {
-        "value": 265,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
+        "value": 280,
+        "updatedAt": "2026-12-23T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -406,7 +406,7 @@
           },
           {
             "date": "2026-12-23",
-            "value": 265
+            "value": 280
           }
         ],
         "source": "investorgain.com"
@@ -432,67 +432,6 @@
       "logoUrl": "https://www.aparadvertisers.com/assets/img/logo.png"
     },
     {
-      "id": "carlindia",
-      "name": "Carlsberg India Limited",
-      "symbol": "CARLINDIA",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "priceBandMin": 404,
-      "priceBandMax": 425,
-      "lotSize": 35,
-      "issueSizeCr": 3672.8,
-      "issueType": "Offer for Sale",
-      "allotmentDate": "2026-12-22",
-      "refundDate": "2026-12-23",
-      "listingDate": "2026-12-24",
-      "subscription": {
-        "qib": 177.99993195931654,
-        "nii": 46.576281467463055,
-        "retail": 7.843457734818622,
-        "total": 64.75948247557388,
-        "updatedAt": "2026-12-23T18:06:04.240Z"
-      },
-      "gmp": {
-        "value": 129,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-17",
-            "value": 106
-          },
-          {
-            "date": "2026-12-18",
-            "value": 90
-          },
-          {
-            "date": "2026-12-19",
-            "value": 90
-          },
-          {
-            "date": "2026-12-20",
-            "value": 88
-          },
-          {
-            "date": "2026-12-21",
-            "value": 110
-          },
-          {
-            "date": "2026-12-22",
-            "value": 97
-          },
-          {
-            "date": "2026-12-23",
-            "value": 129
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "website": "https://carlsbergindia.com",
-      "logoUrl": "https://carlsbergindia.com/media/4c4fa4ij/carlsberg-india_rgb.png?width=172&mode=max"
-    },
-    {
       "id": "hotelpolo",
       "name": "Hotel Polo Towers Limited",
       "symbol": "HOTELPOLO",
@@ -505,15 +444,15 @@
       "lotSize": 55,
       "issueSizeCr": 418,
       "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-24",
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
-      "listingDate": "2026-12-24",
       "subscription": {
         "qib": 2.1363760689351547,
         "nii": 1.4807813393084535,
         "retail": 0.3508700979716824,
         "total": 1.0942580714102323,
-        "updatedAt": "2026-12-23T18:06:09.423Z"
+        "updatedAt": "2026-12-23T23:25:33.698Z"
       },
       "website": "https://www.polohotelsandresorts.com",
       "logoUrl": "https://assets.simplotel.com/simplotel/image/upload/x_0,y_0,w_500,h_500,r_0,c_crop,q_80,dpr_1,f_auto,fl_progressive/w_355,h_200,f_auto,c_fit/polo-hotels-and-resorts/WhatsApp_Image_2026-05-14_at_12.12.43_PM-removebg-preview"
@@ -531,19 +470,19 @@
       "lotSize": 18,
       "issueSizeCr": 306.72,
       "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-24",
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
-      "listingDate": "2026-12-24",
       "subscription": {
         "qib": 12.431607476635515,
         "nii": 11.856480640854473,
         "retail": 4.913467861911119,
         "total": 8.549296204463094,
-        "updatedAt": "2026-12-23T18:06:14.668Z"
+        "updatedAt": "2026-12-23T23:25:39.168Z"
       },
       "gmp": {
         "value": 28,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
+        "updatedAt": "2026-12-23T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -580,6 +519,67 @@
       "logoUrl": "https://www.applcontainers.com/assets/images/logo-bw.webp"
     },
     {
+      "id": "carlindia",
+      "name": "Carlsberg India Limited",
+      "symbol": "CARLINDIA",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "priceBandMin": 404,
+      "priceBandMax": 425,
+      "lotSize": 35,
+      "issueSizeCr": 3672.8,
+      "issueType": "Offer for Sale",
+      "listingDate": "2026-12-24",
+      "allotmentDate": "2026-12-22",
+      "refundDate": "2026-12-23",
+      "subscription": {
+        "qib": 177.99993195931654,
+        "nii": 46.576281467463055,
+        "retail": 7.843457734818622,
+        "total": 64.75948247557388,
+        "updatedAt": "2026-12-23T23:25:44.725Z"
+      },
+      "gmp": {
+        "value": 129,
+        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-17",
+            "value": 106
+          },
+          {
+            "date": "2026-12-18",
+            "value": 90
+          },
+          {
+            "date": "2026-12-19",
+            "value": 90
+          },
+          {
+            "date": "2026-12-20",
+            "value": 88
+          },
+          {
+            "date": "2026-12-21",
+            "value": 110
+          },
+          {
+            "date": "2026-12-22",
+            "value": 97
+          },
+          {
+            "date": "2026-12-23",
+            "value": 129
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "website": "https://carlsbergindia.com",
+      "logoUrl": "https://carlsbergindia.com/media/4c4fa4ij/carlsberg-india_rgb.png?width=172&mode=max"
+    },
+    {
       "id": "ujinpharma",
       "name": "Ujin Pharma Limited",
       "symbol": "UJINPHARMA",
@@ -592,19 +592,19 @@
       "lotSize": 90,
       "issueSizeCr": 293.02,
       "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-24",
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
-      "listingDate": "2026-12-24",
       "subscription": {
         "qib": 14.381583069645039,
         "nii": 16.353770481531377,
         "retail": 4.156776304305989,
         "total": 9.691791275236872,
-        "updatedAt": "2026-12-23T18:06:19.872Z"
+        "updatedAt": "2026-12-23T23:25:50.276Z"
       },
       "gmp": {
         "value": 6.5,
-        "updatedAt": "2026-12-23T23:02:00+05:30",
+        "updatedAt": "2026-12-23T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -652,15 +652,15 @@
       "lotSize": 1200,
       "issueSizeCr": 70,
       "issueType": "Fresh Issue",
+      "listingDate": "2026-12-24",
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
-      "listingDate": "2026-12-24",
       "subscription": {
         "qib": 0,
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-23T18:06:25.050Z"
+        "updatedAt": "2026-12-23T23:25:55.711Z"
       },
       "website": "https://www.haritindustries.com",
       "logoUrl": "https://www.haritindustries.com/_next/static/media/haritlogo.561a5e58.svg"
@@ -686,7 +686,7 @@
         "nii": 16.18174170736049,
         "retail": 6.0940160515711685,
         "total": 7.477570810633623,
-        "updatedAt": "2026-12-23T18:06:30.308Z"
+        "updatedAt": "2026-12-23T23:26:01.110Z"
       },
       "sector": "Paper & Paper Products",
       "gmp": {
@@ -737,7 +737,7 @@
         "nii": 1.592754279154883,
         "retail": 1.0698353690918747,
         "total": 2.313385602704803,
-        "updatedAt": "2026-12-23T18:06:35.545Z"
+        "updatedAt": "2026-12-23T23:26:06.539Z"
       },
       "sector": "Microfinance Institutions",
       "gmp": {
@@ -950,6 +950,45 @@
       "logoUrl": "https://metatechventures.com/Logo.webp"
     },
     {
+      "id": "prismoyo",
+      "name": "Oravel Stays Limited",
+      "symbol": "PRISMOYO",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-11",
+      "closeDate": "2026-12-15",
+      "priceBandMin": 12,
+      "priceBandMax": 13,
+      "lotSize": 1153,
+      "issueSizeCr": 3350,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-18",
+      "allotmentDate": "2026-12-16",
+      "refundDate": "2026-12-17",
+      "sector": "Tour Travel Related Services",
+      "subscription": {
+        "qib": 1.576870204837265,
+        "nii": 1.462374450790981,
+        "retail": 2.6358179081944675,
+        "total": 1.744912847041299,
+        "updatedAt": "2026-12-20T20:39:51.667Z"
+      },
+      "gmp": {
+        "value": 0.1,
+        "updatedAt": "2026-12-18T09:32:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "value": 0.1
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 13.5,
+      "website": "https://prismlife.com",
+      "logoUrl": "https://prismlife.com/img/PrismMainLogo.webp"
+    },
+    {
       "id": "atomberg",
       "name": "Atomberg Technologies Limited",
       "symbol": "ATOMBERG",
@@ -993,45 +1032,6 @@
       "logoUrl": "https://atomberg.com/cdn/shop/files/Atomberg-logo.svg?v=1783567939&width=500"
     },
     {
-      "id": "prismoyo",
-      "name": "Oravel Stays Limited",
-      "symbol": "PRISMOYO",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "priceBandMin": 12,
-      "priceBandMax": 13,
-      "lotSize": 1153,
-      "issueSizeCr": 3350,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-18",
-      "allotmentDate": "2026-12-16",
-      "refundDate": "2026-12-17",
-      "sector": "Tour Travel Related Services",
-      "subscription": {
-        "qib": 1.576870204837265,
-        "nii": 1.462374450790981,
-        "retail": 2.6358179081944675,
-        "total": 1.744912847041299,
-        "updatedAt": "2026-12-20T20:39:51.667Z"
-      },
-      "gmp": {
-        "value": 0.1,
-        "updatedAt": "2026-12-18T09:32:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-18",
-            "value": 0.1
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "listingPrice": 13.5,
-      "website": "https://prismlife.com",
-      "logoUrl": "https://prismlife.com/img/PrismMainLogo.webp"
-    },
-    {
       "id": "ig2002",
       "name": "Govindah Nutrition",
       "category": "SME",
@@ -1062,45 +1062,6 @@
       },
       "website": "https://www.govindahnutrition.com",
       "logoUrl": "https://static.wixstatic.com/media/6f66a5_86cb5863125b43f49c129aba705d78d1~mv2.webp/v1/fill/w_100,h_100,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/govin%20milk%20logo.webp"
-    },
-    {
-      "id": "lalbaba",
-      "name": "Lalbaba Engineering Limited",
-      "symbol": "LALBABA",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-10",
-      "closeDate": "2026-12-14",
-      "priceBandMin": 400,
-      "priceBandMax": 422,
-      "lotSize": 35,
-      "issueSizeCr": 967,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-17",
-      "allotmentDate": "2026-12-15",
-      "refundDate": "2026-12-16",
-      "sector": "Other Industrial Products",
-      "subscription": {
-        "qib": 141.11189199094437,
-        "nii": 67.07743123061013,
-        "retail": 16.0421468459152,
-        "total": 62.71250137834228,
-        "updatedAt": "2026-12-19T21:36:27.835Z"
-      },
-      "gmp": {
-        "value": 114,
-        "updatedAt": "2026-12-17T09:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-17",
-            "value": 114
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "listingPrice": 530.05,
-      "website": "https://lalbabagroup.com",
-      "iconUrl": "https://lalbabagroup.com/wp-content/uploads/2026/06/cropped-fav-192x192.png"
     },
     {
       "id": "fibe",
@@ -1142,32 +1103,43 @@
       "logoUrl": "https://www.fibe.in/fibe-india.svg"
     },
     {
-      "id": "incrdfin",
-      "name": "InCred Holdings Limited",
-      "symbol": "INCRDFIN",
+      "id": "lalbaba",
+      "name": "Lalbaba Engineering Limited",
+      "symbol": "LALBABA",
       "category": "MAINBOARD",
       "exchange": "NSE",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "priceBandMin": 123,
-      "priceBandMax": 130,
-      "lotSize": 115,
-      "issueSizeCr": 1494.05,
+      "openDate": "2026-12-10",
+      "closeDate": "2026-12-14",
+      "priceBandMin": 400,
+      "priceBandMax": 422,
+      "lotSize": 35,
+      "issueSizeCr": 967,
       "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-16",
-      "allotmentDate": "2026-12-14",
-      "refundDate": "2026-12-15",
-      "sector": "Holding Company",
+      "listingDate": "2026-12-17",
+      "allotmentDate": "2026-12-15",
+      "refundDate": "2026-12-16",
+      "sector": "Other Industrial Products",
       "subscription": {
-        "qib": 13.049872286144453,
-        "nii": 1.7700174478941144,
-        "retail": 0.8751434203522266,
-        "total": 4.405024363673657,
-        "updatedAt": "2026-12-16T14:58:08.237Z"
+        "qib": 141.11189199094437,
+        "nii": 67.07743123061013,
+        "retail": 16.0421468459152,
+        "total": 62.71250137834228,
+        "updatedAt": "2026-12-19T21:36:27.835Z"
       },
-      "listingPrice": 149.51,
-      "website": "https://www.incredholdings.com",
-      "iconUrl": "https://www.incredholdings.com/icons/icon-512x512.png?v=b4a632933ec9736779c664f70f1de9b0"
+      "gmp": {
+        "value": 114,
+        "updatedAt": "2026-12-17T09:37:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-17",
+            "value": 114
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 530.05,
+      "website": "https://lalbabagroup.com",
+      "iconUrl": "https://lalbabagroup.com/wp-content/uploads/2026/06/cropped-fav-192x192.png"
     },
     {
       "id": "veritasfin",
@@ -1196,6 +1168,34 @@
       "listingPrice": 316,
       "website": "https://www.veritasfin.in",
       "logoUrl": "https://www.veritasfin.in/image/logo/logo.png"
+    },
+    {
+      "id": "incrdfin",
+      "name": "InCred Holdings Limited",
+      "symbol": "INCRDFIN",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "priceBandMin": 123,
+      "priceBandMax": 130,
+      "lotSize": 115,
+      "issueSizeCr": 1494.05,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-16",
+      "allotmentDate": "2026-12-14",
+      "refundDate": "2026-12-15",
+      "sector": "Holding Company",
+      "subscription": {
+        "qib": 13.049872286144453,
+        "nii": 1.7700174478941144,
+        "retail": 0.8751434203522266,
+        "total": 4.405024363673657,
+        "updatedAt": "2026-12-16T14:58:08.237Z"
+      },
+      "listingPrice": 149.51,
+      "website": "https://www.incredholdings.com",
+      "iconUrl": "https://www.incredholdings.com/icons/icon-512x512.png?v=b4a632933ec9736779c664f70f1de9b0"
     },
     {
       "id": "acol",
@@ -1289,45 +1289,6 @@
       "logoUrl": "https://sobofilms.com/wp-content/uploads/2025/09/sobo_films_logo.png"
     },
     {
-      "id": "milegears",
-      "name": "Milestone Gears Limited",
-      "symbol": "MILEGEARS",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-08",
-      "closeDate": "2026-12-10",
-      "priceBandMin": 211,
-      "priceBandMax": 222,
-      "lotSize": 67,
-      "issueSizeCr": 975,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-15",
-      "allotmentDate": "2026-12-11",
-      "refundDate": "2026-12-14",
-      "sector": "Auto Components & Equipments",
-      "subscription": {
-        "qib": 2.7234752678212515,
-        "nii": 0.2933729835431527,
-        "retail": 0.3313298689141182,
-        "total": 1.0066663329826353,
-        "updatedAt": "2026-12-16T14:36:36.277Z"
-      },
-      "gmp": {
-        "value": 6,
-        "updatedAt": "2026-12-15T09:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-15",
-            "value": 6
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "listingPrice": 222,
-      "website": "https://milestonegroup.co.in",
-      "logoUrl": "https://milestonegroup.co.in/wp-content/uploads/2025/10/Logo-4.png"
-    },
-    {
       "id": "mehtahitec",
       "name": "Mehta Hitech Industries Limited",
       "symbol": "MEHTAHITEC",
@@ -1365,6 +1326,45 @@
       "listingPrice": 250.5,
       "website": "https://mehtaindia.com",
       "logoUrl": "https://mehtaindia.com/wp-content/uploads/2025/07/Mehta_india.png"
+    },
+    {
+      "id": "milegears",
+      "name": "Milestone Gears Limited",
+      "symbol": "MILEGEARS",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "priceBandMin": 211,
+      "priceBandMax": 222,
+      "lotSize": 67,
+      "issueSizeCr": 975,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-15",
+      "allotmentDate": "2026-12-11",
+      "refundDate": "2026-12-14",
+      "sector": "Auto Components & Equipments",
+      "subscription": {
+        "qib": 2.7234752678212515,
+        "nii": 0.2933729835431527,
+        "retail": 0.3313298689141182,
+        "total": 1.0066663329826353,
+        "updatedAt": "2026-12-16T14:36:36.277Z"
+      },
+      "gmp": {
+        "value": 6,
+        "updatedAt": "2026-12-15T09:37:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-15",
+            "value": 6
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 222,
+      "website": "https://milestonegroup.co.in",
+      "logoUrl": "https://milestonegroup.co.in/wp-content/uploads/2025/10/Logo-4.png"
     },
     {
       "id": "ig2068",
@@ -1423,6 +1423,45 @@
       "logoUrl": "https://www.gvfpl.com/wp-content/uploads/2026/03/logo-GVFLimited.webp"
     },
     {
+      "id": "sfabtech",
+      "name": "Shreyas Fabtech Limited",
+      "symbol": "SFABTECH",
+      "category": "SME",
+      "exchange": "NSE SME",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "priceBandMin": 66,
+      "priceBandMax": 70,
+      "lotSize": 2000,
+      "issueSizeCr": 40.4,
+      "issueType": "Fresh Issue",
+      "listingDate": "2026-12-14",
+      "allotmentDate": "2026-12-10",
+      "refundDate": "2026-12-11",
+      "sector": "Iron & Steel Products",
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0,
+        "updatedAt": "2026-12-16T14:36:52.018Z"
+      },
+      "gmp": {
+        "value": 3,
+        "updatedAt": "2026-12-14T09:37:00+05:30",
+        "history": [
+          {
+            "date": "2026-12-14",
+            "value": 3
+          }
+        ],
+        "source": "investorgain.com"
+      },
+      "listingPrice": 78.35,
+      "website": "https://www.shreyas.biz",
+      "logoUrl": "https://www.shreyas.biz/wp-content/uploads/2023/10/logo.png"
+    },
+    {
       "id": "yogiraj",
       "name": "Yogiraj Powertech Limited",
       "symbol": "YOGIRAJ",
@@ -1462,43 +1501,32 @@
       "logoUrl": "https://www.yogirajpowertech.com/YPL_logo.png"
     },
     {
-      "id": "sfabtech",
-      "name": "Shreyas Fabtech Limited",
-      "symbol": "SFABTECH",
-      "category": "SME",
-      "exchange": "NSE SME",
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "priceBandMin": 66,
-      "priceBandMax": 70,
-      "lotSize": 2000,
-      "issueSizeCr": 40.4,
-      "issueType": "Fresh Issue",
-      "listingDate": "2026-12-14",
-      "allotmentDate": "2026-12-10",
-      "refundDate": "2026-12-11",
-      "sector": "Iron & Steel Products",
+      "id": "integris",
+      "name": "Integris Medtech Limited",
+      "symbol": "INTEGRIS",
+      "category": "MAINBOARD",
+      "exchange": "NSE",
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "priceBandMin": 450,
+      "priceBandMax": 473,
+      "lotSize": 0,
+      "issueSizeCr": 1112.6,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "2026-12-11",
+      "allotmentDate": "2026-12-09",
+      "refundDate": "2026-12-10",
+      "sector": "Medical Equipment & Supplies",
       "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "retail": 0,
-        "total": 0,
-        "updatedAt": "2026-12-16T14:36:52.018Z"
+        "qib": 1.5284467526354184,
+        "nii": 2.77834580808801,
+        "retail": 1.9511567570340649,
+        "total": 1.9541667599366235,
+        "updatedAt": "2026-12-16T14:36:57.221Z"
       },
-      "gmp": {
-        "value": 3,
-        "updatedAt": "2026-12-14T09:37:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-14",
-            "value": 3
-          }
-        ],
-        "source": "investorgain.com"
-      },
-      "listingPrice": 78.35,
-      "website": "https://www.shreyas.biz",
-      "logoUrl": "https://www.shreyas.biz/wp-content/uploads/2023/10/logo.png"
+      "listingPrice": 494,
+      "website": "https://www.integrismedtech.com",
+      "logoUrl": "https://integrismedtech.com/wp-content/uploads/2026/11/integris-medtech-logo.png"
     },
     {
       "id": "tmcindia",
@@ -1554,34 +1582,6 @@
       "listingPrice": 144.5,
       "website": "https://www.travelplusapp.com",
       "logoUrl": "https://static.travelplusapp.com/images/travelplus/travelplus-dark.png"
-    },
-    {
-      "id": "integris",
-      "name": "Integris Medtech Limited",
-      "symbol": "INTEGRIS",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "priceBandMin": 450,
-      "priceBandMax": 473,
-      "lotSize": 0,
-      "issueSizeCr": 1112.6,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-12-11",
-      "allotmentDate": "2026-12-09",
-      "refundDate": "2026-12-10",
-      "sector": "Medical Equipment & Supplies",
-      "subscription": {
-        "qib": 1.5284467526354184,
-        "nii": 2.77834580808801,
-        "retail": 1.9511567570340649,
-        "total": 1.9541667599366235,
-        "updatedAt": "2026-12-16T14:36:57.221Z"
-      },
-      "listingPrice": 494,
-      "website": "https://www.integrismedtech.com",
-      "logoUrl": "https://integrismedtech.com/wp-content/uploads/2026/11/integris-medtech-logo.png"
     },
     {
       "id": "sbtapes",
