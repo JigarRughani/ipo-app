@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:26:07.233Z",
+  "updatedAt": "2026-12-24T03:37:48.695Z",
   "ipos": [
     {
       "id": "oswalcable",
@@ -57,7 +57,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 18,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -65,6 +65,10 @@
           },
           {
             "date": "2026-12-23",
+            "value": 18
+          },
+          {
+            "date": "2026-12-24",
             "value": 18
           }
         ],
@@ -91,7 +95,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 50,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -99,6 +103,10 @@
           },
           {
             "date": "2026-12-23",
+            "value": 50
+          },
+          {
+            "date": "2026-12-24",
             "value": 50
           }
         ],
@@ -140,17 +148,21 @@
         "nii": 0.6063703703703703,
         "retail": 1.1815873015873015,
         "total": 1.0075555555555555,
-        "updatedAt": "2026-12-23T23:25:06.670Z"
+        "updatedAt": "2026-12-24T03:37:27.005Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 3.5,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-23",
+            "value": 3.5
+          },
+          {
+            "date": "2026-12-24",
             "value": 3.5
           }
         ],
@@ -175,14 +187,14 @@
         "nii": 0.294709826250236,
         "retail": 0.9445951705505036,
         "total": 0.2516454543892551,
-        "updatedAt": "2026-12-23T23:25:12.202Z"
+        "updatedAt": "2026-12-24T03:37:27.516Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 0.5,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -206,6 +218,10 @@
           },
           {
             "date": "2026-12-23",
+            "value": 0.5
+          },
+          {
+            "date": "2026-12-24",
             "value": 0.5
           }
         ],
@@ -231,14 +247,14 @@
         "nii": 4.387705991497254,
         "retail": 1.90705770288412,
         "total": 2.4421248034806307,
-        "updatedAt": "2026-12-23T23:25:17.568Z"
+        "updatedAt": "2026-12-24T03:37:28.060Z"
       },
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
       "listingDate": "2026-12-30",
       "gmp": {
         "value": 5,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -262,6 +278,10 @@
           },
           {
             "date": "2026-12-23",
+            "value": 5
+          },
+          {
+            "date": "2026-12-24",
             "value": 5
           }
         ],
@@ -305,11 +325,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-23T23:25:22.960Z"
+        "updatedAt": "2026-12-24T03:37:33.511Z"
       },
       "gmp": {
         "value": 12,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -329,6 +349,10 @@
           },
           {
             "date": "2026-12-23",
+            "value": 12
+          },
+          {
+            "date": "2026-12-24",
             "value": 12
           }
         ],
@@ -374,11 +398,11 @@
         "nii": 121.03167635639672,
         "retail": 25.199397010265667,
         "total": 103.27287047556557,
-        "updatedAt": "2026-12-23T23:25:28.347Z"
+        "updatedAt": "2026-12-24T03:37:38.797Z"
       },
       "gmp": {
         "value": 280,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -406,6 +430,10 @@
           },
           {
             "date": "2026-12-23",
+            "value": 280
+          },
+          {
+            "date": "2026-12-24",
             "value": 280
           }
         ],
@@ -452,7 +480,7 @@
         "nii": 1.4807813393084535,
         "retail": 0.3508700979716824,
         "total": 1.0942580714102323,
-        "updatedAt": "2026-12-23T23:25:33.698Z"
+        "updatedAt": "2026-12-24T03:37:39.424Z"
       },
       "website": "https://www.polohotelsandresorts.com",
       "logoUrl": "https://assets.simplotel.com/simplotel/image/upload/x_0,y_0,w_500,h_500,r_0,c_crop,q_80,dpr_1,f_auto,fl_progressive/w_355,h_200,f_auto,c_fit/polo-hotels-and-resorts/WhatsApp_Image_2026-05-14_at_12.12.43_PM-removebg-preview"
@@ -478,11 +506,11 @@
         "nii": 11.856480640854473,
         "retail": 4.913467861911119,
         "total": 8.549296204463094,
-        "updatedAt": "2026-12-23T23:25:39.168Z"
+        "updatedAt": "2026-12-24T03:37:40.107Z"
       },
       "gmp": {
         "value": 28,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -510,6 +538,10 @@
           },
           {
             "date": "2026-12-23",
+            "value": 28
+          },
+          {
+            "date": "2026-12-24",
             "value": 28
           }
         ],
@@ -539,11 +571,11 @@
         "nii": 46.576281467463055,
         "retail": 7.843457734818622,
         "total": 64.75948247557388,
-        "updatedAt": "2026-12-23T23:25:44.725Z"
+        "updatedAt": "2026-12-24T03:37:40.780Z"
       },
       "gmp": {
         "value": 129,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -571,6 +603,10 @@
           },
           {
             "date": "2026-12-23",
+            "value": 129
+          },
+          {
+            "date": "2026-12-24",
             "value": 129
           }
         ],
@@ -600,11 +636,11 @@
         "nii": 16.353770481531377,
         "retail": 4.156776304305989,
         "total": 9.691791275236872,
-        "updatedAt": "2026-12-23T23:25:50.276Z"
+        "updatedAt": "2026-12-24T03:37:41.327Z"
       },
       "gmp": {
         "value": 6.5,
-        "updatedAt": "2026-12-23T23:37:00+05:30",
+        "updatedAt": "2026-12-24T07:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -633,6 +669,10 @@
           {
             "date": "2026-12-23",
             "value": 6.5
+          },
+          {
+            "date": "2026-12-24",
+            "value": 6.5
           }
         ],
         "source": "investorgain.com"
@@ -660,7 +700,7 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-23T23:25:55.711Z"
+        "updatedAt": "2026-12-24T03:37:46.746Z"
       },
       "website": "https://www.haritindustries.com",
       "logoUrl": "https://www.haritindustries.com/_next/static/media/haritlogo.561a5e58.svg"
@@ -681,6 +721,7 @@
       "listingDate": "2026-12-23",
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
+      "sector": "Paper & Paper Products",
       "subscription": {
         "qib": 3.2264350138874973,
         "nii": 16.18174170736049,
@@ -688,7 +729,6 @@
         "total": 7.477570810633623,
         "updatedAt": "2026-12-23T23:26:01.110Z"
       },
-      "sector": "Paper & Paper Products",
       "gmp": {
         "value": 1.5,
         "updatedAt": "2026-12-23T09:37:00+05:30",
@@ -732,6 +772,7 @@
       "listingDate": "2026-12-23",
       "allotmentDate": "2026-12-21",
       "refundDate": "2026-12-22",
+      "sector": "Microfinance Institutions",
       "subscription": {
         "qib": 5.063644895162222,
         "nii": 1.592754279154883,
@@ -739,7 +780,6 @@
         "total": 2.313385602704803,
         "updatedAt": "2026-12-23T23:26:06.539Z"
       },
-      "sector": "Microfinance Institutions",
       "gmp": {
         "value": 1.5,
         "updatedAt": "2026-12-23T09:37:00+05:30",
@@ -1252,7 +1292,7 @@
       "listingDate": "2026-12-16",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-23T05:55:00+05:30",
+        "updatedAt": "2026-12-24T05:55:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -1280,6 +1320,10 @@
           },
           {
             "date": "2026-12-23",
+            "value": 1
+          },
+          {
+            "date": "2026-12-24",
             "value": 1
           }
         ],
