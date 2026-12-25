@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:57:06.393Z",
+  "updatedAt": "2026-12-25T10:06:28.301Z",
   "ipos": [
     {
       "id": "oswalcable",
@@ -18,8 +18,8 @@
       "refundDate": "2027-01-01",
       "listingDate": "2027-01-04",
       "gmp": {
-        "value": 6,
-        "updatedAt": "2026-12-25T08:02:00+05:30",
+        "value": 7,
+        "updatedAt": "2026-12-25T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-24",
@@ -27,7 +27,7 @@
           },
           {
             "date": "2026-12-25",
-            "value": 6
+            "value": 7
           }
         ],
         "source": "investorgain.com"
@@ -72,7 +72,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 14,
-        "updatedAt": "2026-12-25T08:02:00+05:30",
+        "updatedAt": "2026-12-25T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -114,7 +114,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 50,
-        "updatedAt": "2026-12-25T08:02:00+05:30",
+        "updatedAt": "2026-12-25T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -139,21 +139,6 @@
       "logoUrl": "https://www.conceptia.in/wp-content/themes/conceptia/logo.png"
     },
     {
-      "id": "ig2301",
-      "name": "Utazzo Services",
-      "category": "SME",
-      "exchange": "BSE SME",
-      "openDate": "2026-12-28",
-      "closeDate": "2026-12-30",
-      "priceBandMin": 63,
-      "priceBandMax": 63,
-      "lotSize": 2000,
-      "issueSizeCr": 17.49,
-      "allotmentDate": "2026-12-31",
-      "refundDate": "2027-01-01",
-      "listingDate": "2027-01-04"
-    },
-    {
       "id": "sde",
       "name": "Sagar Defence Engineering Limited",
       "symbol": "SDE",
@@ -174,11 +159,11 @@
         "nii": 1.7274334502828035,
         "retail": 2.81392817853053,
         "total": 1.7420177944539488,
-        "updatedAt": "2026-12-25T02:56:17.087Z"
+        "updatedAt": "2026-12-25T10:05:40.145Z"
       },
       "gmp": {
-        "value": 0.5,
-        "updatedAt": "2026-12-25T08:02:00+05:30",
+        "value": 0.3,
+        "updatedAt": "2026-12-25T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -210,7 +195,7 @@
           },
           {
             "date": "2026-12-25",
-            "value": 0.5
+            "value": 0.3
           }
         ],
         "source": "investorgain.com"
@@ -238,11 +223,11 @@
         "nii": 118.5160873697855,
         "retail": 18.938690889015273,
         "total": 42.68841894983916,
-        "updatedAt": "2026-12-25T02:56:22.485Z"
+        "updatedAt": "2026-12-25T10:05:45.368Z"
       },
       "gmp": {
         "value": 7,
-        "updatedAt": "2026-12-25T08:02:00+05:30",
+        "updatedAt": "2026-12-25T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -301,11 +286,11 @@
         "nii": 10.031555555555556,
         "retail": 7.647746031746032,
         "total": 6.517619047619047,
-        "updatedAt": "2026-12-25T02:56:28.036Z"
+        "updatedAt": "2026-12-25T10:05:50.660Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-25T08:02:00+05:30",
+        "updatedAt": "2026-12-25T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-23",
@@ -360,11 +345,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-25T02:56:33.419Z"
+        "updatedAt": "2026-12-25T10:05:55.941Z"
       },
       "gmp": {
         "value": 12,
-        "updatedAt": "2026-12-25T08:02:00+05:30",
+        "updatedAt": "2026-12-25T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -437,11 +422,11 @@
         "nii": 121.03167635639672,
         "retail": 25.199397010265667,
         "total": 103.27287047556557,
-        "updatedAt": "2026-12-25T02:56:38.735Z"
+        "updatedAt": "2026-12-25T10:06:01.085Z"
       },
       "gmp": {
         "value": 258,
-        "updatedAt": "2026-12-25T08:02:00+05:30",
+        "updatedAt": "2026-12-25T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -523,7 +508,7 @@
         "nii": 46.576281467463055,
         "retail": 7.843457734818622,
         "total": 64.75948247557388,
-        "updatedAt": "2026-12-25T02:56:44.053Z"
+        "updatedAt": "2026-12-25T10:06:06.296Z"
       },
       "sector": "Breweries & Distilleries",
       "gmp": {
@@ -590,7 +575,7 @@
         "nii": 1.4807813393084535,
         "retail": 0.3508700979716824,
         "total": 1.0942580714102323,
-        "updatedAt": "2026-12-25T02:56:49.429Z"
+        "updatedAt": "2026-12-25T10:06:11.608Z"
       },
       "sector": "Hotels & Resorts",
       "listingPrice": 240,
@@ -618,7 +603,7 @@
         "nii": 11.856480640854473,
         "retail": 4.913467861911119,
         "total": 8.549296204463094,
-        "updatedAt": "2026-12-25T02:56:54.850Z"
+        "updatedAt": "2026-12-25T10:06:16.829Z"
       },
       "sector": "Other Industrial Products",
       "gmp": {
@@ -685,7 +670,7 @@
         "nii": 16.353770481531377,
         "retail": 4.156776304305989,
         "total": 9.691791275236872,
-        "updatedAt": "2026-12-25T02:57:00.092Z"
+        "updatedAt": "2026-12-25T10:06:22.016Z"
       },
       "sector": "Trading - Chemicals",
       "gmp": {
@@ -751,7 +736,7 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-25T02:57:05.497Z"
+        "updatedAt": "2026-12-25T10:06:27.180Z"
       },
       "sector": "Other Textile Products",
       "listingPrice": 0,
@@ -979,22 +964,6 @@
       "logoUrl": "https://dasrahealthcare.com/wp-content/uploads/2024/10/log-3.gif"
     },
     {
-      "id": "ig2404",
-      "name": "Paptech Corp",
-      "category": "SME",
-      "exchange": "BSE SME",
-      "openDate": "2026-12-15",
-      "closeDate": "2026-12-17",
-      "priceBandMin": 100,
-      "priceBandMax": 100,
-      "lotSize": 1200,
-      "issueSizeCr": 39.96,
-      "allotmentDate": "2026-12-18",
-      "refundDate": "2026-12-21",
-      "listingDate": "2026-12-22",
-      "website": "https://paptechcorp.in"
-    },
-    {
       "id": "ig2363",
       "name": "Meta Tech Ventures",
       "category": "SME",
@@ -1041,6 +1010,22 @@
       },
       "website": "https://metatechventures.com",
       "logoUrl": "https://metatechventures.com/Logo.webp"
+    },
+    {
+      "id": "ig2404",
+      "name": "Paptech Corp",
+      "category": "SME",
+      "exchange": "BSE SME",
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "priceBandMin": 100,
+      "priceBandMax": 100,
+      "lotSize": 1200,
+      "issueSizeCr": 39.96,
+      "allotmentDate": "2026-12-18",
+      "refundDate": "2026-12-21",
+      "listingDate": "2026-12-22",
+      "website": "https://paptechcorp.in"
     },
     {
       "id": "atomberg",
@@ -1600,6 +1585,23 @@
       "listingPrice": 66.05,
       "website": "https://www.yogirajpowertech.com",
       "logoUrl": "https://www.yogirajpowertech.com/YPL_logo.png"
+    },
+    {
+      "id": "ig2300",
+      "name": "Cloud Interiors",
+      "category": "SME",
+      "exchange": "BSE SME",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "priceBandMin": 66,
+      "priceBandMax": 66,
+      "lotSize": 2000,
+      "issueSizeCr": 43.03,
+      "allotmentDate": "2026-12-10",
+      "refundDate": "2026-12-11",
+      "listingDate": "2026-12-14",
+      "website": "https://cloudinteriors.in",
+      "logoUrl": "https://cloudinteriors.in/images/CI_Logo.svg"
     },
     {
       "id": "tmcindia",
