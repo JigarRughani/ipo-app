@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:17:31.310Z",
+  "updatedAt": "2026-12-26T23:55:23.751Z",
   "ipos": [
     {
       "id": "oswalcable",
@@ -19,7 +19,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 8,
-        "updatedAt": "2026-12-26T22:37:00+05:30",
+        "updatedAt": "2026-12-26T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-24",
@@ -57,7 +57,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 3,
-        "updatedAt": "2026-12-26T22:37:00+05:30",
+        "updatedAt": "2026-12-26T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-26",
@@ -87,7 +87,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 11,
-        "updatedAt": "2026-12-26T22:37:00+05:30",
+        "updatedAt": "2026-12-26T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -133,7 +133,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 50,
-        "updatedAt": "2026-12-26T22:37:00+05:30",
+        "updatedAt": "2026-12-26T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -182,7 +182,7 @@
         "nii": 1.7274334502828035,
         "retail": 2.81392817853053,
         "total": 1.7420177944539488,
-        "updatedAt": "2026-12-26T20:16:42.168Z"
+        "updatedAt": "2026-12-26T23:54:39.580Z"
       },
       "website": "https://www.sagardefence.com"
     },
@@ -207,11 +207,11 @@
         "nii": 118.5160873697855,
         "retail": 18.938690889015273,
         "total": 42.68841894983916,
-        "updatedAt": "2026-12-26T20:16:47.573Z"
+        "updatedAt": "2026-12-26T23:54:44.651Z"
       },
       "gmp": {
-        "value": 9.5,
-        "updatedAt": "2026-12-26T22:37:00+05:30",
+        "value": 10.5,
+        "updatedAt": "2026-12-26T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -247,7 +247,7 @@
           },
           {
             "date": "2026-12-26",
-            "value": 9.5
+            "value": 10.5
           }
         ],
         "source": "investorgain.com"
@@ -274,11 +274,11 @@
         "nii": 10.031555555555556,
         "retail": 7.647746031746032,
         "total": 6.517619047619047,
-        "updatedAt": "2026-12-26T20:16:53.102Z"
+        "updatedAt": "2026-12-26T23:54:50.142Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-26T22:37:00+05:30",
+        "updatedAt": "2026-12-26T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-23",
@@ -337,11 +337,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-26T20:16:58.360Z"
+        "updatedAt": "2026-12-26T23:54:55.573Z"
       },
       "gmp": {
         "value": 6,
-        "updatedAt": "2026-12-26T22:37:00+05:30",
+        "updatedAt": "2026-12-26T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -418,11 +418,11 @@
         "nii": 121.03167635639672,
         "retail": 25.199397010265667,
         "total": 103.27287047556557,
-        "updatedAt": "2026-12-26T20:17:03.659Z"
+        "updatedAt": "2026-12-26T23:55:00.999Z"
       },
       "gmp": {
         "value": 255,
-        "updatedAt": "2026-12-26T22:37:00+05:30",
+        "updatedAt": "2026-12-26T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -508,7 +508,7 @@
         "nii": 46.576281467463055,
         "retail": 7.843457734818622,
         "total": 64.75948247557388,
-        "updatedAt": "2026-12-26T20:17:09.050Z"
+        "updatedAt": "2026-12-26T23:55:01.589Z"
       },
       "sector": "Breweries & Distilleries",
       "gmp": {
@@ -575,7 +575,7 @@
         "nii": 1.4807813393084535,
         "retail": 0.3508700979716824,
         "total": 1.0942580714102323,
-        "updatedAt": "2026-12-26T20:17:14.402Z"
+        "updatedAt": "2026-12-26T23:55:06.709Z"
       },
       "sector": "Hotels & Resorts",
       "listingPrice": 240,
@@ -603,7 +603,7 @@
         "nii": 11.856480640854473,
         "retail": 4.913467861911119,
         "total": 8.549296204463094,
-        "updatedAt": "2026-12-26T20:17:19.661Z"
+        "updatedAt": "2026-12-26T23:55:11.883Z"
       },
       "sector": "Other Industrial Products",
       "gmp": {
@@ -670,7 +670,7 @@
         "nii": 16.353770481531377,
         "retail": 4.156776304305989,
         "total": 9.691791275236872,
-        "updatedAt": "2026-12-26T20:17:25.050Z"
+        "updatedAt": "2026-12-26T23:55:17.512Z"
       },
       "sector": "Trading - Chemicals",
       "gmp": {
@@ -736,10 +736,10 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-26T20:17:30.378Z"
+        "updatedAt": "2026-12-26T23:55:22.809Z"
       },
       "sector": "Other Textile Products",
-      "listingPrice": 0,
+      "listingPrice": 114,
       "website": "https://www.haritindustries.com",
       "logoUrl": "https://www.haritindustries.com/_next/static/media/haritlogo.561a5e58.svg"
     },
