@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:55:23.751Z",
+  "updatedAt": "2026-12-27T04:58:33.161Z",
   "ipos": [
     {
       "id": "oswalcable",
@@ -19,7 +19,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 8,
-        "updatedAt": "2026-12-26T23:37:00+05:30",
+        "updatedAt": "2026-12-27T10:02:00+05:30",
         "history": [
           {
             "date": "2026-12-24",
@@ -31,6 +31,10 @@
           },
           {
             "date": "2026-12-26",
+            "value": 8
+          },
+          {
+            "date": "2026-12-27",
             "value": 8
           }
         ],
@@ -57,10 +61,14 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 3,
-        "updatedAt": "2026-12-26T23:37:00+05:30",
+        "updatedAt": "2026-12-27T10:02:00+05:30",
         "history": [
           {
             "date": "2026-12-26",
+            "value": 3
+          },
+          {
+            "date": "2026-12-27",
             "value": 3
           }
         ],
@@ -86,8 +94,8 @@
       "refundDate": "2027-01-01",
       "listingDate": "2027-01-04",
       "gmp": {
-        "value": 11,
-        "updatedAt": "2026-12-26T23:37:00+05:30",
+        "value": 10.5,
+        "updatedAt": "2026-12-27T10:02:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -108,6 +116,10 @@
           {
             "date": "2026-12-26",
             "value": 11
+          },
+          {
+            "date": "2026-12-27",
+            "value": 10.5
           }
         ],
         "source": "investorgain.com"
@@ -133,7 +145,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 50,
-        "updatedAt": "2026-12-26T23:37:00+05:30",
+        "updatedAt": "2026-12-27T10:02:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -153,6 +165,10 @@
           },
           {
             "date": "2026-12-26",
+            "value": 50
+          },
+          {
+            "date": "2026-12-27",
             "value": 50
           }
         ],
@@ -182,7 +198,7 @@
         "nii": 1.7274334502828035,
         "retail": 2.81392817853053,
         "total": 1.7420177944539488,
-        "updatedAt": "2026-12-26T23:54:39.580Z"
+        "updatedAt": "2026-12-27T04:58:15.296Z"
       },
       "website": "https://www.sagardefence.com"
     },
@@ -207,11 +223,11 @@
         "nii": 118.5160873697855,
         "retail": 18.938690889015273,
         "total": 42.68841894983916,
-        "updatedAt": "2026-12-26T23:54:44.651Z"
+        "updatedAt": "2026-12-27T04:58:21.202Z"
       },
       "gmp": {
         "value": 10.5,
-        "updatedAt": "2026-12-26T23:37:00+05:30",
+        "updatedAt": "2026-12-27T10:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -248,6 +264,10 @@
           {
             "date": "2026-12-26",
             "value": 10.5
+          },
+          {
+            "date": "2026-12-27",
+            "value": 10.5
           }
         ],
         "source": "investorgain.com"
@@ -274,11 +294,11 @@
         "nii": 10.031555555555556,
         "retail": 7.647746031746032,
         "total": 6.517619047619047,
-        "updatedAt": "2026-12-26T23:54:50.142Z"
+        "updatedAt": "2026-12-27T04:58:26.552Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-26T23:37:00+05:30",
+        "updatedAt": "2026-12-27T10:02:00+05:30",
         "history": [
           {
             "date": "2026-12-23",
@@ -294,6 +314,10 @@
           },
           {
             "date": "2026-12-26",
+            "value": 2
+          },
+          {
+            "date": "2026-12-27",
             "value": 2
           }
         ],
@@ -337,11 +361,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-26T23:54:55.573Z"
+        "updatedAt": "2026-12-27T04:58:27.118Z"
       },
       "gmp": {
         "value": 6,
-        "updatedAt": "2026-12-26T23:37:00+05:30",
+        "updatedAt": "2026-12-27T10:02:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -373,6 +397,10 @@
           },
           {
             "date": "2026-12-26",
+            "value": 6
+          },
+          {
+            "date": "2026-12-27",
             "value": 6
           }
         ],
@@ -418,11 +446,11 @@
         "nii": 121.03167635639672,
         "retail": 25.199397010265667,
         "total": 103.27287047556557,
-        "updatedAt": "2026-12-26T23:55:00.999Z"
+        "updatedAt": "2026-12-27T04:58:32.398Z"
       },
       "gmp": {
         "value": 255,
-        "updatedAt": "2026-12-26T23:37:00+05:30",
+        "updatedAt": "2026-12-27T10:02:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -462,6 +490,10 @@
           },
           {
             "date": "2026-12-26",
+            "value": 255
+          },
+          {
+            "date": "2026-12-27",
             "value": 255
           }
         ],
@@ -503,6 +535,7 @@
       "listingDate": "2026-12-24",
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
+      "sector": "Breweries & Distilleries",
       "subscription": {
         "qib": 177.99993195931654,
         "nii": 46.576281467463055,
@@ -510,7 +543,6 @@
         "total": 64.75948247557388,
         "updatedAt": "2026-12-26T23:55:01.589Z"
       },
-      "sector": "Breweries & Distilleries",
       "gmp": {
         "value": 129,
         "updatedAt": "2026-12-24T09:37:00+05:30",
@@ -570,6 +602,7 @@
       "listingDate": "2026-12-24",
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
+      "sector": "Hotels & Resorts",
       "subscription": {
         "qib": 2.1363760689351547,
         "nii": 1.4807813393084535,
@@ -577,7 +610,6 @@
         "total": 1.0942580714102323,
         "updatedAt": "2026-12-26T23:55:06.709Z"
       },
-      "sector": "Hotels & Resorts",
       "listingPrice": 240,
       "website": "https://www.polohotelsandresorts.com",
       "logoUrl": "https://assets.simplotel.com/simplotel/image/upload/x_0,y_0,w_500,h_500,r_0,c_crop,q_80,dpr_1,f_auto,fl_progressive/w_355,h_200,f_auto,c_fit/polo-hotels-and-resorts/WhatsApp_Image_2026-05-14_at_12.12.43_PM-removebg-preview"
@@ -598,6 +630,7 @@
       "listingDate": "2026-12-24",
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
+      "sector": "Other Industrial Products",
       "subscription": {
         "qib": 12.431607476635515,
         "nii": 11.856480640854473,
@@ -605,7 +638,6 @@
         "total": 8.549296204463094,
         "updatedAt": "2026-12-26T23:55:11.883Z"
       },
-      "sector": "Other Industrial Products",
       "gmp": {
         "value": 28,
         "updatedAt": "2026-12-24T09:37:00+05:30",
@@ -665,6 +697,7 @@
       "listingDate": "2026-12-24",
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
+      "sector": "Trading - Chemicals",
       "subscription": {
         "qib": 14.381583069645039,
         "nii": 16.353770481531377,
@@ -672,7 +705,6 @@
         "total": 9.691791275236872,
         "updatedAt": "2026-12-26T23:55:17.512Z"
       },
-      "sector": "Trading - Chemicals",
       "gmp": {
         "value": 6.5,
         "updatedAt": "2026-12-24T09:37:00+05:30",
@@ -731,6 +763,7 @@
       "listingDate": "2026-12-24",
       "allotmentDate": "2026-12-22",
       "refundDate": "2026-12-23",
+      "sector": "Other Textile Products",
       "subscription": {
         "qib": 0,
         "nii": 0,
@@ -738,7 +771,6 @@
         "total": 0,
         "updatedAt": "2026-12-26T23:55:22.809Z"
       },
-      "sector": "Other Textile Products",
       "listingPrice": 114,
       "website": "https://www.haritindustries.com",
       "logoUrl": "https://www.haritindustries.com/_next/static/media/haritlogo.561a5e58.svg"
@@ -1330,7 +1362,7 @@
       "listingDate": "2026-12-16",
       "gmp": {
         "value": 1,
-        "updatedAt": "2026-12-26T05:55:00+05:30",
+        "updatedAt": "2026-12-27T05:55:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -1370,6 +1402,10 @@
           },
           {
             "date": "2026-12-26",
+            "value": 1
+          },
+          {
+            "date": "2026-12-27",
             "value": 1
           }
         ],
