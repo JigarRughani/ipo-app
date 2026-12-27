@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:54:38.917Z",
+  "updatedAt": "2026-12-27T21:59:25.820Z",
   "ipos": [
     {
       "id": "oswalcable",
@@ -14,12 +14,19 @@
       "lotSize": 141,
       "issueSizeCr": 435,
       "issueType": "Offer for Sale + Fresh Issue",
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0,
+        "updatedAt": "2026-12-27T21:58:58.601Z"
+      },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 8,
-        "updatedAt": "2026-12-27T23:02:00+05:30",
+        "updatedAt": "2026-12-27T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-24",
@@ -56,12 +63,19 @@
       "lotSize": 260,
       "issueSizeCr": 150.43,
       "issueType": "Offer for Sale + Fresh Issue",
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0,
+        "updatedAt": "2026-12-27T21:58:58.602Z"
+      },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 4.5,
-        "updatedAt": "2026-12-27T23:02:00+05:30",
+        "updatedAt": "2026-12-27T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-26",
@@ -90,12 +104,19 @@
       "lotSize": 56,
       "issueSizeCr": 429.07,
       "issueType": "Offer for Sale",
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0,
+        "updatedAt": "2026-12-27T21:58:58.602Z"
+      },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 12,
-        "updatedAt": "2026-12-27T23:02:00+05:30",
+        "updatedAt": "2026-12-27T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -145,7 +166,7 @@
       "listingDate": "2027-01-04",
       "gmp": {
         "value": 50,
-        "updatedAt": "2026-12-27T23:02:00+05:30",
+        "updatedAt": "2026-12-27T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -198,7 +219,7 @@
         "nii": 1.7274334502828035,
         "retail": 2.81392817853053,
         "total": 1.7420177944539488,
-        "updatedAt": "2026-12-27T17:54:16.416Z"
+        "updatedAt": "2026-12-27T21:59:03.800Z"
       },
       "website": "https://www.sagardefence.com"
     },
@@ -223,11 +244,11 @@
         "nii": 118.5160873697855,
         "retail": 18.938690889015273,
         "total": 42.68841894983916,
-        "updatedAt": "2026-12-27T17:54:21.707Z"
+        "updatedAt": "2026-12-27T21:59:09.169Z"
       },
       "gmp": {
         "value": 9.5,
-        "updatedAt": "2026-12-27T23:02:00+05:30",
+        "updatedAt": "2026-12-27T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -294,11 +315,11 @@
         "nii": 10.031555555555556,
         "retail": 7.647746031746032,
         "total": 6.517619047619047,
-        "updatedAt": "2026-12-27T17:54:27.037Z"
+        "updatedAt": "2026-12-27T21:59:14.439Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-27T23:02:00+05:30",
+        "updatedAt": "2026-12-27T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-23",
@@ -361,11 +382,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-27T17:54:32.240Z"
+        "updatedAt": "2026-12-27T21:59:19.734Z"
       },
       "gmp": {
         "value": 3,
-        "updatedAt": "2026-12-27T23:02:00+05:30",
+        "updatedAt": "2026-12-27T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -446,11 +467,11 @@
         "nii": 121.03167635639672,
         "retail": 25.199397010265667,
         "total": 103.27287047556557,
-        "updatedAt": "2026-12-27T17:54:37.447Z"
+        "updatedAt": "2026-12-27T21:59:25.096Z"
       },
       "gmp": {
         "value": 250,
-        "updatedAt": "2026-12-27T23:02:00+05:30",
+        "updatedAt": "2026-12-27T23:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
