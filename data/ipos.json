@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:02:27.308Z",
+  "updatedAt": "2026-12-28T10:12:25.871Z",
   "ipos": [
     {
       "id": "oswalcable",
@@ -15,18 +15,18 @@
       "issueSizeCr": 435,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "retail": 0,
-        "total": 0,
-        "updatedAt": "2026-12-28T02:02:03.058Z"
+        "qib": 0.05719363886763967,
+        "nii": 0.34537345563459376,
+        "retail": 0.5021762849655025,
+        "total": 0.3436328286311037,
+        "updatedAt": "2026-12-28T10:11:58.997Z"
       },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
       "listingDate": "2027-01-04",
       "gmp": {
-        "value": 8,
-        "updatedAt": "2026-12-28T07:02:00+05:30",
+        "value": 4,
+        "updatedAt": "2026-12-28T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-24",
@@ -46,7 +46,7 @@
           },
           {
             "date": "2026-12-28",
-            "value": 8
+            "value": 4
           }
         ],
         "source": "investorgain.com"
@@ -68,34 +68,15 @@
       "issueSizeCr": 150.43,
       "issueType": "Offer for Sale + Fresh Issue",
       "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "retail": 0,
-        "total": 0,
-        "updatedAt": "2026-12-28T02:02:08.372Z"
+        "qib": 15.201596958174905,
+        "nii": 6.5455775534286085,
+        "retail": 0.40905160239000543,
+        "total": 2.3322689393939395,
+        "updatedAt": "2026-12-28T10:12:04.705Z"
       },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
       "listingDate": "2027-01-04",
-      "gmp": {
-        "value": 4.5,
-        "updatedAt": "2026-12-28T07:02:00+05:30",
-        "history": [
-          {
-            "date": "2026-12-26",
-            "value": 3
-          },
-          {
-            "date": "2026-12-27",
-            "value": 4.5
-          },
-          {
-            "date": "2026-12-28",
-            "value": 4.5
-          }
-        ],
-        "source": "investorgain.com"
-      },
       "website": "https://www.shriramfood.com",
       "logoUrl": "http://www.shriramfood.com/wp-content/uploads/2025/01/shriram-food.jpg"
     },
@@ -113,18 +94,18 @@
       "issueSizeCr": 429.07,
       "issueType": "Offer for Sale",
       "subscription": {
-        "qib": 0,
-        "nii": 0,
-        "retail": 0,
-        "total": 0,
-        "updatedAt": "2026-12-28T02:02:13.580Z"
+        "qib": 0.6228601426674489,
+        "nii": 4.039235401290801,
+        "retail": 0.546963530247352,
+        "total": 1.3169922490195474,
+        "updatedAt": "2026-12-28T10:12:10.353Z"
       },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
       "listingDate": "2027-01-04",
       "gmp": {
-        "value": 12,
-        "updatedAt": "2026-12-28T07:02:00+05:30",
+        "value": 5,
+        "updatedAt": "2026-12-28T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -152,7 +133,7 @@
           },
           {
             "date": "2026-12-28",
-            "value": 12
+            "value": 5
           }
         ],
         "source": "investorgain.com"
@@ -173,19 +154,19 @@
       "lotSize": 1600,
       "issueSizeCr": 21.07,
       "issueType": "Fresh Issue",
-      "allotmentDate": "2026-12-31",
-      "refundDate": "2027-01-01",
-      "listingDate": "2027-01-04",
       "subscription": {
         "qib": 0,
         "nii": 0,
         "retail": 0,
-        "total": 0,
-        "updatedAt": "2026-12-28T02:02:14.261Z"
+        "total": 28.27,
+        "updatedAt": "2026-12-28T10:12:10.948Z"
       },
+      "allotmentDate": "2026-12-31",
+      "refundDate": "2027-01-01",
+      "listingDate": "2027-01-04",
       "gmp": {
-        "value": 42,
-        "updatedAt": "2026-12-28T07:02:00+05:30",
+        "value": 45,
+        "updatedAt": "2026-12-28T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-22",
@@ -213,7 +194,7 @@
           },
           {
             "date": "2026-12-28",
-            "value": 42
+            "value": 45
           }
         ],
         "source": "investorgain.com"
@@ -232,7 +213,7 @@
       "priceBandMin": 93,
       "priceBandMax": 98,
       "lotSize": 153,
-      "issueSizeCr": 3409.29,
+      "issueSizeCr": 3409.5,
       "issueType": "Offer for Sale + Fresh Issue",
       "allotmentDate": "2026-12-28",
       "refundDate": "2026-12-28",
@@ -242,7 +223,7 @@
         "nii": 1.7274334502828035,
         "retail": 2.81392817853053,
         "total": 1.7420177944539488,
-        "updatedAt": "2026-12-28T02:02:19.588Z"
+        "updatedAt": "2026-12-28T10:12:11.569Z"
       },
       "website": "https://www.sagardefence.com"
     },
@@ -267,11 +248,11 @@
         "nii": 118.5160873697855,
         "retail": 18.938690889015273,
         "total": 42.68841894983916,
-        "updatedAt": "2026-12-28T02:02:20.211Z"
+        "updatedAt": "2026-12-28T10:12:12.169Z"
       },
       "gmp": {
         "value": 9.5,
-        "updatedAt": "2026-12-28T07:02:00+05:30",
+        "updatedAt": "2026-12-28T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-18",
@@ -342,11 +323,11 @@
         "nii": 10.031555555555556,
         "retail": 7.647746031746032,
         "total": 6.517619047619047,
-        "updatedAt": "2026-12-28T02:02:20.747Z"
+        "updatedAt": "2026-12-28T10:12:12.794Z"
       },
       "gmp": {
         "value": 2,
-        "updatedAt": "2026-12-28T07:02:00+05:30",
+        "updatedAt": "2026-12-28T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-23",
@@ -413,11 +394,11 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2026-12-28T02:02:21.253Z"
+        "updatedAt": "2026-12-28T10:12:18.614Z"
       },
       "gmp": {
         "value": 3,
-        "updatedAt": "2026-12-28T07:02:00+05:30",
+        "updatedAt": "2026-12-28T15:02:00+05:30",
         "history": [
           {
             "date": "2026-12-19",
@@ -502,11 +483,11 @@
         "nii": 121.03167635639672,
         "retail": 25.199397010265667,
         "total": 103.27287047556557,
-        "updatedAt": "2026-12-28T02:02:26.411Z"
+        "updatedAt": "2026-12-28T10:12:24.712Z"
       },
       "gmp": {
         "value": 250,
-        "updatedAt": "2026-12-28T07:02:00+05:30",
+        "updatedAt": "2026-12-28T09:37:00+05:30",
         "history": [
           {
             "date": "2026-12-17",
@@ -559,6 +540,7 @@
         ],
         "source": "investorgain.com"
       },
+      "listingPrice": 807.4,
       "website": "https://anjalilabtech.com",
       "logoUrl": "https://anjalilabtech.com/wp-content/themes/anjalilabtech/assets/images/Anjali-labtech-logo.png"
     },
