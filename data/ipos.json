@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:08:29.794Z",
+  "updatedAt": "2026-12-29T20:19:20.519Z",
   "ipos": [
     {
       "id": "oswalcable",
@@ -19,7 +19,7 @@
         "nii": 1.737645076750281,
         "retail": 1.6719005054286784,
         "total": 1.3455247672190278,
-        "updatedAt": "2026-12-29T12:08:12.842Z"
+        "updatedAt": "2026-12-29T20:18:54.662Z"
       },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
@@ -45,7 +45,7 @@
         "nii": 13.8396564835453,
         "retail": 2.2113275393807714,
         "total": 5.7122787878787875,
-        "updatedAt": "2026-12-29T12:08:13.487Z"
+        "updatedAt": "2026-12-29T20:18:55.359Z"
       },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
@@ -71,7 +71,7 @@
         "nii": 9.11895747768891,
         "retail": 2.2353852329926194,
         "total": 3.2973794892381805,
-        "updatedAt": "2026-12-29T12:08:18.959Z"
+        "updatedAt": "2026-12-29T20:18:55.971Z"
       },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
@@ -97,7 +97,7 @@
         "nii": 0,
         "retail": 0,
         "total": 180.66,
-        "updatedAt": "2026-12-29T12:08:19.672Z"
+        "updatedAt": "2026-12-29T20:19:01.341Z"
       },
       "allotmentDate": "2026-12-31",
       "refundDate": "2027-01-01",
@@ -126,7 +126,7 @@
         "nii": 1.7274334502828035,
         "retail": 2.81392817853053,
         "total": 1.7420177944539488,
-        "updatedAt": "2026-12-29T12:08:20.360Z"
+        "updatedAt": "2026-12-29T20:19:07.016Z"
       },
       "website": "https://www.sagardefence.com"
     },
@@ -151,7 +151,7 @@
         "nii": 118.5160873697855,
         "retail": 18.938690889015273,
         "total": 42.68841894983916,
-        "updatedAt": "2026-12-29T12:08:21.209Z"
+        "updatedAt": "2026-12-29T20:19:12.199Z"
       }
     },
     {
@@ -175,7 +175,7 @@
         "nii": 10.031555555555556,
         "retail": 7.647746031746032,
         "total": 6.517619047619047,
-        "updatedAt": "2026-12-29T12:08:22.173Z"
+        "updatedAt": "2026-12-29T20:19:17.766Z"
       }
     },
     {
@@ -194,6 +194,7 @@
       "listingDate": "2026-12-29",
       "allotmentDate": "2026-12-24",
       "refundDate": "2026-12-25",
+      "sector": "Auto Components & Equipments",
       "subscription": {
         "qib": 0,
         "nii": 0,
@@ -201,7 +202,6 @@
         "total": 0,
         "updatedAt": "2026-12-29T12:08:27.485Z"
       },
-      "sector": "Auto Components & Equipments",
       "listingPrice": 90,
       "website": "https://ecofuel.com"
     },
