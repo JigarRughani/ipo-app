@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:07:45.529Z",
+  "updatedAt": "2027-01-02T02:50:44.805Z",
   "ipos": [
     {
       "id": "transline",
@@ -22,7 +22,7 @@
         "nii": 36.42489619038796,
         "retail": 7.856378964271377,
         "total": 12.200707778772813,
-        "updatedAt": "2027-01-01T22:07:42.887Z"
+        "updatedAt": "2027-01-02T02:50:41.608Z"
       },
       "website": "https://transline.co.in",
       "logoUrl": "https://transline.co.in/assets/img/transline-logo-white.png"
@@ -48,7 +48,7 @@
         "nii": 24.682818932738954,
         "retail": 7.335827267789245,
         "total": 12.510993181818181,
-        "updatedAt": "2027-01-01T22:07:43.517Z"
+        "updatedAt": "2027-01-02T02:50:42.233Z"
       },
       "website": "https://www.shriramfood.com",
       "logoUrl": "http://www.shriramfood.com/wp-content/uploads/2025/01/shriram-food.jpg"
@@ -74,7 +74,7 @@
         "nii": 14.012193934855858,
         "retail": 4.890251711504519,
         "total": 5.892119380502961,
-        "updatedAt": "2027-01-01T22:07:44.169Z"
+        "updatedAt": "2027-01-02T02:50:42.855Z"
       },
       "website": "https://oswalcables.com",
       "iconUrl": "https://oswalcables.com/wp-content/uploads/2026/01/cropped-OSWAL-192x192.png"
@@ -100,7 +100,7 @@
         "nii": 0,
         "retail": 0,
         "total": 0,
-        "updatedAt": "2027-01-01T22:07:44.829Z"
+        "updatedAt": "2027-01-02T02:50:43.481Z"
       },
       "website": "https://www.conceptia.in",
       "logoUrl": "https://www.conceptia.in/wp-content/themes/conceptia/logo.png"
@@ -1217,34 +1217,6 @@
       "listingPrice": 232.55,
       "website": "https://www.watranarentals.com",
       "logoUrl": "https://www.watranarentals.com/assets/images/fbots-logo.png"
-    },
-    {
-      "id": "crystalcp",
-      "name": "Crystal Crop Protection Limited",
-      "symbol": "CRYSTALCP",
-      "category": "MAINBOARD",
-      "exchange": "NSE",
-      "openDate": "2026-11-18",
-      "closeDate": "2026-11-20",
-      "priceBandMin": 259,
-      "priceBandMax": 272,
-      "lotSize": 0,
-      "issueSizeCr": 331.03,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "listingDate": "2026-11-26",
-      "allotmentDate": "2026-11-23",
-      "refundDate": "2026-11-24",
-      "sector": "Pesticides & Agrochemicals",
-      "subscription": {
-        "qib": 15.465788563743134,
-        "nii": 37.69724459053158,
-        "retail": 9.280658939182576,
-        "total": 17.06646573119182,
-        "updatedAt": "2026-12-16T14:38:10.914Z"
-      },
-      "listingPrice": 225,
-      "website": "https://www.crystalcropprotection.com",
-      "logoUrl": "https://www.crystalcropprotection.com/images/logos/logo.png"
     }
   ]
 }
